@@ -10,7 +10,11 @@
 <header class="topbar">
   <div class="brand">
     <h1>Master Yi Matchup Lab</h1>
-    <p class="brand-sub">Pre-game scouting for Master Yi, distilled from one-trick gameplay.</p>
+    <p class="brand-sub" id="brand-sub">Pre-game scouting for Master Yi, distilled from one-trick gameplay.</p>
+  </div>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button id="lang-en" class="lang-btn active">EN</button>
+    <button id="lang-ja" class="lang-btn">日本語</button>
   </div>
   <nav class="modes" aria-label="View">
     <button id="mode-single" class="mode active">Matchups</button>
@@ -40,7 +44,7 @@
   </div>
 
   <section id="draft-view" class="view scroll" hidden aria-label="Draft view">
-    <p class="draft-intro">Pick the five enemy champions by lane. You get the trading plan and win condition for each, plus the hardest matchup of the draft. Missing data is shown as missing.</p>
+    <p class="draft-intro" id="draft-intro">Pick the five enemy champions by lane. You get the trading plan and win condition for each, plus the hardest matchup of the draft. Missing data is shown as missing.</p>
     <div id="draft-summary" class="draft-summary" aria-live="polite"></div>
     <div id="draft-slots" class="draft-slots"></div>
     <div id="draft-picker" class="draft-picker" hidden></div>
@@ -48,13 +52,13 @@
   </section>
 
   <section id="tech-view" class="view scroll" hidden aria-label="Yi techniques">
-    <p class="draft-intro">Master Yi mechanics and habits from the same one-trick knowledge base — the things that separate an OTP from a first-timer.</p>
+    <p class="draft-intro" id="tech-intro">Master Yi mechanics and habits from the same one-trick knowledge base — the things that separate an OTP from a first-timer.</p>
     <div id="tech-grid" class="tech-grid"></div>
   </section>
 </main>
 
 <footer>
-  <p>Data: Master Yi KB v1.8 — 856 games analysed across the Monster SSS and MonsterSSSLab channels, 800 notes used. Acknowledgements: a fan work built on the gameplay and commentary of <strong>Monster SSS</strong>. The author is a fan of his. Unofficial; not affiliated with or endorsed by him, Riot Games, or Cloud9.</p>
+  <p id="footer-text">Data: Master Yi KB v1.8 — 856 games analysed across the Monster SSS and MonsterSSSLab channels, 800 notes used. Acknowledgements: a fan work built on the gameplay and commentary of <strong>Monster SSS</strong>. The author is a fan of his. Unofficial; not affiliated with or endorsed by him, Riot Games, or Cloud9.</p>
 </footer>
 
 <script src="assets/app.js"></script>

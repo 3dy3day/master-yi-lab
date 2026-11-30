@@ -98,6 +98,27 @@ class TestEnrichment(unittest.TestCase):
                     self.assertFalse(kana.search(p), f"{key} {field} has Japanese: {p}")
 
 
+class TestJapaneseEdition(unittest.TestCase):
+    def test_ja_matchups_cover_all_keys(self):
+        en = json.loads((ROOT / "data" / "matchups.json").read_text())
+        ja = json.loads((ROOT / "data" / "matchups_ja.json").read_text())
+        self.assertEqual(set(ja["matchups"]), set(en["matchups"]))
+        kana = re.compile(r"[\u3040-\u30ff]")
+        for key, m in ja["matchups"].items():
+            for f in ("trading", "danger", "wave_policy_text", "win_condition"):
+                self.assertIn(f, m, f"{key} missing {f}")
+            for p in m.get("trading_points") or []:
+                self.assertTrue(kana.search(p), f"{key} trading_points not Japanese: {p}")
+
+    def test_ja_abilities_and_techniques(self):
+        ab = json.loads((ROOT / "data" / "abilities_ja.json").read_text())
+        self.assertIn("Darius", ab["champions"])
+        self.assertTrue(ab["champions"]["Darius"]["name_ja"])
+        tj = json.loads((ROOT / "data" / "techniques_ja.json").read_text())
+        te = json.loads((ROOT / "data" / "techniques.json").read_text())
+        self.assertEqual(len(tj["techniques"]), len(te["techniques"]))
+
+
 class TestTechniques(unittest.TestCase):
     def test_techniques_present_and_shaped(self):
         tech = json.loads((ROOT / "data" / "techniques.json").read_text(encoding="utf-8"))["techniques"]

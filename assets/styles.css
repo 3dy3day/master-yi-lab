@@ -26,7 +26,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 15.5px;
+  font-size: 16px;
   line-height: 1.5;
 }
 button { font: inherit; cursor: pointer; }
@@ -45,7 +45,7 @@ a { color: var(--accent); }
 }
 .brand h1 {
   margin: 0;
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 800;
   letter-spacing: -0.01em;
   line-height: 1.15;
@@ -66,7 +66,7 @@ a { color: var(--accent); }
 /* ---- layout: two independently scrolling panes ---- */
 main { flex: 1; min-height: 0; display: flex; }
 .view { flex: 1; min-height: 0; }
-#single-view { display: grid; grid-template-columns: 400px 1fr; }
+#single-view { display: grid; grid-template-columns: 460px 1fr; }
 .col-list {
   overflow-y: auto;
   border-right: 1px solid var(--line-dark);
@@ -109,7 +109,7 @@ main { flex: 1; min-height: 0; display: flex; }
 .count {
   margin: 7px 0 1px;
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
@@ -181,7 +181,7 @@ main { flex: 1; min-height: 0; display: flex; }
 }
 .sec-label {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -224,11 +224,11 @@ main { flex: 1; min-height: 0; display: flex; }
 .kit:not([open]) summary .chev::after { content: "+"; }
 .skill {
   display: grid;
-  grid-template-columns: 44px 1fr 430px;
+  grid-template-columns: 44px 1fr 300px;
   gap: 12px;
   padding: 9px 12px;
   border-bottom: 1px solid var(--line);
-  align-items: start;
+  align-items: center;
 }
 .skill:last-child { border-bottom: none; }
 .skill img { width: 44px; height: 44px; border-radius: 2px; grid-column: 1; }
@@ -246,8 +246,8 @@ main { flex: 1; min-height: 0; display: flex; }
   font-weight: 700;
 }
 .skill-head .cd { font-family: var(--mono); font-size: 11px; color: var(--muted); font-weight: 400; margin-left: 8px; }
-.skill-desc { margin: 0; font-size: 14px; color: #c6cfe0; }
-.skill video { width: 430px; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; }
+.skill-desc { margin: 0; font-size: 15px; color: #c6cfe0; }
+.skill video { width: 300px; height: 104px; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; }
 .skill .no-clip {
   font-family: var(--mono);
   font-size: 11px;
@@ -263,7 +263,7 @@ main { flex: 1; min-height: 0; display: flex; }
   border: 1px solid var(--line-dark);
   background: var(--panel);
   padding: 9px 12px;
-  font-size: 15.5px;
+  font-size: 16px;
   margin-bottom: 12px;
   display: flex;
   justify-content: space-between;
@@ -338,7 +338,7 @@ main { flex: 1; min-height: 0; display: flex; }
 }
 .tech h3 { margin: 8px 0 3px; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
 .tech .summary { font-weight: 700; margin: 0 0 6px; }
-.tech p { margin: 0 0 5px; font-size: 13px; color: #c6cfe0; }
+.tech p { margin: 0 0 5px; font-size: 14px; color: #c6cfe0; }
 .tech .summary { color: var(--ink); }
 .tech .lbl {
   font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em;
@@ -381,11 +381,38 @@ ul.points li { margin: 2.5px 0; }
 ul.points li::marker { color: var(--gold); }
 
 /* very wide screens: scale up instead of leaving the pane empty */
-@media (min-width: 1900px) {
-  body { font-size: 16.5px; }
-  #single-view { grid-template-columns: 440px 1fr; }
-  .col-detail h2 { font-size: 30px; }
-  .skill { grid-template-columns: 44px 1fr 500px; }
-  .skill video { width: 500px; }
+@media (min-width: 1700px) {
+  body { font-size: 18px; }
+  #single-view { grid-template-columns: 560px 1fr; }
+  .col-detail h2 { font-size: 32px; }
+  .skill { grid-template-columns: 44px 1fr 340px; }
+  .skill video { width: 340px; height: 120px; }
   .trade-ex, .trade-ex video { width: 470px; }
 }
+
+/* techniques: at most four across, however wide the screen gets */
+@media (min-width: 1500px) {
+  .tech-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* wide screens: two skills per row, so short descriptions wrap and fill the band */
+@media (min-width: 1500px) {
+  .skills { display: grid; grid-template-columns: 1fr 1fr; }
+  .skill:nth-child(odd) { border-right: 1px solid var(--line); }
+  .skill:last-child { border-bottom: none; }
+}
+
+/* language switch */
+.lang-switch { display: flex; gap: 0; margin-left: auto; margin-bottom: 8px; border: 1px solid var(--line-dark); border-radius: 2px; overflow: hidden; }
+.lang-btn {
+  background: var(--panel);
+  color: var(--muted);
+  border: none;
+  padding: 4px 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+}
+.lang-btn.active { background: var(--accent); color: var(--accent-ink); }
+.topbar { flex-wrap: wrap; }
+.modes { margin-left: 8px; }

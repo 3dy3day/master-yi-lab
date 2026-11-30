@@ -71,6 +71,23 @@ the repository is public under the MIT License as required by the hackathon.
 - Draft view: enter both team compositions, get all five matchup cards at once
 - Source-video links per matchup (IDs are already in the data)
 
+## Acknowledgements
+
+This project exists because of **MonsterSSSLab**, the Master Yi one-trick
+creator whose videos are its entire foundation. Every matchup card in this
+app was distilled from his gameplay and commentary across 505 analysed
+videos — his trading patterns, his warnings, and his own difficulty ratings.
+
+The author of this project is a fan of MonsterSSSLab. This tool was built out
+of respect for how much there is to learn from his play, and in the hope that
+organising that knowledge helps other Master Yi players learn it faster.
+
+Thank you, MonsterSSSLab.
+
+This is an unofficial fan project. It is not affiliated with, endorsed by, or
+sponsored by MonsterSSSLab — all matchup knowledge remains his, and any errors
+introduced while summarising it are ours.
+
 ## License
 
 MIT — see `LICENSE`. Matchup knowledge was distilled from publicly available

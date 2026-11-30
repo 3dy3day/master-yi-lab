@@ -416,3 +416,24 @@ ul.points li::marker { color: var(--gold); }
 .lang-btn.active { background: var(--accent); color: var(--accent-ink); }
 .topbar { flex-wrap: wrap; }
 .modes { margin-left: 8px; }
+
+/* compact card layout: fields flow into two columns on wide screens,
+   with the trade examples filling the second column */
+.field { margin-bottom: 4px; }
+@media (min-width: 1500px) {
+  .fields { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; align-items: start; }
+  .fields .trade-examples { flex-direction: column; gap: 10px; }
+  .fields .trade-ex, .fields .trade-ex video { width: 100%; max-width: 560px; }
+}
+
+/* cooldowns are decision-critical: big, gold, impossible to miss */
+.cd {
+  font-size: 13.5px;
+  color: var(--gold);
+  font-weight: 700;
+  background: rgba(200, 170, 110, 0.12);
+  border: 1px solid rgba(200, 170, 110, 0.45);
+  padding: 1px 7px;
+  border-radius: 2px;
+  margin-left: 10px;
+}

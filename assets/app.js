@@ -116,15 +116,15 @@ function filtered() {
     (!q || m.champion.toLowerCase().includes(q) || dispName(m.champion).toLowerCase().includes(q)));
 }
 function fieldHtml(label, text) {
-  return `<h3 class="sec-label">${label}</h3>` +
-    (text ? `<p>${esc(text)}</p>` : `<p class="notkb">${t().notInDeck}</p>`);
+  return `<section class="field"><h3 class="sec-label">${label}</h3>` +
+    (text ? `<p>${esc(text)}</p>` : `<p class="notkb">${t().notInDeck}</p>`) + `</section>`;
 }
 function richFieldHtml(label, headline, points) {
   const pts = (points || []).filter(Boolean);
   if (!headline && !pts.length) return "";
-  return `<h3 class="sec-label">${label}</h3>` +
+  return `<section class="field"><h3 class="sec-label">${label}</h3>` +
     (headline ? `<p>${esc(headline)}</p>` : "") +
-    (pts.length ? `<ul class="points">${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : "");
+    (pts.length ? `<ul class="points">${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : "") + `</section>`;
 }
 function tradeExamplesHtml(m) {
   const clips = (m.trade_clips || []).slice(0, 3);
@@ -134,7 +134,7 @@ function tradeExamplesHtml(m) {
       <video src="${esc(c.path)}" autoplay muted loop playsinline preload="metadata"></video>
       <figcaption>${t().example(i)} — <a href="https://www.youtube.com/watch?v=${esc(c.video_id)}" target="_blank" rel="noopener">${t().sourceGame}</a></figcaption>
     </figure>`).join("");
-  return `<h3 class="sec-label">${t().examples}</h3><div class="trade-examples">${vids}</div>`;
+  return `<section class="field field-clips"><h3 class="sec-label">${t().examples}</h3><div class="trade-examples">${vids}</div></section>`;
 }
 function sourcesHtml(m) {
   const ids = m.source_video_ids || [];
@@ -181,6 +181,7 @@ function render() {
   detail.innerHTML = `
     <h2>${champIcon(sel.champion, 44)} vs ${esc(dispName(sel.champion))}</h2>
     <div class="detail-meta"><span>${t().laneWord(sel.lane)}</span>${ratingHtml(sel.rating)}</div>
+    <div class="fields">
     ${richFieldHtml(t().trade, sel.trading, sel.trading_points)}
     ${richFieldHtml(t().respect, sel.danger, sel.danger_points)}
     ${richFieldHtml(t().early, "", sel.early_lane)}
@@ -189,6 +190,7 @@ function render() {
     ${richFieldHtml(t().win, sel.win_condition, sel.win_points)}
     ${richFieldHtml(t().mistakes, "", sel.mistakes)}
     ${tradeExamplesHtml(sel)}
+    </div>
     ${sourcesHtml(sel)}
     ${skillsHtml(sel.champion)}`;
   detail.scrollTop = 0;

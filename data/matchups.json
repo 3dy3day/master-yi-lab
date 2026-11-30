@@ -274,7 +274,7 @@
     "Signature build: Blade of the Ruined King → Terminus → Death's Dance."
    ],
    "mistakes": [
-    "Failing to stop Akshan's E with Alpha Strike can make the dive fail."
+    "Stop Akshan's E with Alpha Strike on dives; failing to stop it can make the dive fail."
    ],
    "win_points": [
     "After Terminus, create 1v5-level dive pressure in a side lane.",
@@ -405,7 +405,7 @@
    ],
    "mistakes": [
     "Don't waste Smite by misclicking it onto a cannon minion.",
-    "Don't face-check carelessly while fed — he gave Amumu a three-man ult in a teamfight."
+    "Don't face-check carelessly while fed, or you hand Amumu a three-man ult in a teamfight."
    ],
    "win_points": [
     "Once you hit full build, group mid immediately and end the game in a 5v5.",
@@ -516,7 +516,7 @@
     "Ravenous Hydra -> Blade of the Ruined King -> Hullbreaker -> Terminus; Death's Dance, Rageblade, or late Sundered Sky for HP as needed."
    ],
    "mistakes": [
-    "Having too much fun and repeatedly forcing 1v5 plays; he admits it and resets to playing correctly late."
+    "Do not get carried away and repeatedly force 1v5 plays; reset to playing correctly."
    ],
    "win_points": [
     "Hullbreaker splits towers so fast they must constantly answer you.",
@@ -749,8 +749,8 @@
     "Buy Tier 1 boots early and swap to Oracle Lens for dive vision; boots can later be sold for GA or Terminus."
    ],
    "mistakes": [
-    "An Alpha Strike bounce hitting Milio can take tower aggro and ruin a dive.",
-    "Dying while holding a 1,000G bounty is game-swinging; deaths while fed are expensive.",
+    "Avoid Alpha Strike bounces hitting Milio on dives — the bounce can take tower aggro and ruin the dive.",
+    "Never die while holding a 1,000G bounty; deaths while fed are expensive and game-swinging.",
     "If your partner doesn't take tower aggro on a dive, you die — agree the aggro split before diving."
    ],
    "win_points": [
@@ -847,8 +847,8 @@
     "Take Relentless Hunter — 50 movement speed beats Treasure Hunter's gold, by his own statement."
    ],
    "mistakes": [
-    "Don't take extra tower shots on a dive — he admitted it was his own mistake.",
-    "Don't greed for drake when it should be finished quickly — he died to a CC chain for it."
+    "Don't take extra tower shots on a dive.",
+    "Don't greed for drake when it should be finished quickly, or you die to a CC chain for it."
    ],
    "win_points": [
     "In games where only you are fed, simply not dying is the win condition.",
@@ -901,7 +901,7 @@
     "Blade of the Ruined King second, LDR third; delay boots, Tier 1 is enough until your second item."
    ],
    "mistakes": [
-    "Deliberately ignores dragons entirely and does not answer teammates' calls for them."
+    "Do not ignore dragons entirely, and do not refuse to answer teammates' calls for them."
    ],
    "win_points": [
     "Use repeated dives on the enemy bot lane to remove their ADC from the game entirely.",
@@ -959,7 +959,7 @@
     "Progress toward Guinsoo's Rageblade from mid game on."
    ],
    "mistakes": [
-    "Repeating fountain dives and other forced dives, handing over shutdowns and making the game close."
+    "Do not repeat fountain dives and other forced dives; they hand over shutdowns and make the game close."
    ],
    "win_points": [
     "Once ahead, Teleport to join other lanes and spread kills across the map.",
@@ -1182,7 +1182,7 @@
     "Build order: Tiamat → Titanic Hydra, Pickaxe, then Rageblade."
    ],
    "mistakes": [
-    "Using Alpha Strike on the wrong target in a teamfight instead of Briar can be fatal.",
+    "Do not use Alpha Strike on the wrong target instead of Briar in a teamfight; it can be fatal.",
     "Avoid forcing plays while sitting on lots of unspent gold — a death hands Briar a kill for nothing."
    ],
    "win_points": [
@@ -1243,7 +1243,7 @@
    ],
    "mistakes": [
     "Do not dive in deep alone while your team applies no pressure — move with your team.",
-    "Greeding into a spot where multiple enemy ults are still up got him killed late — a self-admitted mistake."
+    "Do not greed into a spot where multiple enemy ults are still up late in the game."
    ],
    "win_points": [
     "After taking a lead, take every objective on spawn and fight enemies pulled out of their base.",
@@ -1354,7 +1354,7 @@
     "Kraken Slayer into Blade of the Ruined King into Titanic Hydra; Terminus is an option for the final item."
    ],
    "mistakes": [
-    "Forgetting to swap to Oracle Lens after completing the support item.",
+    "Do not forget to swap to Oracle Lens after completing the support item.",
     "Even when your ADC will not follow up, support Master Yi should still play aggressively and take the trade."
    ],
    "win_points": [
@@ -1414,8 +1414,8 @@
     "Stacked %HP damage items (support item, Blade of the Ruined King, Kraken) make you the game's best tank killer."
    ],
    "mistakes": [
-    "He admits accidentally pressing Flash in one fight.",
-    "Don't challenge an enemy assuming their ultimate is down; misjudging it got him killed."
+    "Never waste Flash by accidentally pressing it in a fight.",
+    "Don't challenge an enemy assuming their ultimate is down; misjudging it gets you killed."
    ],
    "win_points": [
     "Catch picks the moment the enemy splits, take Baron, and turn the game.",
@@ -1686,8 +1686,8 @@
     "Fourth item is situational: Terminus or Rageblade."
    ],
    "mistakes": [
-    "Greedily staying for item gold or plating gets you killed.",
-    "Taking the mid inhibitor too early can backfire.",
+    "Do not greedily stay for item gold or plating; it gets you killed.",
+    "Do not take the mid inhibitor too early; it can backfire.",
     "Don't try to cast Alpha Strike during Cho'Gath's silence — it can get you killed."
    ],
    "win_points": [
@@ -1747,7 +1747,7 @@
     "Run Hail of Blades."
    ],
    "mistakes": [
-    "Recent teamfights were played poorly with the lead — a point he reflects on himself.",
+    "Avoid playing teamfights poorly while holding a lead.",
     "Avoid careless 1-for-1 dive trades that hand Corki shutdown value."
    ],
    "win_points": [
@@ -1829,7 +1829,7 @@
    ],
    "mistakes": [
     "Don't mis-space in early short trades and miss the final auto.",
-    "Don't underestimate how fast Darius returns to lane with Homeguard and Ghost — he was back seconds sooner than expected."
+    "Don't underestimate how fast Darius returns to lane with Homeguard and Ghost; he is back seconds sooner than expected."
    ],
    "win_points": [
     "Don't take the tower too early; zone him between towers and keep starving his farm.",
@@ -1878,9 +1878,9 @@
     "Youmuu's Ghostblade, then LDR third and Titanic Hydra fourth; Titanic makes you tanky while still one-shotting."
    ],
    "mistakes": [
-    "Greeding for a fight while Highlander and Youmuu's Ghostblade were both down.",
-    "A greedy dive onto a Zhonya's Diana without tracking nearby roams.",
-    "Taking Treasure Hunter by mistake; Relentless Hunter is the correct rune."
+    "Do not greed for a fight while Highlander and Youmuu's Ghostblade are both down.",
+    "Do not make a greedy dive onto a Zhonya's Diana without tracking nearby roams.",
+    "Do not take Treasure Hunter by mistake — Relentless Hunter is the correct rune."
    ],
    "win_points": [
     "Gank every lane on repeat so no enemy gets to play the game.",
@@ -1920,9 +1920,9 @@
     "Hubris is a bad item for Yi top; it works on ADC but not in top lane."
    ],
    "mistakes": [
-    "Mis-targeting Alpha Strike onto the wrong enemy got him killed while waiting for Diana's engage.",
-    "Flanking into a bush the whole enemy team jumped into got him one-shot; he calls it his mistake.",
-    "Misreading The Collector's execute threshold let a kill survive and cost him his 1,000G bounty."
+    "Do not mis-target Alpha Strike onto the wrong enemy while waiting for Diana's engage; it gets you killed.",
+    "Do not flank into a bush the whole enemy team can jump into; you get one-shot.",
+    "Do not misread The Collector's execute threshold; it lets a kill survive and costs you your 1,000G bounty."
    ],
    "win_points": [
     "Flank and one-shot the enemy backline one by one.",
@@ -2187,8 +2187,8 @@
     "Fourth item Titanic Hydra, final item Death's Dance for durability."
    ],
    "mistakes": [
-    "Dropping too many minions early was his most repeated regret in this game.",
-    "Mistiming abilities in a tower fight cost him a winnable play.",
+    "Do not drop too many minions early.",
+    "Do not mistime your abilities in a tower fight — it can cost you a winnable play.",
     "Do not get caught in a side lane when the whole enemy team can collapse on you."
    ],
    "win_points": [
@@ -2245,7 +2245,7 @@
    "mistakes": [
     "Don't spend your ult too early in a teamfight or you get stopped and lose the fight.",
     "Choose Alpha Strike targets carefully in teamfights — sometimes it should hit a minion, not Ekko.",
-    "Don't dive without tracking Ekko's ult return position — he died failing to finish the kill."
+    "Don't dive without tracking Ekko's ult return position, or you fail to finish the kill and die."
    ],
    "win_points": [
     "Keep drawing three enemies to your side lane so your team gains advantages elsewhere.",
@@ -2294,9 +2294,9 @@
     "LDR into Titanic Hydra; as the final item, take Hullbreaker if the enemy has few tanks, since one kill converts into one or two towers."
    ],
    "mistakes": [
-    "Getting caught and one-shot with Highlander only three seconds from being ready.",
-    "Mistiming Alpha Strike into an enemy dash and dying for it.",
-    "Greeding at red buff while holding Smite and getting collapsed on by Evelynn."
+    "Do not get caught and one-shot while Highlander is only three seconds from being ready.",
+    "Do not mistime Alpha Strike into an enemy dash — you will die for it.",
+    "Do not greed at red buff while holding Smite — Evelynn will collapse on you."
    ],
    "win_points": [
     "Keep stealing every enemy camp so Evelynn stays permanently behind.",
@@ -2345,8 +2345,8 @@
     "Hydra's cooldown reduction also speeds up Highlander (R) uptime."
    ],
    "mistakes": [
-    "Greeding for a Grub steal and going in is, by his own admission, psychotic.",
-    "He reflects on entering Fiddlesticks wrong and dropping a winnable teamfight."
+    "Do not greed for a Grub steal and go in.",
+    "Do not engage Fiddlesticks the wrong way; it drops a winnable teamfight."
    ],
    "win_points": [
     "Shove waves and dive on repeat, killing enemies one after another.",
@@ -2629,8 +2629,8 @@
     "Late slots: Titanic Hydra fourth, with Death's Dance or Terminus as final candidates."
    ],
    "mistakes": [
-    "Missing early minions hurts; farm accuracy matters alongside dive precision.",
-    "Slightly misspacing a dive turned it into a 1-for-1 trade."
+    "Do not miss early minions; farm accuracy matters alongside dive precision.",
+    "Do not misspace a dive, even slightly, or it turns into a 1-for-1 trade."
    ],
    "win_points": [
     "Always shove the wave in before rotating.",
@@ -2677,8 +2677,8 @@
     "Final item Guardian Angel (or Death's Dance by preference) as insurance for the last teamfight."
    ],
    "mistakes": [
-    "Clicking his own minion by accident stopped his auto and broke the whole combo.",
-    "Getting cocky keeps handing shutdowns back and gives the enemy a way back — late, wait for your team to start."
+    "Do not click your own minion by accident — it stops your auto and breaks the whole combo.",
+    "Do not get cocky and keep handing shutdowns back, giving the enemy a way back — late, wait for your team to start."
    ],
    "win_points": [
     "Starve the enemy jungler on both farm and tempo with constant invades, opening nearly a 2x farm gap.",
@@ -2736,8 +2736,8 @@
     "Buy boots only after your fourth item."
    ],
    "mistakes": [
-    "Don't notice Gragas's proxy too late — he called it his own bad.",
-    "Don't drop cannon minions — he missed two."
+    "Do not catch Gragas's proxy too late.",
+    "Don't drop cannon minions."
    ],
    "win_points": [
     "Build a farm lead by shoving and diving on repeat; from mid game you are more useful than Gragas in teamfights.",
@@ -2788,9 +2788,9 @@
     "Youmuu's Ghostblade into Blade of the Ruined King, LDR, Titanic Hydra, then Rageblade."
    ],
    "mistakes": [
-    "Mistiming Alpha Strike against an enemy skillshot.",
-    "Dying because the minion targeted by Alpha Strike was killed mid-cast, snapping him back to the start point.",
-    "A greedy play that he admits was entirely his own fault."
+    "Do not mistime Alpha Strike against an enemy skillshot.",
+    "Do not die to the minion targeted by Alpha Strike being killed mid-cast, which snaps you back to the start point.",
+    "Do not make greedy plays that are entirely your own fault."
    ],
    "win_points": [
     "Close the game out before late-game scalers reach their level 16 spike.",
@@ -3036,8 +3036,8 @@
     "Blade of the Ruined King completion makes the matchup much easier; later, Collector brings him into one-shot range."
    ],
    "mistakes": [
-    "Misusing Alpha Strike while he was holding his E got him killed.",
-    "Choosing crit over Titanic Hydra was itself the mistake; he got one-shot by Heimerdinger."
+    "Do not misuse Alpha Strike while Heimerdinger is holding his E; it gets you killed.",
+    "Do not choose crit over Titanic Hydra; you get one-shot by Heimerdinger."
    ],
    "win_points": [
     "The matchup flips after your first item; late game, carry with flank one-shot chains."
@@ -3081,8 +3081,8 @@
     "Late, secure durability — but against heavy AP, prioritize magic resist (e.g. Wit's End) over Death's Dance."
    ],
    "mistakes": [
-    "Buying Death's Dance into Hwei's damage was wrong — he should have built magic resist.",
-    "Whiffing Flash in a 2v4 before dragon and dying without a reset was a self-admitted mistake."
+    "Do not buy Death's Dance into Hwei's damage — build magic resist instead.",
+    "Do not whiff Flash in a 2v4 before dragon and die without a reset."
    ],
    "win_points": [
     "This duo is among the strongest of all matchups in small skirmishes — keep forcing skirmishes.",
@@ -3136,7 +3136,7 @@
     "Never buy Wit's End — he calls it one of Yi's worst items: no needed stats, worst gold efficiency."
    ],
    "mistakes": [
-    "Don't dive without a wave — he ate multiple tower shots for it.",
+    "Don't dive without a wave, or you eat multiple tower shots.",
     "Check who has Zhonya's before going in, or you get forced into a target switch.",
     "Don't over-chase — if they Flash away and you get no reset, you die."
    ],
@@ -3197,9 +3197,9 @@
     "Titanic Hydra plus Swiftness boots powers proxying and fast rotations."
    ],
    "mistakes": [
-    "Habitually missing cannon minions.",
-    "Eating a full chain of CC in a teamfight and dying for it.",
-    "Staying forward after failing to dodge her E and losing half his HP."
+    "Do not habitually miss cannon minions.",
+    "Do not eat a full chain of CC in a teamfight and die for it.",
+    "Do not stay forward after failing to dodge her E — you will lose half your HP."
    ],
    "win_points": [
     "With three core items complete, you can dive repeatedly while nearly ignoring tower shots.",
@@ -3262,9 +3262,9 @@
     "Terminus mid game, Guardian Angel as the final item; upgrade attack speed boots."
    ],
    "mistakes": [
-    "Not taking the 3-wave crash early, which he names a sequencing mistake.",
-    "Several poorly timed recalls.",
-    "Teleporting to an early drake fight that didn't matter wasted time and tempo."
+    "Take the 3-wave crash early; skipping it is a sequencing mistake.",
+    "Time your recalls well; poorly timed recalls cost you.",
+    "Do not Teleport to an early drake fight that doesn't matter; it wastes time and tempo."
    ],
    "win_points": [
     "Dive on repeat while proxying waves, keeping perfect farm without dropping a minion.",
@@ -3487,8 +3487,8 @@
     "Relentless Hunter plus Swiftness boots stack movement speed."
    ],
    "mistakes": [
-    "Chasing too deep out of greed and handing back a kill.",
-    "Breaking his early trade pattern made him miss the level 2 engage timing."
+    "Do not chase too deep out of greed and hand back a kill.",
+    "Do not break your early trade pattern, or you miss the level 2 engage timing."
    ],
    "win_points": [
     "With Death's Dance, three tower shots barely scratch you, so dives can repeat endlessly.",
@@ -3553,8 +3553,8 @@
     "Do not buy tier 1 boots early; Mortal Reminder or Hexdrinker are situational candidates."
    ],
    "mistakes": [
-    "Pushing the wave too fast instead of stacking it for a dive shape lost him a setup.",
-    "Repeatedly missing cannon minions is a farm mistake he mocks himself for."
+    "Do not push the wave too fast — stack it for a dive shape, or you lose the setup.",
+    "Do not repeatedly miss cannon minions — it is a farm mistake."
    ],
    "win_points": [
     "Repeat dives to stretch the level gap (in this game it reached level 8 versus 5).",
@@ -3602,9 +3602,9 @@
     "Support Yi build: Kraken Slayer, Blade of the Ruined King, Titanic Hydra, straight to four items (Titanic can come second)."
    ],
    "mistakes": [
-    "Don't misuse Alpha Strike early — he died to it.",
-    "Don't forget to switch to Oracle Lens; he kept moving without vision.",
-    "Forcing plays in mid while ahead was a mistake — repeat side-lane dives instead."
+    "Don't misuse Alpha Strike early, or you die for it.",
+    "Don't forget to switch to Oracle Lens; don't keep moving without vision.",
+    "Do not force plays in mid while ahead; repeat side-lane dives instead."
    ],
    "win_points": [
     "Keep dive pressure on side lanes so the enemy has no safe lane left.",
@@ -3643,8 +3643,8 @@
     "Take Terminus; Kraken Slayer feels weak lately, and Terminus or Hullbreaker is better."
    ],
    "mistakes": [
-    "Greeding to stay for the tower while the team got caught one by one and lost tempo.",
-    "Going for an inhibitor at 19 minutes and wiping; never take an inhibitor before 25 minutes, it only feeds the enemy farm."
+    "Do not greed to stay for the tower while your team gets caught one by one and loses tempo.",
+    "Do not go for an inhibitor at 19 minutes and wipe; never take an inhibitor before 25 minutes — it only feeds the enemy farm."
    ],
    "win_points": [
     "Invade the enemy jungle and keep stealing camps until their jungler stops functioning.",
@@ -3690,7 +3690,7 @@
     "Wit's End is an option into armor-stacking tanks."
    ],
    "mistakes": [
-    "He admits going to the top side in the final teamfight was his mistake.",
+    "Do not go to the top side for the final teamfight.",
     "Push the wave fully before the play you want, or you miss the dive window."
    ],
    "win_points": [
@@ -3880,9 +3880,9 @@
     "Then finish Guinsoo's Rageblade for the four-item setup."
    ],
    "mistakes": [
-    "Dying pointlessly by getting stuck under the tower.",
-    "Dying during or right after Alpha Strike and losing the reset.",
-    "Going in assuming Jinx's Flash was down when it wasn't, and getting his partner killed."
+    "Do not die pointlessly by getting stuck under the tower.",
+    "Do not die during or right after Alpha Strike and lose the reset.",
+    "Do not go in assuming Jinx's Flash is down when it isn't; it gets your partner killed."
    ],
    "win_points": [
     "Dive a Flash-less Jinx repeatedly to snowball kills and break the game open.",
@@ -3947,9 +3947,9 @@
     "Cut Down or Triumph both work in the rune page; sell Cull in good time to free the slot, and consider Guardian Angel last."
    ],
    "mistakes": [
-    "Handing over a 1,000 gold shutdown through a greedy, mistimed play was his admitted error.",
-    "He explicitly calls Q-ing onto K'Sante by mistake at level 2 a misplay.",
-    "On a dive finish he ate the last tower shot plus K'Sante's Q and died — he meant to Ignite and back off."
+    "Do not hand over a 1,000 gold shutdown through a greedy, mistimed play.",
+    "Do not Q onto K'Sante by mistake at level 2.",
+    "On a dive finish, do not eat the last tower shot plus K'Sante's Q and die — Ignite and back off."
    ],
    "win_points": [
     "Freeze to stabilize the lead and stretch the farm gap.",
@@ -3999,7 +3999,7 @@
    ],
    "mistakes": [
     "Don't ult in before your team moves — you get focused and die.",
-    "Don't engage with no mana to Alpha Strike out — he calls it a wasteful mistake.",
+    "Don't engage with no mana to Alpha Strike out.",
     "Wait for your team's engage in teamfights; entering first means instant CC focus and death."
    ],
    "win_points": [
@@ -4046,8 +4046,8 @@
     "Optimal support build: Kraken Slayer into Blade of the Ruined King, then Rageblade or Titanic Hydra; Terminus only when the enemy has many tanks."
    ],
    "mistakes": [
-    "Dying because his Flash came 0.1 seconds too late.",
-    "Eating Nami's Q plus ultimate combo and dying; a positioning mistake he considers fairly punished."
+    "Do not die because your Flash came 0.1 seconds too late.",
+    "Do not eat Nami's Q plus ultimate combo and die — it is a positioning mistake."
    ],
    "win_points": [
     "Force Baron to pull the enemy in, then one-shot them one by one as they approach.",
@@ -4095,9 +4095,9 @@
     "Never sell the support item; its wards and damage amp synergize too well with Yi."
    ],
    "mistakes": [
-    "He forgot Kai'Sa's ultimate lets her join the fight.",
-    "Using Q near minions can waste the support item's effect on minions.",
-    "He hit Double Strike onto Kai'Sa in an early fight and failed to finish the barrier-less Nautilus; his mistake."
+    "Do not forget Kai'Sa's ultimate lets her join the fight.",
+    "Do not use Q near minions; it can waste the support item's effect on minions.",
+    "Do not hit Double Strike onto Kai'Sa in an early fight and fail to finish the barrier-less Nautilus."
    ],
    "win_points": [
     "Take a hidden Baron with support Yi's unexpected Baron damage when both objectives are up.",
@@ -4295,7 +4295,7 @@
    ],
    "mistakes": [
     "Overchasing or over-attempting fountain dives when excited; stay calm.",
-    "Insufficient kiting during a dive.",
+    "Kite sufficiently during a dive.",
     "One extra pointless auto early cost spacing; take more distance instead."
    ],
    "win_points": [
@@ -4342,8 +4342,8 @@
     "Core: Tiamat into Titanic Hydra; Terminus is an option, and Death's Dance was very strong this game."
    ],
    "mistakes": [
-    "His combo was too slow in the moment Shen's ult saved Kalista — he admits the delay.",
-    "Greeding for plates got him dove and killed."
+    "Do not let your combo be too slow in the moment Shen's ult saves Kalista.",
+    "Do not greed for plates — you will get dove and killed."
    ],
    "win_points": [
     "Once Titanic Hydra is done, the weak-side 1v2 actually works.",
@@ -4378,7 +4378,7 @@
     "No gold to spare for boots — rush your fourth item as fast as possible."
    ],
    "mistakes": [
-    "Don't greed for tower plates — he died for one he refused to let go."
+    "Don't greed for tower plates, or you die for one you refused to let go."
    ],
    "win_points": [
     "Once you take the lead, no enemy champion can stop you.",
@@ -4431,9 +4431,9 @@
     "Relentless Hunter powers the whole movement-speed build."
    ],
    "mistakes": [
-    "In the late game the team should have grouped and moved as five.",
-    "Letting the team keep forcing unwinnable fights until the win slipped away.",
-    "Handing a scaling carry two 1,000 gold shutdowns and creating the state where they could carry."
+    "In the late game, group and move as five with your team.",
+    "Do not let your team keep forcing unwinnable fights until the win slips away.",
+    "Do not hand a scaling carry two 1,000 gold shutdowns and create the state where they can carry."
    ],
    "win_points": [
     "Dominate the whole map with Youmuu's movement speed, out-farming the enemy jungler while ganking every lane.",
@@ -4496,9 +4496,9 @@
     "Terminus third; Mercury's Treads when the enemy has heavy AP."
    ],
    "mistakes": [
-    "Not accounting for a global ultimate lost him a reset and got him killed.",
-    "Getting minion-blocked in an early trade so the last auto never came out.",
-    "He admits dying after taking two tower shots on a dive."
+    "Do not ignore global ultimates; not accounting for one loses you a reset and gets you killed.",
+    "Do not get minion-blocked in an early trade, or the last auto never comes out.",
+    "Do not take two tower shots on a dive; you die for it."
    ],
    "win_points": [
     "Stack Relentless Hunter fully and use the movement speed to dive and kill across the whole map.",
@@ -4708,9 +4708,9 @@
     "Second item Blade of the Ruined King, then Hullbreaker or Rageblade."
    ],
    "mistakes": [
-    "When Kayle was at 1 HP, he should have waited for the wave instead of forcing a 1-for-1.",
-    "Eating one extra tower shot on a dive.",
-    "Playing too safe — trading early but never diving — is the worst mistake on this pick."
+    "When Kayle is at 1 HP, wait for the wave instead of forcing a 1-for-1.",
+    "Do not eat one extra tower shot on a dive.",
+    "Do not play too safe — trading early but never diving is the worst mistake on this pick."
    ],
    "win_points": [
     "Goal: dive twice during Kayle ult's 160-second cooldown.",
@@ -4763,9 +4763,9 @@
     "Profane Hydra into Axiom Arc, Blade of the Ruined King, Death's Dance, with Swifties; later LDR and Titanic Hydra."
    ],
    "mistakes": [
-    "Buying boots too early was a mistake he jokes about himself.",
-    "Misreading an enemy cooldown on a dive got him killed by Kayn.",
-    "Taking too many kills and never full clearing leaves you behind in levels — a flaw he names himself."
+    "Do not buy boots too early.",
+    "Do not misread an enemy cooldown on a dive — Kayn will kill you for it.",
+    "Do not take too many kills and never full clear — it leaves you behind in levels."
    ],
    "win_points": [
     "Keep stealing the enemy jungler's camps and stretch the level gap to five.",
@@ -4822,9 +4822,9 @@
     "Last item Death's Dance — tower damage is AD, so it also protects your dives."
    ],
    "mistakes": [
-    "Don't let mid-game dive decisions lag — he admits a streak of mistakes there.",
+    "Don't let mid-game dive decisions lag.",
     "Don't walk up to trade while Hail of Blades is on cooldown.",
-    "Don't misjudge accumulated tower damage when diving — he died to it late."
+    "Don't misjudge accumulated tower damage when diving, or you die to it late."
    ],
    "win_points": [
     "After breaking top, rotate to the bot side and repeat the same dives.",
@@ -4879,9 +4879,9 @@
     "Youmuu's Ghostblade is the core; once it is done, prioritize ganks over camps and stack Relentless Hunter."
    ],
    "mistakes": [
-    "Cancelling an auto attack and missing the kill on Kindred.",
-    "Walking into a spot the enemy had vision of and dying to a bubble; he calls it plainly his own mistake.",
-    "Going in without noticing Meditate was already used, and dying."
+    "Do not cancel an auto attack and miss the kill on Kindred.",
+    "Do not walk into a spot the enemy has vision of and die to a bubble.",
+    "Do not go in without noticing Meditate was already used — you will die."
    ],
    "win_points": [
     "Force the game to end early with Herald before the enemy composition scales.",
@@ -4944,8 +4944,8 @@
     "Boots stay Tier 1; late, Mercury's Treads for tenacity, and you can sell boots for Hullbreaker at the end."
    ],
    "mistakes": [
-    "Sharing too much XP with his jungler let Kled get an XP lead.",
-    "Dismounting Kled without certainty of the kill let him remount and nearly dive back; he calls it clearly his mistake.",
+    "Do not share too much XP with your jungler; it lets Kled get an XP lead.",
+    "Do not dismount Kled without certainty of the kill; he remounts and nearly dives back.",
     "Don't spend your abilities on Kled when an unseen enemy is nearby; it got him killed."
    ],
    "win_points": [
@@ -5206,7 +5206,7 @@
     "Titanic Hydra into Death's Dance, Terminus, then Guardian Angel; Mercurial boots are an option against CC."
    ],
    "mistakes": [
-    "Forcing an engage with no ult nearly got him killed, and chasing Lucian without ult failed — he calls it a clear mistake: never do this."
+    "Never force an engage with no ult, and never chase Lucian without ult."
    ],
    "win_points": [
     "Alone, take two towers and the inhibitor and force multiple enemies to answer you.",
@@ -5288,8 +5288,8 @@
    ],
    "mistakes": [
     "Don't take the tower too early — it strangles your own pressure.",
-    "Don't overstay on one side of the map — he gave a shutdown to a third gank for it.",
-    "Don't spend Flash on a trivial kill — he regretted it."
+    "Don't overstay on one side of the map, or you give a shutdown to a third gank.",
+    "Don't spend Flash on a trivial kill."
    ],
    "win_points": [
     "Crit build damage melts objectives at one-shot speed — sneak Baron with it.",
@@ -5335,8 +5335,8 @@
     "He normally buys no QSS even into Malzahar, but will buy it when the enemy crowd control is stacked."
    ],
    "mistakes": [
-    "Using Alpha Strike incorrectly on a dive and letting Malzahar's ultimate come back up; he calls it a huge mistake.",
-    "Leaving too early on a dive the target survived at 1 HP, trying to dodge tower shots; he should have stuck to the target and finished it."
+    "Do not use Alpha Strike incorrectly on a dive and let Malzahar's ultimate come back up.",
+    "Do not leave too early on a dive where the target survives at 1 HP while you try to dodge tower shots — stick to the target and finish it."
    ],
    "win_points": [
     "Fight around your own win condition and never play into Malzahar's ultimate.",
@@ -5386,9 +5386,9 @@
     "He normally never buys QSS, but on a Kraken one-shot build into heavy suppression it can be worth it."
    ],
    "mistakes": [
-    "Wasting Flash in a spot where he could have escaped without it.",
+    "Do not waste Flash in a spot where you could have escaped without it.",
     "Assuming the enemy ultimate was down and holding Ignite got him killed; never assume ult status.",
-    "Greeding a full 100-to-0 dive without the proper chip-trade setup first got him killed."
+    "Do not greed a full 100-to-0 dive without the proper chip-trade setup first; it gets you killed."
    ],
    "win_points": [
     "Stand on the opposite side of objectives and force the enemy to answer you.",
@@ -5578,9 +5578,9 @@
     "Then Collector → Lord Dominik's Regards → Infinity Edge for 90% crit."
    ],
    "mistakes": [
-    "A mis-Flashed engage before Baron, driven by damage greed.",
-    "Accidentally ulting instantly while trying to stop a recall.",
-    "Greedily going for a wave and dying."
+    "Do not mis-Flash an engage before Baron out of damage greed.",
+    "Do not accidentally ult instantly while trying to stop a recall.",
+    "Do not greedily go for a wave and die."
    ],
    "win_points": [
     "In teamfights, keep clicking forward and chain resets.",
@@ -5633,8 +5633,8 @@
     "Relentless Hunter is the rune choice for this style."
    ],
    "mistakes": [
-    "Greeding autos in front of an enemy camp let Naafiri arrive in time and kill him — his own verdict: too greedy.",
-    "Firing Q too early under pressure and letting Naafiri escape, when one more auto for Double Strike was correct, was a self-admitted mistake."
+    "Do not greed autos in front of an enemy camp — Naafiri will arrive in time and kill you.",
+    "Do not fire Q too early under pressure and let Naafiri escape — one more auto for Double Strike is correct."
    ],
    "win_points": [
     "Force objectives on every spawn and close before the enemy reaches full build.",
@@ -5708,8 +5708,8 @@
    ],
    "mistakes": [
     "Keep enough mana for the full Q + W combo before diving — low mana means no combo.",
-    "Don't sell Doran's Blade early — he got too squishy and couldn't finish a winnable teamfight.",
-    "The worst mistake is letting Nasus free-farm and stack."
+    "Don't sell Doran's Blade early; you get too squishy and can't finish a winnable teamfight.",
+    "Never let Nasus free-farm and stack; it is the worst mistake."
    ],
    "win_points": [
     "Once ahead, keep the pressure forever — chase Nasus across lanes and dive him again and again.",
@@ -5750,8 +5750,8 @@
     "Titanic Hydra first, which he calls the best in general, then Rageblade and Guardian Angel."
    ],
    "mistakes": [
-    "Diving on the mistaken belief that Neeko had already used her W.",
-    "Taking a 1v1 against Neeko while holding too much unspent gold."
+    "Do not dive on the mistaken belief that Neeko has already used her W.",
+    "Do not take a 1v1 against Neeko while holding too much unspent gold."
    ],
    "win_points": [
     "The lane is played to survive; win through teamfight flanks and reset chains, entering after your engage starts the fight.",
@@ -5799,7 +5799,7 @@
     "Hullbreaker third was tested and rated highly for champion and tower damage in one fight."
    ],
    "mistakes": [
-    "He admits gank-heavy play leaves his own camps behind.",
+    "Do not play gank-heavy and leave your own camps behind.",
     "Wasting too much time chasing Nidalee around; switch back to growing camps instead."
    ],
    "win_points": [
@@ -6073,8 +6073,8 @@
     "LDR is delayed in games where he does not plan to fight Ornn much."
    ],
    "mistakes": [
-    "Diving in too early and dying was a self-admitted mistake.",
-    "Missing a cannon minion happens — he regrets it jokingly, but do not tilt over it."
+    "Do not dive in too early and die.",
+    "Do not tilt over missing a cannon minion — it happens."
    ],
    "win_points": [
     "Proxy into rotations to pressure the whole map so the enemy cannot just defend Ornn.",
@@ -6137,8 +6137,8 @@
     "Hail of Blades is the keystone."
    ],
    "mistakes": [
-    "Don't drop cannon minions — he repeatedly admitted dropping many.",
-    "Don't get caught out by Pantheon plus one more — he felt he could have outplayed both with better positioning.",
+    "Don't drop cannon minions.",
+    "Don't get caught out by Pantheon plus one more; better positioning outplays both.",
     "Don't misread Alpha Strike's landing point on dives — his E can block all your damage and the kill fails."
    ],
    "win_points": [
@@ -6189,8 +6189,8 @@
     "Blade of the Ruined King first; the Serrated Dirk spike pairs extremely well with it."
    ],
    "mistakes": [
-    "Walking up on the assumption that the enemy ultimate was still down.",
-    "Carelessly approaching an enemy while your E was down and getting killed for it."
+    "Do not walk up on the assumption that the enemy ultimate is still down.",
+    "Do not carelessly approach an enemy while your E is down — you will get killed for it."
    ],
    "win_points": [
     "The crit build gets one-shot too, so unless every click is played precisely, you lose easily.",
@@ -6240,8 +6240,8 @@
     "For the auto-reset one-shot style, Terminus for bulk can beat Rageblade since you auto less."
    ],
    "mistakes": [
-    "Killing a target too fast left Q with no bounce target, so he couldn't dodge and died.",
-    "Greeding dives on Qiyana, getting escaped on by invisibility, and dying is his admitted habitual mistake."
+    "Do not kill a target so fast that Q has no bounce target left; you can't dodge and you die.",
+    "Do not greed dives on Qiyana; she escapes with invisibility and you die."
    ],
    "win_points": [
     "This build barely dies in teamfights and one-shots everyone; force fights around objective spawns.",
@@ -6469,9 +6469,9 @@
     "Collector crit Yi is very strong, per the creator."
    ],
    "mistakes": [
-    "Flashing in without noticing a Zhonya's purchase and letting the kill escape.",
-    "On the first dive, one more auto before Alpha Strike was needed.",
-    "Limit-testing too much while ahead hands over shutdowns; early-kill games are still losable."
+    "Do not Flash in without noticing a Zhonya's purchase; the kill escapes.",
+    "On the first dive, land one more auto before Alpha Strike.",
+    "Do not limit-test too much while ahead; it hands over shutdowns, and early-kill games are still losable."
    ],
    "win_points": [
     "After a lead, side pressure draws multiple enemies and lets your team take Baron for free.",
@@ -6518,8 +6518,8 @@
     "Tier 1 boots are enough; tier 2 often waits until the fourth item."
    ],
    "mistakes": [
-    "Getting excited by the kill count, missing the minions, and dying was his admitted mistake.",
-    "Continuing a dive at 1 HP until he died — he should have waited for Hail of Blades."
+    "Do not get excited by the kill count, miss the minions, and die.",
+    "Do not continue a dive at 1 HP until you die — wait for Hail of Blades."
    ],
    "win_points": [
     "Take grubs and break towers one after another to end the game fast.",
@@ -6586,7 +6586,7 @@
    "mistakes": [
     "Don't take Riven's bait into her teammates' position.",
     "Don't force trades or dives while the enemy jungler is top side.",
-    "Don't bring Barrier — Ignite is correct; he took Barrier by mistake once."
+    "Don't bring Barrier — Ignite is correct."
    ],
    "win_points": [
     "Keep pressure on the side lane; after Guardian Angel you can play aggressively.",
@@ -6649,9 +6649,9 @@
     "First item is Titanic Hydra, as usual."
    ],
    "mistakes": [
-    "Spending Alpha Strike too early instead of holding it longer in the bush.",
-    "Engaging with no mana and failing to finish the kill.",
-    "Not using Ignite in a spot where it would have killed Rumble."
+    "Do not spend Alpha Strike too early — hold it longer in the bush.",
+    "Do not engage with no mana and fail to finish the kill.",
+    "Do not hold Ignite in a spot where it would have killed Rumble."
    ],
    "win_points": [
     "With a lead, dive him repeatedly, drive him out of lane, and take the Tier 2 tower, which is worth about two kills of gold.",
@@ -6707,9 +6707,9 @@
     "Blade of the Ruined King plus The Collector is a top-tier 1.5-item spike; the lethality and BotRK mesh perfectly."
    ],
    "mistakes": [
-    "Missing cannon minions several times.",
-    "Forgetting to ping Ryze's ultimate rotation let his team hand over a shutdown.",
-    "Greedy dive calls nearly killed him; only a Meditate timing saved the play."
+    "Do not miss cannon minions.",
+    "Ping Ryze's ultimate rotation; forgetting lets your team hand over a shutdown.",
+    "Avoid greedy dive calls — they nearly kill you, and only Meditate timing saves the play."
    ],
    "win_points": [
     "Death's Dance plus Terminus durability lets you fight even 1v5 under tower with real output.",
@@ -6936,7 +6936,7 @@
     "Titanic Hydra core: buffed Hail of Blades plus Meditate resets give effectively five straight autos."
    ],
    "mistakes": [
-    "Misreading whether the enemy ult was still up and diving, handing over a shutdown."
+    "Do not misread whether the enemy ult is still up and dive; it hands over a shutdown."
    ],
    "win_points": [
     "Run Herald into enemy lanes to chain towers and close on tempo.",
@@ -6983,8 +6983,8 @@
     "Never buy Navori — Yi already gets resets from his passive, so it is unnecessary and weak."
    ],
    "mistakes": [
-    "Greeding for plating delayed his recall and nearly got him killed.",
-    "Using E on the wave first meant he could not finish Shaco."
+    "Do not greed for plating; it delays your recall and nearly gets you killed.",
+    "Do not use E on the wave first — you will not be able to finish Shaco."
    ],
    "win_points": [
     "Push through tier 2, then rotate around the map.",
@@ -7053,9 +7053,9 @@
     "Hullbreaker can replace Kraken Slayer — as a fourth item for side laning it is always solid."
    ],
    "mistakes": [
-    "Don't dive mid carelessly — he got cleanly outplayed on one.",
+    "Don't dive mid carelessly, or you get cleanly outplayed.",
     "When your team keeps getting caught, abandon the side lane and shadow your team instead.",
-    "Don't mislevel — he accidentally put a second point in Q instead of W early and nearly died for it."
+    "Don't mislevel; a second point in Q instead of W early nearly gets you killed."
    ],
    "win_points": [
     "Late game, flank in, one-shot a carry, and chain resets to break the teamfight.",
@@ -7105,8 +7105,8 @@
     "Per-level armor growth and the ultimate buff favor top lane, where you take the most levels."
    ],
    "mistakes": [
-    "The minion chosen as the Alpha Strike landing target died, so he reappeared at the original spot and died.",
-    "Failing to finish a target left at 1 HP, missing the reset and dying to 4.8 seconds of crowd control."
+    "Do not let the minion chosen as the Alpha Strike landing target die — you reappear at the original spot and die.",
+    "Do not fail to finish a target left at 1 HP — you miss the reset and die to 4.8 seconds of crowd control."
    ],
    "win_points": [
     "Push the side wave before rotating, and create numbers advantages in teamfights.",
@@ -7166,8 +7166,8 @@
     "This build ignores towers: five tower shots barely dent your HP."
    ],
    "mistakes": [
-    "Greeding and playing around when you could end on the Nexus hands over shutdowns and drags the game out.",
-    "Dying on a dive because Meditate (W) was 0.1 seconds too late."
+    "Do not greed and play around when you could end on the Nexus; it hands over shutdowns and drags the game out.",
+    "Time Meditate (W) on dives; being 0.1 seconds too late gets you killed."
    ],
    "win_points": [
     "If Singed proxies, you can proxy too; that is fine, even better.",
@@ -7385,9 +7385,9 @@
     "New Hail of Blades; its true damage stacking pays off from the second item on."
    ],
    "mistakes": [
-    "Forgetting Smolder's Teleport and miscalculating a dive.",
-    "Not noticing a roam and dying to Thresh's hook.",
-    "Trading 1-for-1 with Smolder while holding a 1,000G shutdown."
+    "Do not forget Smolder's Teleport and miscalculate a dive.",
+    "Watch for roams; not noticing one gets you killed by Thresh's hook.",
+    "Do not trade 1-for-1 with Smolder while holding a 1,000G shutdown."
    ],
    "win_points": [
     "Even if you lose early, don't give up; with items you out-damage every ADC.",
@@ -7444,9 +7444,9 @@
     "Boots: Mercury's Treads."
    ],
    "mistakes": [
-    "Never trade short while the enemy jungler is topside — he states plainly that dying that way was his mistake.",
-    "Taking tower shots at low HP breaks your dive judgment; it once forced him to back off.",
-    "Do not play passively — his philosophy: keep going forward until it works, even after a failure."
+    "Never trade short while the enemy jungler is topside.",
+    "Do not take tower shots at low HP — it breaks your dive judgment and can force you to back off.",
+    "Do not play passively — keep going forward until it works, even after a failure."
    ],
    "win_points": [
     "Taking a single inhibitor before 25 minutes can lead to a loss — if you take inhibitors, aim for two or more.",
@@ -7497,8 +7497,8 @@
     "Hullbreaker first is his signature build here — Double Strike and Alpha Strike stack it fast and tower damage becomes absurd."
    ],
    "mistakes": [
-    "Hullbreaker loses value when your team doesn't play around side pressure.",
-    "Don't assume Soraka rotated away — he got careless without vision and died to two people in top."
+    "Avoid Hullbreaker when your team doesn't play around side pressure; it loses value.",
+    "Don't assume Soraka rotated away; without vision you die to two people in top."
    ],
    "win_points": [
     "Draw the whole enemy team to your side lane and free up the opposite side of the map for your team.",
@@ -7546,8 +7546,8 @@
    ],
    "mistakes": [
     "Taking an inhibitor too early only feeds the enemy experience and gold.",
-    "Dodging Swain's E poorly and mismanaging the early lane; he admits the lane was played wrong.",
-    "Walking forward without waiting for his team, eating crowd control and dying; he should have waited for the objective."
+    "Do not dodge Swain's E poorly or mismanage the early lane.",
+    "Do not walk forward without waiting for your team and eat crowd control and die — wait for the objective."
    ],
    "win_points": [
     "From mid game on, played correctly, you outscale every champion.",
@@ -7604,8 +7604,8 @@
     "Titanic Hydra synergizes with Heartsteel HP, suiting it as the third item."
    ],
    "mistakes": [
-    "Greedily fighting and dying without Ignite available.",
-    "Diving in excitement before waiting for level 2 and getting executed; he states it plainly."
+    "Do not greedily fight and die without Ignite available.",
+    "Do not dive in excitement before waiting for level 2; you get executed."
    ],
    "win_points": [
     "Contest Voidgrubs every time; he calls them broken.",
@@ -7847,8 +7847,8 @@
     "Next, move toward Rageblade items; by 2.5 items you should lead Tahm Kench's side by nearly a full item."
    ],
    "mistakes": [
-    "Dancing (taunting) in front of Tahm Kench got him eaten and killed.",
-    "Even after dodging every skill, Tahm Kench's autos alone killed him — assuming dodging means safety was too optimistic."
+    "Do not dance (taunt) in front of Tahm Kench — you will get eaten and killed.",
+    "Do not assume dodging every skill means safety — Tahm Kench's autos alone can kill you."
    ],
    "win_points": [
     "Yi ADC outscales every ADC — survive the early game and the reversal always comes.",
@@ -7912,8 +7912,8 @@
     "First buy: Plated Steelcaps."
    ],
    "mistakes": [
-    "Don't miss your reset when engaging — he lost the teamfight for it.",
-    "Don't fail the Alpha Strike dodge on his ult — he got devoured and gave a shutdown, his own admitted mistake.",
+    "Don't miss your reset when engaging, or you lose the teamfight.",
+    "Don't fail the Alpha Strike dodge on his ult, or you get devoured and give a shutdown.",
     "Don't overstay for tower plating or greed 'one more wave' before recalling — greedy plays get you killed."
    ],
    "win_points": [
@@ -7979,9 +7979,9 @@
     "Consider Terminus third; late game, look at Death's Dance or Guardian Angel."
    ],
    "mistakes": [
-    "Walking forward without vision and eating an ultimate; never advance without checking vision.",
-    "Misjudging the finish in late Teemo fights, leaving targets alive inside what looked like Collector execute range.",
-    "Fighting while holding roughly 3,000 gold and getting killed."
+    "Do not walk forward without vision and eat an ultimate; never advance without checking vision.",
+    "Do not misjudge the finish in late Teemo fights and leave targets alive inside what looks like Collector execute range.",
+    "Do not fight while holding roughly 3,000 gold — you will get killed."
    ],
    "win_points": [
     "Engage with a flanking Teleport and delete the carries instantly.",
@@ -8031,8 +8031,8 @@
     "New Hail of Blades: he rates the rework a practical buff, more mid-late damage rather than a nerf."
    ],
    "mistakes": [
-    "Charging into a 1v3 while holding a shutdown; his admitted always-forward judgment.",
-    "Greedily going to place a ward and dying for it is a greedy mistake, whatever he calls it."
+    "Do not charge into a 1v3 while holding a shutdown.",
+    "Do not greedily go to place a ward and die for it."
    ],
    "win_points": [
     "Take bot Tier 1 and Tier 2, then move top and repeat the same thing.",
@@ -8240,8 +8240,8 @@
    ],
    "mistakes": [
     "Continuing to brawl while Trundle's ult is up — treat ult-up and ult-down Trundle as different champions.",
-    "Taking too many tower shots and dying on a dive.",
-    "Alpha Striking Trundle himself once by mistake, risking a chase-down kill."
+    "Do not take too many tower shots and die on a dive.",
+    "Do not Alpha Strike Trundle himself by mistake; you risk a chase-down kill."
    ],
    "win_points": [
     "Watch the map and take free towers the enemy doesn't defend.",
@@ -8308,7 +8308,7 @@
    "mistakes": [
     "Avoid overchases that hand over your shutdown.",
     "Never take long trades — his crits will out-trade you.",
-    "Attacking to force out Tryndamere's ult but failing to finish and dying himself happened once."
+    "Do not attack to force out Tryndamere's ult, fail to finish, and die yourself."
    ],
    "win_points": [
     "With Blade of the Ruined King done and a level lead, take towers and keep side-lane pressure.",
@@ -8360,7 +8360,7 @@
    ],
    "mistakes": [
     "Don't engage without accounting for enemy ults and Exhaust — it turned a play into a mere one-for-one.",
-    "Don't hesitate against Barrier Twisted Fate — decide fast; he wasted his ult escaping."
+    "Don't hesitate against Barrier Twisted Fate — decide fast, or you waste your ult escaping."
    ],
    "win_points": [
     "Dive him on repeat, push him out of lane, take tier 2, then rotate.",
@@ -8411,8 +8411,8 @@
     "After Infinity Edge, build Noonquiver plus a crit cloak for a 95% crit spike before LDR, then Shieldbow for 100% crit."
    ],
    "mistakes": [
-    "Spending Meditate on an enemy ultimate at the end of a tower dive, lacking the damage to finish, and dying.",
-    "Greeding to test his damage in the late game and dying; he admits it was completely his own mistake."
+    "Do not spend Meditate on an enemy ultimate at the end of a tower dive when you lack the damage to finish — you will die.",
+    "Do not greed to test your damage in the late game and die for it."
    ],
    "win_points": [
     "The more the enemy commits numbers to bot, the more freely the rest of the map scales.",
@@ -8462,7 +8462,7 @@
     "Blade of the Ruined King plus Serrated Dirk mesh through lethality; he calls it the most broken combination."
    ],
    "mistakes": [
-    "Getting baited in by Nami's Q and dying in the trade; she outplayed the entry."
+    "Do not get baited in by Nami's Q and die in the trade; she outplays the entry."
    ],
    "win_points": [
     "Prioritize killing the enemy holding the shutdown and reclaim the gold in one go.",
@@ -8647,9 +8647,9 @@
     "Last item Hullbreaker; at full build you one-shot towers."
    ],
    "mistakes": [
-    "Diving without Highlander up was a misplay.",
+    "Do not dive without Highlander up.",
     "Dying with the kill one auto short — calculate your damage before engaging.",
-    "Dying on a dive where Meditate was 0.1 seconds away."
+    "Do not dive when Meditate is still 0.1 seconds away; you die for it."
    ],
    "win_points": [
     "Build a ~50 CS and 2-level lead through farming.",
@@ -8713,7 +8713,7 @@
     "Early, prioritize daggers over boots; be careful with boot purchases."
    ],
    "mistakes": [
-    "Greeding at the timing the enemy takes level 2 got his wave frozen — his own regret.",
+    "Do not greed at the timing the enemy takes level 2 — your wave gets frozen.",
     "A rough start (even missing a cannon) can be rebuilt through farm — that recovery is Yi's strength."
    ],
    "win_points": [
@@ -8762,7 +8762,7 @@
     "Guinsoo's Rageblade third, Terminus fourth — he rates Terminus as the best build even against AP comps."
    ],
    "mistakes": [
-    "Don't get minion-blocked off Varus — he burned Flash for it."
+    "Don't get minion-blocked off Varus, or you burn Flash for it."
    ],
    "win_points": [
     "Titanic Hydra's wave clear gives permanent priority — take every dragon and close with soul.",
@@ -8809,9 +8809,9 @@
     "After two items and the Tier 1 tower, push to Tier 2; if Varus cannot be dove, rotate mid and dive the mid laner instead."
    ],
    "mistakes": [
-    "Trying to bait inside a huge wave was a mistake.",
-    "After spending Highlander just for a short trade, Varus's ultimate came back and he was killed by a Flash engage.",
-    "Flashing in with Alpha Strike to stop a recall but failing to finish; he says he should have gone earlier."
+    "Do not try to bait inside a huge wave.",
+    "Do not spend Highlander just for a short trade — Varus's ultimate comes back and you die to a Flash engage.",
+    "Do not fail to finish after Flashing in with Alpha Strike to stop a recall — go earlier."
    ],
    "win_points": [
     "In teamfights, use this build's durability to soak every enemy skill and survive.",
@@ -8860,7 +8860,7 @@
     "Ravenous Hydra first to absorb and out-sustain Vayne's damage; he calls it one of Yi's strongest, most underrated items."
    ],
    "mistakes": [
-    "Over-diving greedily mid game and turning it into a bad 3-for-1 trade; he admits the greed.",
+    "Do not over-dive greedily mid game and turn it into a bad 3-for-1 trade.",
     "Unnecessary deaths while holding a bounty lose games; be especially careful late."
    ],
    "win_points": [
@@ -9085,9 +9085,9 @@
     "Basically no boots; Tier 1 at most, delayed until after the second item."
    ],
    "mistakes": [
-    "Overstaying in Viego's jungle and dying to enemy collapses.",
-    "Playing a late teamfight poorly and dying to one big ability.",
-    "Committing without a focused target and getting surrounded by four."
+    "Do not overstay in Viego's jungle; you die to enemy collapses.",
+    "Do not play a late teamfight poorly and die to one big ability.",
+    "Do not commit without a focused target; you get surrounded by four."
    ],
    "win_points": [
     "At Atakhan, from a flank position you can also threaten a Smite steal.",
@@ -9192,7 +9192,7 @@
    ],
    "mistakes": [
     "Don't dive blind while enemy CC hovers nearby — check first or you die.",
-    "Don't drop cannon minions — he admits it's a habit and set a goal to take every one."
+    "Don't drop cannon minions; take every one."
    ],
    "win_points": [
     "Dive Viktor on repeat so he never grows, and delay the entire enemy team.",
@@ -9247,9 +9247,9 @@
     "Hail of Blades is the keystone; the reset combo's instant burst is what makes the dives work."
    ],
    "mistakes": [
-    "Miscalculating a dive so Alpha Strike fired too late.",
-    "Greeding and continuing to fight while surrounded by five enemies.",
-    "Diving in expecting his team to follow up, and instantly eating an ultimate."
+    "Do not miscalculate a dive so Alpha Strike fires too late.",
+    "Do not greed and keep fighting while surrounded by five enemies.",
+    "Do not dive in expecting your team to follow up and instantly eat an ultimate."
    ],
    "win_points": [
     "Dive repeatedly even under the Tier 2 tower and build a six-level lead.",
@@ -9299,8 +9299,8 @@
     "Titanic Hydra -> Blade of the Ruined King -> Terminus is the jungle standard; Terminus full-stacks with Q and is very underrated."
    ],
    "mistakes": [
-    "Entering without Double Strike stacked meant no 100-to-0; he missed the kill.",
-    "He admits dying on a dive after wrongly assuming the tower's stacks had reset."
+    "Do not enter without Double Strike stacked; without it there is no 100-to-0 and you miss the kill.",
+    "Do not assume the tower's stacks have reset on a dive; you die for it."
    ],
    "win_points": [
     "Relentless dive pressure denies the enemy any time to scale.",
@@ -9361,7 +9361,7 @@
    ],
    "mistakes": [
     "Fat-fingering Q onto Volibear himself instead of a minion gets you killed.",
-    "Forgetting Serpent's Fang against a shield-heavy comp; it should have been the priority buy.",
+    "Do not forget Serpent's Fang against a shield-heavy comp — it should be the priority buy.",
     "Do not burn both summoner spells right before a drake fight."
    ],
    "win_points": [
@@ -9571,7 +9571,7 @@
    ],
    "mistakes": [
     "Underestimating a behind Wukong's ult one-shot is the key error to avoid.",
-    "Walking up to trade with the enemy jungler unseen — dying loses the entire wave."
+    "Do not walk up to trade with the enemy jungler unseen — dying loses the entire wave."
    ],
    "win_points": [
     "Collect enemy shutdowns yourself and concentrate the gold — that is the axis of the comeback.",
@@ -9618,7 +9618,7 @@
    ],
    "mistakes": [
     "Don't chase expecting your team to follow — you get CC-focused and die doing nothing.",
-    "Don't fail to predict enemy rotations into bot — he died to an unexpected one.",
+    "Don't fail to predict enemy rotations into bot, or you die to an unexpected one.",
     "Don't miscalculate your damage — failing to one-shot a stronger opponent gets you killed in return."
    ],
    "win_points": [
@@ -9674,9 +9674,9 @@
     "Boots are situational: Mercury's Treads, armor boots, or Swiftness boots are all candidates."
    ],
    "mistakes": [
-    "Over-chasing greedily and dying.",
-    "Flashing into Pyke while forgetting the enemy jungler's existence.",
-    "A misplayed opening trade that got his partner killed first and made the lane hard."
+    "Do not over-chase greedily and die.",
+    "Do not Flash into Pyke while forgetting the enemy jungler's existence.",
+    "Do not misplay the opening trade — it gets your partner killed first and makes the lane hard."
    ],
    "win_points": [
     "Play in the window after the enemy's defensive ultimate has been forced out, and collapse their defense.",
@@ -9724,8 +9724,8 @@
     "Titanic Hydra third (auto reset and bulk); Terminus is the fourth-item candidate."
    ],
    "mistakes": [
-    "Entering without confirming Xayah's Barrier and missing a 1-for-1 trade chance; his admitted mistake.",
-    "Overestimating Xayah's ultimate cooldown, Flashing in, and getting killed back; also admitted."
+    "Confirm Xayah's Barrier before entering, or you miss a 1-for-1 trade chance.",
+    "Do not overestimate Xayah's ultimate cooldown and Flash in; you get killed back."
    ],
    "win_points": [
     "Once the support item completes, even 1v2 is possible and bot priority is fully yours.",
@@ -9955,8 +9955,8 @@
    ],
    "mistakes": [
     "Don't overcommit early while ignoring Yasuo's Exhaust.",
-    "Repeatedly teamfighting with a weak team instead of going to a side lane.",
-    "Missing the last auto in a trade and leaving him at 1 HP."
+    "Do not repeatedly teamfight with a weak team; go to a side lane instead.",
+    "Do not miss the last auto in a trade and leave him at 1 HP."
    ],
    "win_points": [
     "Keep pressuring mid, force teamfights, and mass-produce kills.",
@@ -10023,7 +10023,7 @@
     "Nimbus Cloak has good synergy with Yi; early back buys Ruby Crystal and tier 1 boots."
    ],
    "mistakes": [
-    "He admits he misplayed the level 1 fight.",
+    "Do not misplay the level 1 fight.",
     "Losing one wave to a recall is acceptable while the lane itself is won — do not tilt over it."
    ],
    "win_points": [
@@ -10090,8 +10090,8 @@
     "He states he no longer uses the crit build."
    ],
    "mistakes": [
-    "Don't miss Bone Plating's respawn when diving — he calls it a clear mistake.",
-    "Don't let Alpha Strike come up a fraction late inside his cage — he missed a secured kill by 0.1 seconds.",
+    "Don't miss Bone Plating's respawn when diving.",
+    "Don't let Alpha Strike come up a fraction late inside his cage, or you miss a secured kill by 0.1 seconds.",
     "Don't mis-auto a minion when entering a teamfight."
    ],
    "win_points": [
@@ -10140,9 +10140,9 @@
     "Then Blade of the Ruined King, Rageblade, and Titanic Hydra; you also need HP against ultimates like Nautilus's."
    ],
    "mistakes": [
-    "A death that handed over a 1,000 gold bounty and made the game much harder.",
-    "Entering without tracking the enemy jungler's position and dying, despite having wards down.",
-    "Flanking in too early, eating Nautilus's ultimate, and dying; he admits it was his bad."
+    "Do not die and hand over a 1,000 gold bounty — it makes the game much harder.",
+    "Do not enter without tracking the enemy jungler's position and die, despite having wards down.",
+    "Do not flank in too early, eat Nautilus's ultimate, and die."
    ],
    "win_points": [
     "Pressure a side lane to force three or four enemies to respond, freeing the other side of the map.",
@@ -10190,7 +10190,7 @@
     "Blade of the Ruined King -> Titanic Hydra -> Kraken Slayer; Titanic's reset meshes with the support item for absurd damage."
    ],
    "mistakes": [
-    "Getting seen the moment he placed a ward and dying; his admitted mistake.",
+    "Do not get seen the moment you place a ward; you die for it.",
     "Don't follow repeated doomed 2v5-style objective forces; apply side-lane pressure instead."
    ],
    "win_points": [
@@ -10271,7 +10271,7 @@
    ],
    "mistakes": [
     "Do not get stuck half-committed, greedy for both the tower and your survival.",
-    "The first dive could have been executed without dying; settling for one-for-one was the error."
+    "Do not settle for a one-for-one on the first dive — it can be executed without dying."
    ],
    "win_points": [
     "At the LDR spike you can one-shot everyone, including an armor-stacking Zaahen.",
@@ -10317,7 +10317,7 @@
     "Late, you can sell boots for another item; Guardian Angel is the choice."
    ],
    "mistakes": [
-    "Misreading enemy ultimates and ward positions turns dives into one-for-one trades.",
+    "Do not misread enemy ultimates and ward positions; it turns dives into one-for-one trades.",
     "Do not greedily skip dodging a binding with Alpha Strike while chasing; it costs kills."
    ],
    "win_points": [
@@ -10426,8 +10426,8 @@
     "Titanic Hydra completion enables the auto-reset combo one-shot on Zed."
    ],
    "mistakes": [
-    "Slightly misplaying autos on the first dive.",
-    "Repeatedly missing cannon minions."
+    "Do not misplay your autos, even slightly, on the first dive.",
+    "Do not repeatedly miss cannon minions."
    ],
    "win_points": [
     "Repeat dives on the ult-cooldown-difference timer.",
@@ -10476,8 +10476,8 @@
     "Mercury's Treads are an option when you need tenacity."
    ],
    "mistakes": [
-    "Standing in a warded spot and eating the enemy engage caused a death.",
-    "A slow auto-reset combo let Zeri escape — he reflects on the delay.",
+    "Do not stand in a warded spot and eat the enemy engage; it will get you killed.",
+    "Avoid a slow auto-reset combo — the delay lets Zeri escape.",
     "On dives, take the extra tower shot yourself when your partner would die to it."
    ],
    "win_points": [
@@ -10526,7 +10526,7 @@
     "Wit's End third into CC- and slow-heavy comps, Titanic Hydra fourth; Mercurial boots and Guardian Angel for the final fights."
    ],
    "mistakes": [
-    "Don't dive without confirming whether he is holding his ult — he dove and got revived on.",
+    "Don't dive without confirming whether he is holding his ult, or you dive and get revived on.",
     "Don't mis-target Alpha Strike on dives — Qing the minion was correct; the error forced a one-for-one."
    ],
    "win_points": [

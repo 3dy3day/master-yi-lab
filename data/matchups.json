@@ -60,7 +60,14 @@
     "XtZNk3HSzzY",
     "nggL-uxVapI"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/ahri-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "HmgQ3kQzMYQ",
+    "start": 107,
+    "end": 123,
+    "quote": "just going to go for the small trade. Kite away from the charm. Always when"
+   }
   },
   "Akali|TOP": {
    "champion": "Akali",
@@ -101,7 +108,14 @@
    "source_video_ids": [
     "JBBoq-eaAq8"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/akshan-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "JBBoq-eaAq8",
+    "start": 926,
+    "end": 942,
+    "quote": "there. Let's see. Kite away from this guy. Q."
+   }
   },
   "Ambessa|TOP": {
    "champion": "Ambessa",
@@ -143,7 +157,14 @@
    "source_video_ids": [
     "_pINwWmq2gQ"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/amumu-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "_pINwWmq2gQ",
+    "start": 752,
+    "end": 768,
+    "quote": "Aatrox is also here. I have to kite from the ability of the Amumu. You can see"
+   }
   },
   "Annie|TOP": {
    "champion": "Annie",
@@ -158,7 +179,14 @@
    "source_video_ids": [
     "9vHr63X4taY"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/annie-top.mp4",
+   "trade_clip_source": {
+    "video_id": "9vHr63X4taY",
+    "start": 2,
+    "end": 18,
+    "quote": "going to go for a small trade if she walks up. She has one of the highest"
+   }
   },
   "Aphelios + Nami|BOT": {
    "champion": "Aphelios + Nami",
@@ -173,7 +201,14 @@
    "source_video_ids": [
     "2JEs9qaLgpM"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/aphelios-nami-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "2JEs9qaLgpM",
+    "start": 201,
+    "end": 217,
+    "quote": "Let's see if we can go for a trade here. I think I can do a lot of damage to this"
+   }
   },
   "Aphelios + Thresh|BOT": {
    "champion": "Aphelios + Thresh",
@@ -188,7 +223,14 @@
    "source_video_ids": [
     "BTr4cDUHWsA"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/aphelios-thresh-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "BTr4cDUHWsA",
+    "start": 79,
+    "end": 95,
+    "quote": "go on him. Flash after him. And he's absolutely dead. I'm going to kite away"
+   }
   },
   "Aphelios + Zilean|BOT": {
    "champion": "Aphelios + Zilean",
@@ -218,7 +260,14 @@
    "source_video_ids": [
     "AGeH2kE3plg"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/ashe-braum-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "AGeH2kE3plg",
+    "start": 32,
+    "end": 48,
+    "quote": "of experience. Going to queue the Brom queue here and go for a small trade."
+   }
   },
   "Ashe + Milio|SUP": {
    "champion": "Ashe + Milio",
@@ -234,7 +283,14 @@
     "uG4s0Uf7GXs",
     "vWFDq6I_654"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/ashe-milio-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "uG4s0Uf7GXs",
+    "start": 13,
+    "end": 29,
+    "quote": "level one to be honest. So, I'm going to go for a small trade. Ash instantly uses"
+   }
   },
   "Ashe|BOT": {
    "champion": "Ashe",
@@ -264,7 +320,14 @@
    "source_video_ids": [
     "PePEpT4qMXo"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/aurelion-sol-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "PePEpT4qMXo",
+    "start": 13,
+    "end": 29,
+    "quote": "think it's easier in the early game, but he can kite you very very well in the"
+   }
   },
   "Bel'Veth|JG": {
    "champion": "Bel'Veth",
@@ -279,7 +342,14 @@
    "source_video_ids": [
     "B0kz_RmzrNY"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/bel-veth-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "B0kz_RmzrNY",
+    "start": 263,
+    "end": 279,
+    "quote": "minion instead of on him. Kite a little bit away. He used his W since he thought"
+   }
   },
   "Blitzcrank|TOP": {
    "champion": "Blitzcrank",
@@ -338,7 +408,14 @@
    "source_video_ids": [
     "kVbcAGujwH0"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/brand-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "kVbcAGujwH0",
+    "start": 23,
+    "end": 39,
+    "quote": "Kind of messed up there. Go for a small thread. Try to kite a little bit in and"
+   }
   },
   "Briar|JG": {
    "champion": "Briar",
@@ -355,7 +432,14 @@
     "oNttm58r1Fc",
     "sOPG2s7o4Z0"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/briar-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "oNttm58r1Fc",
+    "start": 101,
+    "end": 117,
+    "quote": "think I can do much against him. Just going to go for a small trade with him."
+   }
   },
   "Briar|TOP": {
    "champion": "Briar",
@@ -385,7 +469,14 @@
    "source_video_ids": [
     "0WqJBME47og"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/caitlyn-brand-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "0WqJBME47og",
+    "start": 354,
+    "end": 370,
+    "quote": "away from the Q. Beautiful. We take 60% of his HP in a small trade in a 1v2"
+   }
   },
   "Caitlyn + Braum|BOT": {
    "champion": "Caitlyn + Braum",
@@ -400,7 +491,14 @@
    "source_video_ids": [
     "iR4ymCjMoEU"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/caitlyn-braum-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "iR4ymCjMoEU",
+    "start": 463,
+    "end": 479,
+    "quote": "little bit. I'm going to kite a little bit from the"
+   }
   },
   "Caitlyn + Rakan|SUP": {
    "champion": "Caitlyn + Rakan",
@@ -415,7 +513,14 @@
    "source_video_ids": [
     "qM2O0xuJFMk"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/caitlyn-rakan-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "qM2O0xuJFMk",
+    "start": 16,
+    "end": 32,
+    "quote": "for the web instantly. I kind of want to go for a small trade kite away from the"
+   }
   },
   "Caitlyn + Zoe|SUP": {
    "champion": "Caitlyn + Zoe",
@@ -430,7 +535,14 @@
    "source_video_ids": [
     "jcBXo5sqQOI"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/caitlyn-zoe-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "jcBXo5sqQOI",
+    "start": 1526,
+    "end": 1542,
+    "quote": "I wonder if I can go for a small trade with the Mundo just to test my damage on"
+   }
   },
   "Caitlyn|TOP": {
    "champion": "Caitlyn",
@@ -558,7 +670,14 @@
    "source_video_ids": [
     "PAsFvQgrARk"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/corki-top.mp4",
+   "trade_clip_source": {
+    "video_id": "PAsFvQgrARk",
+    "start": 14,
+    "end": 30,
+    "quote": "starts W. Okay, we both get the small trade off."
+   }
   },
   "Darius|TOP": {
    "champion": "Darius",
@@ -617,7 +736,14 @@
    "source_video_ids": [
     "SSoEIa8n7Bo"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/diana-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "SSoEIa8n7Bo",
+    "start": 491,
+    "end": 507,
+    "quote": "to take the red buff into all the way ganking the top side. Kite away from the"
+   }
   },
   "Diana|TOP": {
    "champion": "Diana",
@@ -647,7 +773,14 @@
    "source_video_ids": [
     "e585t8cVYVQ"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/dr-mundo-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "e585t8cVYVQ",
+    "start": 93,
+    "end": 109,
+    "quote": "will kite to towards the van side right now. We should be able to fight this"
+   }
   },
   "Dr. Mundo|TOP": {
    "champion": "Dr. Mundo",
@@ -700,7 +833,14 @@
    "source_video_ids": [
     "-lC3aX_xges"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/draven-pyke-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "-lC3aX_xges",
+    "start": 308,
+    "end": 324,
+    "quote": "forcing 2v2s right now. Let's h go for a trade into this uh draven and back off"
+   }
   },
   "Draven|TOP": {
    "champion": "Draven",
@@ -731,7 +871,14 @@
    "source_video_ids": [
     "JRymrjqZwjw"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/ekko-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "JRymrjqZwjw",
+    "start": 36,
+    "end": 52,
+    "quote": "kite a little bit away from him. Beautiful. Beautiful. Got half of his"
+   }
   },
   "Ekko|TOP": {
    "champion": "Ekko",
@@ -769,7 +916,14 @@
    "source_video_ids": [
     "aZOBy8bQ3-4"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/evelynn-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "aZOBy8bQ3-4",
+    "start": 1202,
+    "end": 1218,
+    "quote": "shot kite a little bit away with my Yamomas then go in again Q to the Lulu"
+   }
   },
   "Fiddlesticks|JG": {
    "champion": "Fiddlesticks",
@@ -784,7 +938,14 @@
    "source_video_ids": [
     "30lwrqEavB4"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/fiddlesticks-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "30lwrqEavB4",
+    "start": 857,
+    "end": 873,
+    "quote": "miserable. Okay, maybe I just entered Q to the ATX here and go for a small trade"
+   }
   },
   "Fiora|TOP": {
    "champion": "Fiora",
@@ -958,7 +1119,14 @@
    "source_video_ids": [
     "7bESCSky2vc"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/gragas-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "7bESCSky2vc",
+    "start": 219,
+    "end": 235,
+    "quote": "against the Amumu. I need my Aatrox to wake up. Going to go for a small trade"
+   }
   },
   "Gragas|TOP": {
    "champion": "Gragas",
@@ -999,7 +1167,14 @@
    "source_video_ids": [
     "JIogmPajUq4"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/graves-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "JIogmPajUq4",
+    "start": 860,
+    "end": 876,
+    "quote": "myself. And I trade them for that. I don't uh mind trading objectives. I"
+   }
   },
   "Gwen|JG": {
    "champion": "Gwen",
@@ -1014,7 +1189,14 @@
    "source_video_ids": [
     "CGYFFnF6mvg"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/gwen-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "CGYFFnF6mvg",
+    "start": 470,
+    "end": 486,
+    "quote": "Smite Q auto kill kite away. Still have my W for the last tower shot if I need."
+   }
   },
   "Gwen|MID": {
    "champion": "Gwen",
@@ -1029,7 +1211,14 @@
    "source_video_ids": [
     "8SvzV6Cm0iA"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/gwen-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "8SvzV6Cm0iA",
+    "start": 96,
+    "end": 112,
+    "quote": "want to freeze too much. I just want to freeze until I get a small trade off on"
+   }
   },
   "Gwen|TOP": {
    "champion": "Gwen",
@@ -1072,7 +1261,14 @@
    "source_video_ids": [
     "yzggDuhvip8"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/hecarim-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "yzggDuhvip8",
+    "start": 1073,
+    "end": 1089,
+    "quote": "the silence now. So I'm feel I'm safe to go in kite away from the hem ultimate"
+   }
   },
   "Heimerdinger|TOP": {
    "champion": "Heimerdinger",
@@ -1102,7 +1298,14 @@
    "source_video_ids": [
     "VVezL3YXbfo"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/hwei-nautilus-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "VVezL3YXbfo",
+    "start": 1096,
+    "end": 1112,
+    "quote": "amount of damage. We're actually getting kited really,"
+   }
   },
   "Hwei|MID": {
    "champion": "Hwei",
@@ -1118,7 +1321,14 @@
     "gTd2VCNp4cc",
     "hX_-Vzv6v4E"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/hwei-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "hX_-Vzv6v4E",
+    "start": 15,
+    "end": 31,
+    "quote": "think I will get the level two kill as usual though. We go for a small trade as"
+   }
   },
   "Illaoi|TOP": {
    "champion": "Illaoi",
@@ -1192,7 +1402,14 @@
     "FX3gRxS7C9s",
     "Ub7jqOslAJw"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/jarvan-iv-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "FX3gRxS7C9s",
+    "start": 789,
+    "end": 805,
+    "quote": "double strike then go for a small trade with the malify. Maybe a full trade to"
+   }
   },
   "Jax|JG": {
    "champion": "Jax",
@@ -1209,7 +1426,14 @@
     "kNaTD5e8DlI",
     "qRDntHK9qcA"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/jax-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "kNaTD5e8DlI",
+    "start": 475,
+    "end": 491,
+    "quote": "He missed his Q here. Yeah, we just go for a small trade."
+   }
   },
   "Jax|TOP": {
    "champion": "Jax",
@@ -1259,7 +1483,14 @@
    "source_video_ids": [
     "0gbmTCwXK9Q"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/jayce-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "0gbmTCwXK9Q",
+    "start": 288,
+    "end": 304,
+    "quote": "I &gt;&gt; think we need a small trade first"
+   }
   },
   "Jayce|TOP": {
    "champion": "Jayce",
@@ -1307,7 +1538,14 @@
    "source_video_ids": [
     "ttwR5PVIDs8"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/jhin-ashe-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "ttwR5PVIDs8",
+    "start": 576,
+    "end": 592,
+    "quote": "tricky game. We're going to go for a small trade with the gen. Yep, just a"
+   }
   },
   "Jhin + Rakan|BOT": {
    "champion": "Jhin + Rakan",
@@ -1337,7 +1575,14 @@
    "source_video_ids": [
     "Sx2Wt6kDZgQ"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/jinx-braum-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "Sx2Wt6kDZgQ",
+    "start": 1607,
+    "end": 1623,
+    "quote": "here. This guy actually lands his uh tornado on me. Let's try to kite a"
+   }
   },
   "Jinx + Karma|SUP": {
    "champion": "Jinx + Karma",
@@ -1352,7 +1597,14 @@
    "source_video_ids": [
     "ACqTSBmUYSE"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/jinx-karma-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "ACqTSBmUYSE",
+    "start": 164,
+    "end": 180,
+    "quote": "W auto. We kill her. Can we kite away? Oh my god, this damage is insane. We"
+   }
   },
   "Jinx + Nami|SUP": {
    "champion": "Jinx + Nami",
@@ -1367,7 +1619,14 @@
    "source_video_ids": [
     "yMBKBaZard0"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/jinx-nami-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "yMBKBaZard0",
+    "start": 150,
+    "end": 166,
+    "quote": "70% of her HP basically in a small trade. And we wanted to recall anyway,"
+   }
   },
   "Jinx + Renata Glasc|BOT": {
    "champion": "Jinx + Renata Glasc",
@@ -1382,7 +1641,14 @@
    "source_video_ids": [
     "skjtnOrg5D4"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/jinx-renata-glasc-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "skjtnOrg5D4",
+    "start": 403,
+    "end": 419,
+    "quote": "Okay, let's see if we can look for a trade here. We take 60% of her HP and"
+   }
   },
   "Jinx|BOT": {
    "champion": "Jinx",
@@ -1451,7 +1717,14 @@
    "source_video_ids": [
     "R4HaKMqYnGU"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/kai-sa-lulu-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "R4HaKMqYnGU",
+    "start": 476,
+    "end": 492,
+    "quote": "trade with the Kaiser. Throw the entire shield. By the way, we take 60% of her"
+   }
   },
   "Kai'Sa + Nami|SUP": {
    "champion": "Kai'Sa + Nami",
@@ -1466,7 +1739,14 @@
    "source_video_ids": [
     "bnkt39A13vI"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/kai-sa-nami-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "bnkt39A13vI",
+    "start": 84,
+    "end": 100,
+    "quote": "Beautiful. Kite a little bit back here. The reason"
+   }
   },
   "Kai'Sa + Nautilus|SUP": {
    "champion": "Kai'Sa + Nautilus",
@@ -1481,7 +1761,14 @@
    "source_video_ids": [
     "Oi3VfP-uXXI"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/kai-sa-nautilus-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "Oi3VfP-uXXI",
+    "start": 33,
+    "end": 49,
+    "quote": "and we will try to go for a trade with the with them here. Go for a small trade"
+   }
   },
   "Kai'Sa + Pyke|BOT": {
    "champion": "Kai'Sa + Pyke",
@@ -1496,7 +1783,14 @@
    "source_video_ids": [
     "bouSVgPAcjs"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/kai-sa-pyke-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "bouSVgPAcjs",
+    "start": 18,
+    "end": 34,
+    "quote": "for him. I don't think I win against Kaisa 1 v one here. I'm trying to kite"
+   }
   },
   "Kai'Sa + Thresh|SUP": {
    "champion": "Kai'Sa + Thresh",
@@ -1511,7 +1805,14 @@
    "source_video_ids": [
     "NrjR5Nt6SOU"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/kai-sa-thresh-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "NrjR5Nt6SOU",
+    "start": 14,
+    "end": 30,
+    "quote": "We want to trade with them aggressively here in the early game. I think with"
+   }
   },
   "Kai'Sa + Vel'Koz|SUP": {
    "champion": "Kai'Sa + Vel'Koz",
@@ -1526,7 +1827,14 @@
    "source_video_ids": [
     "OE21mm2wyHY"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/kai-sa-vel-koz-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "OE21mm2wyHY",
+    "start": 119,
+    "end": 135,
+    "quote": "Going to queue to the kais and go for a small trade. Beautiful kite a little bit"
+   }
   },
   "Kai'Sa|TOP": {
    "champion": "Kai'Sa",
@@ -1565,7 +1873,14 @@
    "source_video_ids": [
     "TSyjBnraAq0"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/kalista-shen-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "TSyjBnraAq0",
+    "start": 642,
+    "end": 658,
+    "quote": "We should be able to kill her. Kite away after from the Hecrim side. We should"
+   }
   },
   "Karma|TOP": {
    "champion": "Karma",
@@ -1596,7 +1911,14 @@
     "VL-sGDmfZRs",
     "r7ziaaJVz_I"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/karthus-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "VL-sGDmfZRs",
+    "start": 323,
+    "end": 339,
+    "quote": "fight. Auto W to one more kite away from the mill. Good queue from the locks."
+   }
   },
   "Kassadin|MID": {
    "champion": "Kassadin",
@@ -1657,7 +1979,14 @@
     "ZUYL2pef5c4",
     "ym8KafhMurw"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/katarina-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "ZUYL2pef5c4",
+    "start": 19,
+    "end": 35,
+    "quote": "small trade. Just casually taking 90% of her HP in two trades. Absolutely"
+   }
   },
   "Kayle|MID": {
    "champion": "Kayle",
@@ -1727,7 +2056,14 @@
     "qG8xy3O5Rgs",
     "vMzWTsMXHmE"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/kayn-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "vMzWTsMXHmE",
+    "start": 402,
+    "end": 418,
+    "quote": "Q to the Zilean and go for a small trade or even one shot him. I don't know."
+   }
   },
   "Kennen|TOP": {
    "champion": "Kennen",
@@ -1820,7 +2156,14 @@
     "-taO5cXIvQc",
     "_ISfJzhVBvQ"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/lee-sin-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "-taO5cXIvQc",
+    "start": 582,
+    "end": 598,
+    "quote": "We're going to go for a small trade with the lease and if he goes in, I'm going"
+   }
   },
   "Lee Sin|TOP": {
    "champion": "Lee Sin",
@@ -1904,7 +2247,14 @@
    "source_video_ids": [
     "bGwgTvRMLus"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/lucian-braum-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "bGwgTvRMLus",
+    "start": 79,
+    "end": 95,
+    "quote": "kite away. Flash out. Go to the bum side."
+   }
   },
   "Malphite|TOP": {
    "champion": "Malphite",
@@ -1968,7 +2318,14 @@
    "source_video_ids": [
     "VBYjCdMEe1o"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/malzahar-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "VBYjCdMEe1o",
+    "start": 28,
+    "end": 44,
+    "quote": "here. Kite in and back to try and get extra autos, but he backs off. Nice"
+   }
   },
   "Malzahar|TOP": {
    "champion": "Malzahar",
@@ -2093,7 +2450,14 @@
     "guAHyff1SUM",
     "sXyeQOKx0NU"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/naafiri-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "guAHyff1SUM",
+    "start": 216,
+    "end": 232,
+    "quote": "then Q. Beautiful. Karma uses her heal. Kite a little bit away from her. Am I"
+   }
   },
   "Nasus|TOP": {
    "champion": "Nasus",
@@ -2166,7 +2530,14 @@
    "source_video_ids": [
     "jL0s5zucxWk"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/nidalee-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "jL0s5zucxWk",
+    "start": 315,
+    "end": 331,
+    "quote": "this game to be honest, but I think with the build, I should be able to kite them"
+   }
   },
   "Nocturne|TOP": {
    "champion": "Nocturne",
@@ -2203,7 +2574,14 @@
    "source_video_ids": [
     "9nyCCaFlOvI"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/olaf-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "9nyCCaFlOvI",
+    "start": 842,
+    "end": 858,
+    "quote": "We're going to queue to the Nautilus here and go for a small trade. Maybe we"
+   }
   },
   "Olaf|TOP": {
    "champion": "Olaf",
@@ -2397,7 +2775,14 @@
     "550xSl-5LY8",
     "xzMQrWE94AE"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/rammus-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "550xSl-5LY8",
+    "start": 756,
+    "end": 772,
+    "quote": "W here. He has thrill already. I &gt;&gt; think I will go for a small trade with"
+   }
   },
   "Rammus|TOP": {
    "champion": "Rammus",
@@ -2412,7 +2797,14 @@
    "source_video_ids": [
     "PUp2n2jzDcw"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/rammus-top.mp4",
+   "trade_clip_source": {
+    "video_id": "PUp2n2jzDcw",
+    "start": 237,
+    "end": 253,
+    "quote": "This going to last hit for now. Maybe I can go for a small trade if he walks up"
+   }
   },
   "Renekton|TOP": {
    "champion": "Renekton",
@@ -2470,7 +2862,14 @@
    "source_video_ids": [
     "n9N2P1_Oxwk"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/rengar-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "n9N2P1_Oxwk",
+    "start": 33,
+    "end": 49,
+    "quote": "both Sums like that. Okay, let's go on the ringer here. Go for a small trade."
+   }
   },
   "Riven|TOP": {
    "champion": "Riven",
@@ -2548,7 +2947,14 @@
     "8flafP9iUbw",
     "L1Ds2ZTzNUs"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/ryze-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "L1Ds2ZTzNUs",
+    "start": 93,
+    "end": 109,
+    "quote": "We're going to go for a small trade with him. Okay, we take half of his HP. Now"
+   }
   },
   "Ryze|TOP": {
    "champion": "Ryze",
@@ -2647,7 +3053,14 @@
    "source_video_ids": [
     "vYKBbe7EO9E"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/shaco-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "vYKBbe7EO9E",
+    "start": 590,
+    "end": 606,
+    "quote": "Auto Titanic Q insta one shot kite a little bit away. Look how tanky I am."
+   }
   },
   "Shaco|TOP": {
    "champion": "Shaco",
@@ -2807,7 +3220,14 @@
    "source_video_ids": [
     "V6TXspSTdIk"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/smolder-milio-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "V6TXspSTdIk",
+    "start": 329,
+    "end": 345,
+    "quote": "bot side. We go for a small trade with the Smolder. Get some of his HP, then"
+   }
   },
   "Smolder + Pyke|SUP": {
    "champion": "Smolder + Pyke",
@@ -2822,7 +3242,14 @@
    "source_video_ids": [
     "fpIBpTjiVY0"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/smolder-pyke-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "fpIBpTjiVY0",
+    "start": 16,
+    "end": 32,
+    "quote": "for a small trade here. I kind of messed up here. I messed up a little bit. All"
+   }
   },
   "Smolder + Thresh|BOT": {
    "champion": "Smolder + Thresh",
@@ -2837,7 +3264,14 @@
    "source_video_ids": [
     "a4dQ64rKKcs"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/smolder-thresh-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "a4dQ64rKKcs",
+    "start": 17,
+    "end": 33,
+    "quote": "against the Smolder and Thresh. I'm going to queue and go for a small trade."
+   }
   },
   "Smolder|TOP": {
    "champion": "Smolder",
@@ -2876,7 +3310,14 @@
    "source_video_ids": [
     "uVj5p1LCjHk"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/soraka-top.mp4",
+   "trade_clip_source": {
+    "video_id": "uVj5p1LCjHk",
+    "start": 183,
+    "end": 199,
+    "quote": "minion and Zap. We go for a small trade. I think I'm just going to die sadly,"
+   }
   },
   "Swain|MID": {
    "champion": "Swain",
@@ -2891,7 +3332,14 @@
    "source_video_ids": [
     "PI0sn0eaqjU"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/swain-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "PI0sn0eaqjU",
+    "start": 85,
+    "end": 101,
+    "quote": "to kite away from the E of the SW better. I thought Viber walked all the"
+   }
   },
   "Swain|TOP": {
    "champion": "Swain",
@@ -2932,7 +3380,14 @@
     "uze5OQYEy1M",
     "zbMXi-IfjXI"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/sylas-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "oS7pXgnaG8M",
+    "start": 113,
+    "end": 129,
+    "quote": "movement speed as well. Okay, I'm going to go for a small trade if this guy"
+   }
   },
   "Sylas|TOP": {
    "champion": "Sylas",
@@ -2969,7 +3424,14 @@
    "source_video_ids": [
     "3hj4qg5uXgY"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/syndra-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "3hj4qg5uXgY",
+    "start": 196,
+    "end": 212,
+    "quote": "her stun. Go for a queue and a small trade afterwards. Yeah, this Alistister"
+   }
   },
   "Syndra|TOP": {
    "champion": "Syndra",
@@ -2984,7 +3446,14 @@
    "source_video_ids": [
     "n_fyZg7eqgM"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/syndra-top.mp4",
+   "trade_clip_source": {
+    "video_id": "n_fyZg7eqgM",
+    "start": 380,
+    "end": 396,
+    "quote": "Can I look for the trade against her? Guys, guys, look at this. Okay, look at"
+   }
   },
   "Tahm Kench + Brand|BOT": {
    "champion": "Tahm Kench + Brand",
@@ -2999,7 +3468,14 @@
    "source_video_ids": [
     "gEKa5PVlvw0"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/tahm-kench-brand-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "gEKa5PVlvw0",
+    "start": 100,
+    "end": 116,
+    "quote": "Okay, we're going to go for a small trade. Maybe we can even look for the BL"
+   }
   },
   "Tahm Kench|TOP": {
    "champion": "Tahm Kench",
@@ -3078,7 +3554,14 @@
    "source_video_ids": [
     "d8RTd48Gflw"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/tristana-camille-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "d8RTd48Gflw",
+    "start": 18,
+    "end": 34,
+    "quote": "go for a small trade with them. One more auto. Back off a little bit. We should"
+   }
   },
   "Tristana + Morgana|BOT": {
    "champion": "Tristana + Morgana",
@@ -3093,7 +3576,14 @@
    "source_video_ids": [
     "hHx7FHbG-w8"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/tristana-morgana-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "hHx7FHbG-w8",
+    "start": 18,
+    "end": 34,
+    "quote": "all right, Nami gets hit by the Morgana Q. We're going to go for a small trade"
+   }
   },
   "Tristana + Rakan|BOT": {
    "champion": "Tristana + Rakan",
@@ -3108,7 +3598,14 @@
    "source_video_ids": [
     "lcHrXU4FWf8"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/tristana-rakan-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "lcHrXU4FWf8",
+    "start": 23,
+    "end": 39,
+    "quote": "and go for a small trade again. Good flash. Ooh, doesn't land sadly."
+   }
   },
   "Tristana|TOP": {
    "champion": "Tristana",
@@ -3209,7 +3706,14 @@
    "source_video_ids": [
     "izmjlQNBLkQ"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/twisted-fate-top.mp4",
+   "trade_clip_source": {
+    "video_id": "izmjlQNBLkQ",
+    "start": 13,
+    "end": 29,
+    "quote": "top lane and a lot of people are copying him. We're going to go for a small trade"
+   }
   },
   "Twitch + Alistar|BOT": {
    "champion": "Twitch + Alistar",
@@ -3224,7 +3728,14 @@
    "source_video_ids": [
     "FLjWSV3RiCc"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/twitch-alistar-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "FLjWSV3RiCc",
+    "start": 101,
+    "end": 117,
+    "quote": "right, let's see. I'm going to go for a small trade"
+   }
   },
   "Twitch + Nami|BOT": {
    "champion": "Twitch + Nami",
@@ -3239,7 +3750,14 @@
    "source_video_ids": [
     "uME7mXE3ruQ"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/twitch-nami-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "uME7mXE3ruQ",
+    "start": 494,
+    "end": 510,
+    "quote": "Twitch might al us here. I don't think we can trade with them since they took"
+   }
   },
   "Twitch + Soraka|SUP": {
    "champion": "Twitch + Soraka",
@@ -3254,7 +3772,14 @@
    "source_video_ids": [
     "jGDAKB56Axc"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/twitch-soraka-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "jGDAKB56Axc",
+    "start": 44,
+    "end": 60,
+    "quote": "one-shot them both. Here, we go for another small trade. I'm actually going"
+   }
   },
   "Twitch + Swain|SUP": {
    "champion": "Twitch + Swain",
@@ -3354,7 +3879,14 @@
    "source_video_ids": [
     "hluChUhEFUg"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/varus-leona-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "hluChUhEFUg",
+    "start": 62,
+    "end": 78,
+    "quote": "wave push into us so we can go for another trade if they walk up."
+   }
   },
   "Varus|TOP": {
    "champion": "Varus",
@@ -3385,7 +3917,14 @@
    "source_video_ids": [
     "-zh6L3wahKU"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/vayne-thresh-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "-zh6L3wahKU",
+    "start": 683,
+    "end": 699,
+    "quote": "on the way. Kite a little bit like this. H of blades insta one shots her. We're"
+   }
   },
   "Vayne|TOP": {
    "champion": "Vayne",
@@ -3436,7 +3975,14 @@
    "source_video_ids": [
     "tQ8cY-bJ_Qg"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/veigar-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "tQ8cY-bJ_Qg",
+    "start": 1032,
+    "end": 1048,
+    "quote": "her. Kite away to the fight here in the river. Warwick uses his alult. We can't"
+   }
   },
   "Vex + Karma|BOT": {
    "champion": "Vex + Karma",
@@ -3451,7 +3997,14 @@
    "source_video_ids": [
     "F76GQrCr4bU"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/vex-karma-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "F76GQrCr4bU",
+    "start": 1204,
+    "end": 1220,
+    "quote": "Jinx. So let's get into it. I think I'm going to go for a trade here. Insta"
+   }
   },
   "Viego|JG": {
    "champion": "Viego",
@@ -3491,7 +4044,14 @@
    "source_video_ids": [
     "dmFLMLjUNO0"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/viego-top.mp4",
+   "trade_clip_source": {
+    "video_id": "dmFLMLjUNO0",
+    "start": 61,
+    "end": 77,
+    "quote": "kill here on the Viego. I said small trade, but I just got the entire kill."
+   }
   },
   "Viktor|MID": {
    "champion": "Viktor",
@@ -3507,7 +4067,14 @@
     "KapdQJZO0bY",
     "_MmQ_YCppZM"
    ],
-   "rating": "Easy"
+   "rating": "Easy",
+   "trade_clip": "assets/clips/viktor-mid.mp4",
+   "trade_clip_source": {
+    "video_id": "KapdQJZO0bY",
+    "start": 9,
+    "end": 25,
+    "quote": "So, in this match up I basically try to just go for small trades and that level"
+   }
   },
   "Vladimir|TOP": {
    "champion": "Vladimir",
@@ -3547,7 +4114,14 @@
    "source_video_ids": [
     "lDuWOESyUKE"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/volibear-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "lDuWOESyUKE",
+    "start": 167,
+    "end": 183,
+    "quote": "Gwen uses her Q. Let's go. Going to go for a small trade. I probably cannot"
+   }
   },
   "Volibear|TOP": {
    "champion": "Volibear",
@@ -3590,7 +4164,14 @@
     "4B5FJPIeRCA",
     "XPkq5BsAfa8"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/warwick-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "4B5FJPIeRCA",
+    "start": 689,
+    "end": 705,
+    "quote": "Going to go for a small trade with her, then kill out to the minions. Uses her"
+   }
   },
   "Warwick|TOP": {
    "champion": "Warwick",
@@ -3669,7 +4250,14 @@
    "source_video_ids": [
     "ROBFgPSoLlk"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/xayah-nautilus-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "ROBFgPSoLlk",
+    "start": 11,
+    "end": 27,
+    "quote": "us. We're going to go for the Nautilus for a small trade."
+   }
   },
   "Xayah + Pyke|BOT": {
    "champion": "Xayah + Pyke",
@@ -3685,7 +4273,14 @@
     "QrpPqdD2SJI",
     "yQfopGoJ3cA"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/xayah-pyke-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "yQfopGoJ3cA",
+    "start": 103,
+    "end": 119,
+    "quote": "trade here, I think, with my Senna. One more auto. Nice. Beautiful. Beautiful."
+   }
   },
   "Xayah + Pyke|SUP": {
    "champion": "Xayah + Pyke",
@@ -3700,7 +4295,14 @@
    "source_video_ids": [
     "gRI-Dsc284s"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/xayah-pyke-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "gRI-Dsc284s",
+    "start": 42,
+    "end": 58,
+    "quote": "small trade. Kite a little bit away. Okay, good kiting. Good kiting. I think"
+   }
   },
   "Xerath|MID": {
    "champion": "Xerath",
@@ -3889,7 +4491,14 @@
    "source_video_ids": [
     "O0Se6fH7n3M"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/yunara-nautilus-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "O0Se6fH7n3M",
+    "start": 126,
+    "end": 142,
+    "quote": "Beautiful. Kite a little bit away. I have my flash still. If you uses her"
+   }
   },
   "Yunara + Neeko|SUP": {
    "champion": "Yunara + Neeko",
@@ -3904,7 +4513,14 @@
    "source_video_ids": [
     "TVC5QYmvvPI"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/yunara-neeko-sup.mp4",
+   "trade_clip_source": {
+    "video_id": "TVC5QYmvvPI",
+    "start": 1412,
+    "end": 1428,
+    "quote": "I'm going to queue him here and go for a small trade if he walks up. Kite a"
+   }
   },
   "Zaahen|TOP": {
    "champion": "Zaahen",
@@ -3968,7 +4584,14 @@
    "source_video_ids": [
     "C0cm7WAFA8A"
    ],
-   "rating": "N/A"
+   "rating": "N/A",
+   "trade_clip": "assets/clips/zac-jg.mp4",
+   "trade_clip_source": {
+    "video_id": "C0cm7WAFA8A",
+    "start": 1931,
+    "end": 1947,
+    "quote": "small trade. Q to the ASO kite away from from the Morana ability again. Dance"
+   }
   },
   "Zac|TOP": {
    "champion": "Zac",
@@ -4028,7 +4651,14 @@
    "source_video_ids": [
     "HnO4GGJbe5Y"
    ],
-   "rating": "Very Easy"
+   "rating": "Very Easy",
+   "trade_clip": "assets/clips/zeri-nunu-bot.mp4",
+   "trade_clip_source": {
+    "video_id": "HnO4GGJbe5Y",
+    "start": 291,
+    "end": 307,
+    "quote": "Kite away from the ZW. Okay, we should recall right now. I have so much gold."
+   }
   },
   "Zilean|TOP": {
    "champion": "Zilean",
@@ -4043,7 +4673,14 @@
    "source_video_ids": [
     "Va0NafRUYEE"
    ],
-   "rating": "Hard"
+   "rating": "Hard",
+   "trade_clip": "assets/clips/zilean-top.mp4",
+   "trade_clip_source": {
+    "video_id": "Va0NafRUYEE",
+    "start": 120,
+    "end": 136,
+    "quote": "small trade if he walks up. My double strike. Go to the bush so the CS can't"
+   }
   }
  },
  "kb_version": "1.8"

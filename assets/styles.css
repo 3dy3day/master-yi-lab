@@ -437,3 +437,33 @@ ul.points li::marker { color: var(--gold); }
   border-radius: 2px;
   margin-left: 10px;
 }
+
+/* ---- shadcn-style pass: card surfaces, one radius system, packed columns ----
+   Tokens follow shadcn/ui's dark theme: card is a raised surface over the
+   background, borders are a soft 10% line, radius is a single 10px scale. */
+:root { --radius: 10px; --card: #0e1e38; }
+.field {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 13px 16px 11px;
+  margin: 0 0 14px;
+}
+.field .sec-label { border-top: none; padding-top: 0; margin-top: 0; }
+.field p:last-child, .field ul:last-child { margin-bottom: 2px; }
+@media (min-width: 1500px) {
+  .fields { display: block; column-count: 2; column-gap: 16px; }
+  .field { break-inside: avoid; }
+  .fields .trade-ex, .fields .trade-ex video { max-width: none; }
+}
+/* grids size cards to their content instead of stretching rows */
+.tech-grid, .draft-results { align-items: start; }
+/* one radius system on every surface */
+.card { border-radius: 8px; margin: 0 6px 6px; border: 1px solid transparent; }
+.card.selected { border-color: var(--accent); }
+.list { padding-top: 6px; }
+.kit, .tech, .draft-card, .draft-picker, .slot-btn { border-radius: var(--radius); }
+#search, .lane, .mode, .lang-switch { border-radius: 8px; }
+.skill video, .trade-ex video, .tech video { border-radius: 6px; }
+/* kit band a touch shorter so short descriptions fill their row */
+@media (min-width: 1700px) { .skill video { height: 108px; } }

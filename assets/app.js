@@ -141,7 +141,7 @@ function sourcesHtml(m) {
   if (!ids.length) return "";
   const links = ids.map((id, i) =>
     `<a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">${t().game(i)}</a>`).join("");
-  return `<h3 class="sec-label">${t().sources}</h3><p class="sources">${links}</p>`;
+  return `<section class="field"><h3 class="sec-label">${t().sources}</h3><p class="sources">${links}</p></section>`;
 }
 function skillsHtml(champion) {
   const a = abilities[champion];
@@ -189,9 +189,9 @@ function render() {
     ${richFieldHtml(t().items, "", sel.items_runes)}
     ${richFieldHtml(t().win, sel.win_condition, sel.win_points)}
     ${richFieldHtml(t().mistakes, "", sel.mistakes)}
+    ${sourcesHtml(sel)}
     ${tradeExamplesHtml(sel)}
     </div>
-    ${sourcesHtml(sel)}
     ${skillsHtml(sel.champion)}`;
   detail.scrollTop = 0;
   const kit = detail.querySelector(".kit");

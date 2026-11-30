@@ -3,8 +3,8 @@
 **Pick your opponent. Get the trade plan on one card — before the game starts.**
 
 A pre-game matchup reference for Master Yi players, built from a knowledge base
-distilled from 505 analysed videos (9,916 extracted points) of the Master Yi
-one-trick channel MonsterSSSLab.
+distilled from 856 analysed videos of the Master Yi one-trick creator
+Monster SSS — his main channel Monster SSS and his MonsterSSSLab channel.
 
 ## What it does
 
@@ -60,8 +60,10 @@ python3 -m http.server 8000
 
 ## Data
 
-- Source: Master Yi KB v1.7 — 505 notes / 495 included / 9,916 points,
-  96 matchups across 93 champions (TOP 82, BOT 7, MID 4, JG 3).
+- Source: Master Yi KB v1.8 — 856 notes (800 used), 190 matchups across
+  162 champion entries / 140 individual champions
+  (TOP 90, BOT 33, JG 28, MID 20, SUP 19). BOT and SUP entries include
+  duo matchups ("ADC + support") as the creator covers them.
 - `tools/build_data.py` regenerates `data/matchups.json` from the overlay's
   bundled data, keeping only pre-game fields.
 - `data/abilities.json` (opponent kits, portraits, icons) comes from Riot's
@@ -96,19 +98,20 @@ the repository is public under the MIT License as required by the hackathon.
 
 ## Acknowledgements
 
-This project exists because of **MonsterSSSLab**, the Master Yi one-trick
+This project exists because of **Monster SSS**, the Master Yi one-trick
 creator whose videos are its entire foundation. Every matchup card in this
-app was distilled from his gameplay and commentary across 505 analysed
-videos — his trading patterns, his warnings, and his own difficulty ratings.
+app was distilled from his gameplay and commentary across 856 analysed
+videos on his two channels (Monster SSS and MonsterSSSLab) — his trading
+patterns, his warnings, and his own difficulty ratings.
 
-The author of this project is a fan of MonsterSSSLab. This tool was built out
+The author of this project is a fan of Monster SSS. This tool was built out
 of respect for how much there is to learn from his play, and in the hope that
 organising that knowledge helps other Master Yi players learn it faster.
 
-Thank you, MonsterSSSLab.
+Thank you, Monster SSS.
 
 This is an unofficial fan project. It is not affiliated with, endorsed by, or
-sponsored by MonsterSSSLab — all matchup knowledge remains his, and any errors
+sponsored by Monster SSS — all matchup knowledge remains his, and any errors
 introduced while summarising it are ours.
 
 ## License

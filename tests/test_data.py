@@ -17,8 +17,8 @@ class TestMatchupData(unittest.TestCase):
         cls.matchups = cls.data["matchups"]
 
     def test_counts(self):
-        self.assertEqual(len(self.matchups), 96)
-        self.assertEqual(self.data["champion_count"], 93)
+        self.assertEqual(len(self.matchups), 190)
+        self.assertEqual(self.data["champion_count"], 162)
 
     def test_required_fields_present(self):
         for key, m in self.matchups.items():
@@ -33,7 +33,7 @@ class TestMatchupData(unittest.TestCase):
 
     def test_lanes_valid(self):
         for key, m in self.matchups.items():
-            self.assertIn(m["lane"], {"TOP", "MID", "JG", "BOT"}, key)
+            self.assertIn(m["lane"], {"TOP", "MID", "JG", "BOT", "SUP"}, key)
 
     def test_trade_clips_exist(self):
         import os

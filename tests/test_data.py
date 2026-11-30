@@ -57,6 +57,10 @@ class TestAbilitiesData(unittest.TestCase):
             for s in a["spells"]:
                 self.assertTrue(s["name"], champ)
                 self.assertTrue(s["desc"], champ)
+                self.assertTrue(
+                    s["video"] is None or s["video"].startswith(
+                        "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/"),
+                    f"{champ} {s['slot']} video")
 
 if __name__ == "__main__":
     unittest.main()

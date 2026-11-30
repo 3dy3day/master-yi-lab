@@ -18,7 +18,11 @@ Choose a lane and an opponent champion, and the app shows one card with:
   or N/A when he never rated it), derived from the creator's own difficulty
   comments across his videos (method: `tools/derive_rating.py`)
 - **The opponent's kit** — passive and Q/W/E/R with icons, cooldowns and plain
-  descriptions, so you can see what each enemy ability actually does
+  descriptions, plus a one-tap official ability clip for each skill, so you
+  can see what each enemy ability actually does and how it moves
+- **Sample play** — every matchup card links the creator's own videos of that
+  exact matchup (click-to-play embeds), because how a matchup is played is
+  easier to picture from real play than from text
 
 Champion portraits and ability icons are shown in the pickers and cards.
 Search and lane filters keep it to three interactions: type, tap a lane, tap a card.

@@ -45,15 +45,47 @@ function filtered() {
     (lane === "ALL" || m.lane === lane) &&
     (!q || m.champion.toLowerCase().includes(q)));
 }
+function samplePlayHtml(m) {
+  const ids = (m.source_video_ids || []).slice(0, 2);
+  if (!ids.length) return "";
+  const items = ids.map(id => `
+    <div class="sample">
+      <button class="sample-thumb" data-yt="${esc(id)}" aria-label="サンプルプレイを再生">
+        <img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="play-mark">▶</span>
+      </button>
+      <a class="sample-link" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">YouTubeで開く</a>
+    </div>`).join("");
+  return `<h3>サンプルプレイ（MonsterSSSLab本人のこの対面）</h3>
+    <p class="sample-note">言葉だけでは伝わらない「どう動くか」は、本人のプレイで見るのが一番早いです。</p>
+    <div class="samples">${items}</div>`;
+}
+function wireDetailClips() {
+  detail.querySelectorAll(".clip-btn").forEach(b =>
+    b.addEventListener("click", () => {
+      const slot = b.nextElementSibling;
+      if (slot.innerHTML) { slot.innerHTML = ""; b.textContent = "▶ スキルの動きをクリップで見る"; return; }
+      slot.innerHTML = `<video src="${esc(b.dataset.video)}" controls autoplay muted loop playsinline></video>`;
+      slot.querySelector("video").addEventListener("error", () => {
+        slot.innerHTML = `<p class="clip-missing">クリップを読み込めませんでした。</p>`;
+      }, { once: true });
+      b.textContent = "✕ クリップを閉じる";
+    }));
+  detail.querySelectorAll(".sample-thumb").forEach(b =>
+    b.addEventListener("click", () => {
+      b.outerHTML = `<iframe class="sample-frame" src="https://www.youtube-nocookie.com/embed/${esc(b.dataset.yt)}?autoplay=1" title="サンプルプレイ" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    }));
+}
 function skillsHtml(champion) {
   const a = abilities[champion];
   if (!a) return "";
   const rows = a.spells.map(s => `
     <div class="skill">
       <img src="${esc(s.icon)}" alt="" loading="lazy" onerror="this.remove()">
-      <div>
+      <div class="skill-body">
         <p class="skill-head"><span class="slot">${esc(s.slot)}</span> ${esc(s.name)}${s.cd ? ` <span class="cd">CD ${esc(s.cd)}s</span>` : ""}</p>
         <p class="skill-desc">${esc(s.desc)}</p>
+        ${s.video ? `<button class="clip-btn" data-video="${esc(s.video)}">▶ スキルの動きをクリップで見る</button><div class="clip-slot"></div>` : ""}
       </div>
     </div>`).join("");
   return `<h3>相手のスキル（${esc(a.name_ja)}）</h3><div class="skills">${rows}</div>`;
@@ -83,7 +115,9 @@ function render() {
     <h3>何に警戒するか</h3><p>${esc(sel.danger || "KBに明記なし")}</p>
     <h3>ウェーブはどうするか</h3><p>${wave}</p>
     <h3>どう勝つか</h3><p>${esc(sel.win_condition || "KBに明記なし")}</p>
+    ${samplePlayHtml(sel)}
     ${skillsHtml(sel.champion)}`;
+  wireDetailClips();
 }
 document.querySelectorAll(".lane").forEach(b =>
   b.addEventListener("click", () => {

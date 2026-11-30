@@ -12,35 +12,40 @@
      "name": "死兆の構え",
      "desc": "一定時間ごとに、次の通常攻撃が対象の最大体力に応じた追加魔法ダメージを与え、同量の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Aatrox_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ダーキンブレード",
      "desc": "大剣を叩きつけて物理ダメージを与える。剣を3回振ることが可能で、振るごとに効果範囲が変化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AatroxQ.png",
-     "cd": "14/12/10/8/6"
+     "cd": "14/12/10/8/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "炎獄の鎖",
      "desc": "地面を叩きつけて、最初に命中した敵にダメージを与える。チャンピオンと大型モンスターは数秒以内に攻撃範囲から出なければ、中央に引き寄せられて再度ダメージを受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AatroxW.png",
-     "cd": "18/16.5/15/13.5/12"
+     "cd": "18/16.5/15/13.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_W1.mp4"
     },
     {
      "slot": "E",
      "name": "影進撃",
      "desc": "自動効果として、敵チャンピオンにダメージを与えると体力が回復する。発動すると、指定方向に向かってダッシュする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AatroxE.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ワールドエンダー",
      "desc": "悪魔形態を解放して周囲の敵ミニオンにフィアー効果を与え、攻撃力、回復量、移動速度が増加する。キルまたはアシストを獲得した場合、この効果が延長される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AatroxR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_R1.mp4"
     }
    ],
    "sprite": {
@@ -61,35 +66,40 @@
      "name": "刺客の刻印",
      "desc": "チャンピオンにスキルでダメージを与えると対象の周囲に気の輪が形成される。輪の外に出るとアカリの次の通常攻撃の射程とダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Akali_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0084/ability_0084_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "五連苦無",
      "desc": "5本のクナイを投げて自身の増加攻撃力と魔力に応じたダメージを与えてスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AkaliQ.png",
-     "cd": "1.5"
+     "cd": "1.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0084/ability_0084_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "黄昏の帳",
      "desc": "姿を隠すための煙幕を張り、少しの間だけ移動速度が増加する。「帳」の中ではインビジブル状態になり、敵のスキルや通常攻撃で対象指定されなくなる。通常攻撃を行うかスキルを使用すると一時的に可視化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AkaliW.png",
-     "cd": "20/19/18/17/16"
+     "cd": "20/19/18/17/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0084/ability_0084_W1.mp4"
     },
     {
      "slot": "E",
      "name": "翻身手裏剣",
      "desc": "後方に宙返りして前方に手裏剣を投げ、魔法ダメージを与える。最初に当たった敵または煙幕はマークされる。再発動するとマークされた対象までダッシュして追加でダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AkaliE.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0084/ability_0084_E1.mp4"
     },
     {
      "slot": "R",
      "name": "完遂",
      "desc": "指定方向に跳躍して攻撃した敵にダメージを与える。 再発動: 指定方向にダッシュして、攻撃したすべての敵に対象の減少体力に応じたダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AkaliR.png",
-     "cd": "120/90/60"
+     "cd": "120/90/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0084/ability_0084_R1.mp4"
     }
    ],
    "sprite": {
@@ -110,35 +120,40 @@
      "name": "ドレイクハウンドの猛攻",
      "desc": "スキルを発動中に通常攻撃または移動操作をすると、スキル発動後に短い距離をダッシュして、次の通常攻撃の射程距離、ダメージ、攻撃速度が増加し、気を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Icon_Ambessa_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0799/ability_0799_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "カニングスイープ/サンダリングスラム",
      "desc": "両手のドレイクハウンドを自身の前方に向かって半円状に振り回し、刃が当たった敵に追加ダメージを与える。敵に攻撃が命中すると、次に発動するこのスキルが短時間変化し、自身の前方に向かって両手のドレイクハウンドを直線状に叩きつけ、最初に命中した敵に追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AmbessaQ.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0799/ability_0799_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "断交",
      "desc": "シールドを獲得し、少しの間身構えた後地面を叩きつけて周囲の敵にダメージを与える。身構えている間にミニオン以外からのダメージをブロックしていた場合、このスキルの与えるダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AmbessaW.png",
-     "cd": "18/17/16/15/14"
+     "cd": "18/17/16/15/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0799/ability_0799_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ラセレイト",
      "desc": "両手のドレイクハウンドを自身の周囲に振り回し、付近の敵にダメージとスロウ効果を与える。このスキルから「ドレイクハウンドの猛攻」を発動すると、ダッシュ終了後にもう一度攻撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AmbessaE.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0799/ability_0799_E1.mp4"
     },
     {
      "slot": "R",
      "name": "公開処刑",
      "desc": "指定した直線上の最も遠い敵チャンピオンの場所までブリンクし、到着時に敵にサプレッション効果を付与する。その後、敵を地面に叩きつけ、ダメージを与えスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AmbessaR.png",
-     "cd": "130/115/100"
+     "cd": "130/115/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0799/ability_0799_R1.mp4"
     }
    ],
    "sprite": {
@@ -159,35 +174,40 @@
      "name": "フロストショット",
      "desc": "通常攻撃が命中した対象にスロウ効果を付与する。さらにその対象に通常攻撃をすると、ダメージが増加する。 アッシュのクリティカルは追加ダメージを一切与えない代わりに、対象により強力なスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Ashe_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0022/ability_0022_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "レンジャーフォーカス",
      "desc": "通常攻撃によって「フォーカス」のスタックがたまるようになり、スタックが最大になるとすべて消費して「レンジャーフォーカス」を使用できる。効果時間中は攻撃速度が増加し、通常攻撃が強力な「疾風の矢」に変化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AsheQ.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0022/ability_0022_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ボレー",
      "desc": "矢を扇状に発射し、命中した敵にダメージを与える。同時に、命中した相手に「フロストショット」のレベルに応じたスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Volley.png",
-     "cd": "18/14.5/11/7.5/4"
+     "cd": "18/14.5/11/7.5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0022/ability_0022_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スカウトホーク",
      "desc": "マップ上の指定した地点へ「ホークスピリット」を放ち、視界を確保することができる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/AsheSpiritOfTheHawk.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0022/ability_0022_E1.mp4"
     },
     {
      "slot": "R",
      "name": "クリスタルアロー",
      "desc": "アッシュが一直線に飛翔する氷の矢を放つ。最初に命中した敵チャンピオンにダメージを与え、飛距離に応じたスタン効果を付与する。氷の矢は砕けると同時に周囲の敵ユニットにもダメージを与え、移動速度を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/EnchantedCrystalArrow.png",
-     "cd": "100/80/60"
+     "cd": "100/80/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0022/ability_0022_R1.mp4"
     }
    ],
    "sprite": {
@@ -208,35 +228,40 @@
      "name": "マナバリア",
      "desc": "体力が低下すると、マナの量に応じたシールドを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Blitzcrank_ManaBarrier.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0053/ability_0053_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ロケットグラブ",
      "desc": "指定方向に右手を発射する。最初に触れた敵ユニットを掴んでダメージを与え、スタン効果を付与して自身のそばに引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RocketGrab.png",
-     "cd": "20/19/18/17/16"
+     "cd": "20/19/18/17/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0053/ability_0053_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "オーバードライブ",
      "desc": "エネルギーをスーパーチャージして、移動速度と攻撃速度を大幅に上げる。効果終了後、エネルギーが切れて一時的にスロウ状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Overdrive.png",
-     "cd": "15"
+     "cd": "15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0053/ability_0053_W1.mp4"
     },
     {
      "slot": "E",
      "name": "パワーフィスト",
      "desc": "拳にエネルギーを充填して次の通常攻撃のダメージを2倍にし、対象をノックアップする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PowerFist.png",
-     "cd": "7/6.5/6/5.5/5"
+     "cd": "7/6.5/6/5.5/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0053/ability_0053_E1.mp4"
     },
     {
      "slot": "R",
      "name": "イナズマフィールド",
      "desc": "通常攻撃した敵にマークを付け、1秒後に電撃のダメージを与える。また、発動すると周囲の敵ユニットのシールドを消滅させ、ダメージを与えて短時間のサイレンス効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/StaticField.png",
-     "cd": "60/40/20"
+     "cd": "60/40/20",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0053/ability_0053_R1.mp4"
     }
    ],
    "sprite": {
@@ -257,35 +282,40 @@
      "name": "炎上",
      "desc": "スキルで攻撃するたびに対象が炎上し、4秒かけて魔法ダメージを与える。この効果は3回までスタックする。炎上中の敵ユニットを倒すとマナを回復する。チャンピオンまたは大型モンスターに付与されたスタックが最大になると臨界点に達して2秒後に爆発し、周囲の敵にスキル命中時効果を付与して大ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/BrandP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0063/ability_0063_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "焦炎",
      "desc": "指定方向に火の玉を放ち、最初に命中した敵ユニットに魔法ダメージを与える。炎上中の対象は、このスキルが命中するとスタン状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BrandQ.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0063/ability_0063_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "烈火の柱",
      "desc": "発動から一瞬遅れて指定地点に火柱を発生させ、範囲内の敵ユニットに魔法ダメージを与える。炎上中の対象は、火柱から受けるダメージが25%増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BrandW.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0063/ability_0063_W1.mp4"
     },
     {
      "slot": "E",
      "name": "焼灼",
      "desc": "強力な爆風で対象を攻撃し、周囲の敵も巻き込んで魔法ダメージを与える。炎上中の対象に爆風が命中すると、効果範囲が2倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BrandE.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0063/ability_0063_E1.mp4"
     },
     {
      "slot": "R",
      "name": "業火",
      "desc": "指定した対象に最大5回まで跳ね返る強力な火炎弾を放つ。この火炎弾は自身と付近にいる敵の間で跳ね返り、敵に命中するたびに魔法ダメージを与える。この跳ね返りは、優先的に敵チャンピオンの「炎上」スタックを最大にしようとする。炎上中の対象に命中すると、短い間その対象にスロウを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BrandR.png",
-     "cd": "100/90/80"
+     "cd": "100/90/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0063/ability_0063_R1.mp4"
     }
    ],
    "sprite": {
@@ -306,35 +336,40 @@
      "name": "真紅の呪い",
      "desc": "通常攻撃とスキルが出血のスタックを付与し、与えたダメージの一定割合にあたる体力を回復する。絶えず飢えているブライアーは、減少体力に応じて回復量が増加するが、体力自動回復は備わっていない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/BriarP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0233/ability_0233_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ヘッドラッシュ",
      "desc": "ユニットのもとに跳躍して、強烈なかかと落としで敵を攻撃し、対象をスタンさせて物理防御を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BriarQ.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0233/ability_0233_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "血の狂乱/衝動噛み",
      "desc": "前方に跳躍して首枷を破壊し、「血の狂乱」状態になる。効果時間中は最も近くの敵(チャンピオンを優先)を執拗に追いかけて通常攻撃する。狂乱状態では攻撃速度と移動速度が増加し、通常攻撃が対象を中心に範囲ダメージを与えるようになる。 狂乱中にこのスキルを再発動すると、次の通常攻撃で対象に噛みつき、対象の減少体力に応じて追加ダメージを与える。さらに、与えたダメージに応じて自身の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BriarW.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0233/ability_0233_W1.mp4"
     },
     {
      "slot": "E",
      "name": "呪福の叫び",
      "desc": "精神を集中して「血の狂乱」状態を解除し、エネルギーを溜めて凄まじい叫び声を上げ、敵にダメージとスロウ効果を与える。チャージ中はダメージ軽減効果を獲得し、最大体力の一定割合にあたる体力を回復する。最大までチャージすると、叫び声が敵をノックバックさせる。対象が壁に当たった場合、追加ダメージを与えてスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BriarE.png",
-     "cd": "16"
+     "cd": "16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0233/ability_0233_E1.mp4"
     },
     {
      "slot": "R",
      "name": "迫りくる死",
      "desc": "首枷に付けられた魔石ヘモリスを蹴り飛ばし、最初に命中したチャンピオンを獲物としてマークする。その後、獲物まで一直線に飛んでいき、到着時に周囲の他の敵にフィアー効果を与え、完全な渇血状態になる。この間は「血の狂乱」の効果を得て、物理防御、魔法防御、ライフスティール、移動速度が増加し、デスするまで獲物を追いかけ通常攻撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/BriarR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0233/ability_0233_R1.mp4"
     }
    ],
    "sprite": {
@@ -355,35 +390,40 @@
      "name": "ヘッドショット",
      "desc": "通常攻撃数回ごと、または自身のトラップやネットにかけた対象に、クリティカル率によってダメージが増加する「ヘッドショット」を発射できる。トラップまたはネットにかけた対象に対しては「ヘッドショット」の射程が2倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Caitlyn_Headshot.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0051/ability_0051_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ピースメーカー",
      "desc": "1秒間ライフルをチャージし、指定方向に貫通弾を発射する。貫通弾は命中した敵ユニットに物理ダメージを与える。 (2体目以降へのダメージは徐々に減少する)",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CaitlynQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0051/ability_0051_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ヨードルトラップ",
      "desc": "トラップを仕掛ける。トラップに触れた敵チャンピオンに1.5秒間スネア効果を付与し、可視状態にする。また、強化された「ヘッドショット」が1回可能になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CaitlynW.png",
-     "cd": "0.5"
+     "cd": "0.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0051/ability_0051_W1.mp4"
     },
     {
      "slot": "E",
      "name": "L-90 カリバーネット",
      "desc": "重たいネットを発射して、対象に魔法ダメージとスロウ効果を与える。自身はネットを発射した反動で、反対方向にとぶ。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CaitlynE.png",
-     "cd": "16/14/12/10/8"
+     "cd": "16/14/12/10/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0051/ability_0051_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ブルズアイ",
      "desc": "1秒かけて狙いを定め、指定した敵チャンピオンを狙撃する。別の敵チャンピオンが射線を塞いだ場合、弾丸はそのチャンピオンに命中する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CaitlynR.png",
-     "cd": "90"
+     "cd": "90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0051/ability_0051_R1.mp4"
     }
    ],
    "sprite": {
@@ -404,35 +444,40 @@
      "name": "アダプティブディフェンス",
      "desc": "敵チャンピオンに通常攻撃すると、その敵の主なダメージの種類(物理または魔法)に応じて、少しの間だけ自身の最大体力の一定割合にあたるシールドを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Camille_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0164/ability_0164_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "プレシジョンプロトコル",
      "desc": "次の通常攻撃が追加ダメージを与え、移動速度が増加する。このスキルは少しの間だけ再発動することが可能で、再発動までの間に一定の間隔を置くと追加ダメージが大きく増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CamilleQ.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0164/ability_0164_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "タクティカルスイープ",
      "desc": "少し間を置いてから扇状の範囲に攻撃を行ってダメージを与える。攻撃範囲の外側半分にいた敵ユニットにはスロウ効果と追加ダメージを与え、また同時に自身を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CamilleW.png",
-     "cd": "12/11.5/11/10.5/10"
+     "cd": "12/11.5/11/10.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0164/ability_0164_W1.mp4"
     },
     {
      "slot": "E",
      "name": "フックショット",
      "desc": "壁に飛びついてから跳躍して、着地時に敵チャンピオンをノックアップする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CamilleE.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0164/ability_0164_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ヘクステック・アルティメイタム",
      "desc": "指定した敵チャンピオンに向かってダッシュして、対象を一定エリア内に閉じ込める。さらに通常攻撃がその対象に追加魔法ダメージを与えるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CamilleR.png",
-     "cd": "140/115/90"
+     "cd": "140/115/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0164/ability_0164_R1.mp4"
     }
    ],
    "sprite": {
@@ -453,35 +498,40 @@
      "name": "妖艶な蛇行",
      "desc": "カシオペアは獲得するあらゆる移動速度ボーナスの効果が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Cassiopeia_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0069/ability_0069_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ノクサスブラスト",
      "desc": "発動から一瞬遅れて指定地点に強力な毒を噴出させる。このスキルがチャンピオンに命中すると、自身の移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CassiopeiaQ.png",
-     "cd": "3.5"
+     "cd": "3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0069/ability_0069_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ミアズマ",
      "desc": "多数の毒霧を発生させ、その範囲に足を踏み入れた敵にスロウ効果と釘付け効果に加え、軽度のダメージを与える。釘付け効果を受けた敵は、移動スキルを使用することができない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CassiopeiaW.png",
-     "cd": "24/22/20/18/16"
+     "cd": "24/22/20/18/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0069/ability_0069_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ツインファング",
      "desc": "毒に侵された対象に対してダメージが増加する攻撃を繰り出す。与えたダメージの一定割合分、自身の体力を回復する。また、このスキルで対象を倒すと自身のマナを回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CassiopeiaE.png",
-     "cd": "0.75"
+     "cd": "0.75",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0069/ability_0069_E1.mp4"
     },
     {
      "slot": "R",
      "name": "石化の魔眼",
      "desc": "石化の魔眼を開放し、扇形範囲内で自身のほうを向いている敵にスタン効果を付与する。 自身に背を向けている敵にはスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/CassiopeiaR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0069/ability_0069_R1.mp4"
     }
    ],
    "sprite": {
@@ -502,35 +552,40 @@
      "name": "暴食",
      "desc": "敵ユニットを倒すたびに体力とマナが回復する。 この回復量はチョ＝ガスのレベルに応じて増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/GreenTerror_TailSpike.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0031/ability_0031_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ラプチャー",
      "desc": "指定地点に下から突き出るようにトゲを発生させる。効果範囲内の敵ユニットをノックアップさせてダメージを与え、スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Rupture.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0031/ability_0031_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "スクリーム",
      "desc": "扇形の範囲内にいる敵に恐ろしい叫声を浴びせ、魔法ダメージと数秒間のサイレンス効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/FeralScream.png",
-     "cd": "11/10.5/10/9.5/9"
+     "cd": "11/10.5/10/9.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0031/ability_0031_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ヴォーパルスパイク",
      "desc": "通常攻撃時に鋭いトゲを発射し、自身の前方にいる敵ユニットにダメージとスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VorpalSpikes.png",
-     "cd": "8/7/6/5/4"
+     "cd": "8/7/6/5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0031/ability_0031_E1.mp4"
     },
     {
      "slot": "R",
      "name": "捕食",
      "desc": "敵ユニットを「捕食」して高い確定ダメージを与える。このスキルで敵ユニットを倒すと自身は巨大化して、最大体力が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Feast.png",
-     "cd": "80/70/60"
+     "cd": "80/70/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0031/ability_0031_R1.mp4"
     }
    ],
    "sprite": {
@@ -551,35 +606,40 @@
      "name": "大出血",
      "desc": "通常攻撃または攻撃スキルが命中した敵を出血させ、5秒間物理ダメージを与える。最大5回まで効果をスタックさせることができる。対象のスタックが最大になると、ダリウスが激怒して攻撃力が大幅に増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Darius_Icon_Hemorrhage.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0122/ability_0122_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "皆殺しの斧",
      "desc": "斧を構えて振り抜き、周囲の敵を攻撃する。刃に当たった敵は、内側の柄に当たった敵より大きなダメージを受ける。刃に当たった敵チャンピオンと大型モンスターの数に応じて自身を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DariusCleave.png",
-     "cd": "9/7.75/6.5/5.25/4"
+     "cd": "9/7.75/6.5/5.25/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0122/ability_0122_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "脚削ぎ",
      "desc": "次の通常攻撃で敵の動脈を狙い、出血させることでスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DariusNoxianTacticsONH.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0122/ability_0122_W1.mp4"
     },
     {
      "slot": "E",
      "name": "捕縛",
      "desc": "斧を研ぎ澄まし、対象の物理防御を一部無視して物理ダメージを与えるようになる。スキルを使用すると、刃で敵を引っかけてそばに引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DariusAxeGrabCone.png",
-     "cd": "26/23.5/21/18.5/16"
+     "cd": "26/23.5/21/18.5/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0122/ability_0122_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ノクサスギロチン",
      "desc": "敵チャンピオンに飛びかかり、斧を振り下ろして確定ダメージを与える。対象の「大出血」のスタック数に応じてダメージが増加する。「ノクサスギロチン」で敵にとどめを刺すと、少しの間クールダウンが解消される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DariusExecute.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0122/ability_0122_R1.mp4"
     }
    ],
    "sprite": {
@@ -600,35 +660,40 @@
      "name": "繊月の刃",
      "desc": "通常攻撃3回ごとに周囲の敵に追加魔法ダメージを与える。スキル使用後、5秒間、攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Diana_Passive_LunarBlade.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0131/ability_0131_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "月影",
      "desc": "弧を描くように月の力を放ち、命中した敵ユニットに魔法ダメージを与える。 命中した敵には「月光」を付与し、ステルス状態の敵をのぞいて3秒間可視状態にする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DianaQ.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0131/ability_0131_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "朧月の羽衣",
      "desc": "体の周囲を3つの月光の玉が旋回し、敵と接触すると爆発して有効範囲内の敵ユニットにダメージを与える。さらに発動と同時に、ダイアナを守るシールドが発生する。3つ目の光の玉が爆発すると、シールドを再び展開する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DianaOrbs.png",
-     "cd": "15/13.5/12/10.5/9"
+     "cd": "15/13.5/12/10.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0131/ability_0131_W1.mp4"
     },
     {
      "slot": "E",
      "name": "月下美刃",
      "desc": "復讐心に燃える月の化身となり、敵のところまでダッシュして魔法ダメージを与える。 「月光」が付与された敵に使用した場合、クールダウンがリセットされると同時に、全ての敵ユニットの「月光」が解除される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DianaTeleport.png",
-     "cd": "22/20/18/16/14"
+     "cd": "22/20/18/16/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0131/ability_0131_E1.mp4"
     },
     {
      "slot": "R",
      "name": "崩月",
      "desc": "周囲のすべての敵を可視化して自身の方向に引き寄せ、スロウ効果を与える。 1体以上の敵チャンピオンを引き寄せると、少ししてから自身の上に月光が降り注ぎ、周囲の範囲内の敵に魔法ダメージを与える。このダメージは2体目以降に引き寄せた対象が1体増えるごとに増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DianaR.png",
-     "cd": "100/90/80"
+     "cd": "100/90/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0131/ability_0131_R1.mp4"
     }
    ],
    "sprite": {
@@ -649,35 +714,40 @@
      "name": "気ままな往診",
      "desc": "最初に受ける移動不能効果を無効化する。その際、代わりに体力を失い、近くに薬品の入った容器を落とす。落とした容器の上を歩いて回収すると体力が回復し、このスキルのクールダウンが短縮される。 また、ドクター・ムンドは極めて高い体力自動回復能力を持っている。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/DrMundo_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0036/ability_0036_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "骨切りノコギリ",
      "desc": "骨切りノコギリを投げ、最初に命中した敵に対象の現在体力に応じたダメージを与えて、スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DrMundoQ.png",
-     "cd": "4"
+     "cd": "4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0036/ability_0036_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "心臓ビリビリ",
      "desc": "自身を感電させて、周囲の敵に継続的にダメージを与え、受けたダメージの一部を蓄える。効果時間の最後か再発動時に、周囲の敵に大ダメージを与える。これが敵に命中した場合は、それまでに蓄えていたダメージの一定割合を体力として回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DrMundoW.png",
-     "cd": "17/16.5/16/15.5/15"
+     "cd": "17/16.5/16/15.5/15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0036/ability_0036_W1.mp4"
     },
     {
      "slot": "E",
      "name": "野蛮な痛み",
      "desc": "自動効果 - 自身の最大体力に応じて増加する、増加攻撃力を獲得する。 発動効果 - “往診用”バッグを敵に叩きつけ、自身の減少体力に応じた追加ダメージを与える。対象をキルした場合はその敵を弾き飛ばし、接触した敵にダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DrMundoE.png",
-     "cd": "9/8.25/7.5/6.75/6"
+     "cd": "9/8.25/7.5/6.75/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0036/ability_0036_E1.mp4"
     },
     {
      "slot": "R",
      "name": "マキシマム投与",
      "desc": "自身に薬品を注入し、減少体力の一定割合を瞬時に回復する。さらに移動速度が増加し、長い時間をかけて最大体力の一部を自動回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DrMundoR.png",
-     "cd": "120"
+     "cd": "120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0036/ability_0036_R1.mp4"
     }
    ],
    "sprite": {
@@ -698,35 +768,40 @@
      "name": "リーグ・オブ・ドレイヴン",
      "desc": "ドレイヴンが「回転斬斧」をキャッチするか、ミニオンおよび中立モンスター、タワーを破壊すると「名声」がたまる。敵チャンピオンを倒すとドレイヴンがスポットライトと喝采を浴び、「名声」の量に応じてゴールドを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Draven_passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0119/ability_0119_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "回転斬斧",
      "desc": "次の通常攻撃に追加物理ダメージが付与される。対象に命中した斧は空中に跳ね返り、キャッチすると次の攻撃にも「回転斬斧」の効果がつく。 「回転斬斧」は2回までスタックする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DravenSpinning.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0119/ability_0119_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "血の疼き",
      "desc": "移動速度と攻撃速度が増加する。増加移動速度は、時間の経過とともに急速に減少する。 「回転斬斧」をキャッチすると「血の疼き」のクールダウンがリセットされる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DravenFury.png",
-     "cd": "12"
+     "cd": "12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0119/ability_0119_W1.mp4"
     },
     {
      "slot": "E",
      "name": "薙ぎ払い",
      "desc": "斧を投げ、命中した敵に物理ダメージを与えて横に弾き飛ばし、スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DravenDoubleShot.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0119/ability_0119_E1.mp4"
     },
     {
      "slot": "R",
      "name": "死の車輪",
      "desc": "巨大な斧を2丁投げ、命中した全ユニットに物理ダメージを与える。敵チャンピオンに命中すると斧は自身のもとへ戻ってくる。斧が飛んでいる間に再度このスキルを発動すれば、途中で呼び戻すことも可能。ユニットに命中するごとに与えるダメージが減少するが、進行方向が変わると減少はリセットされる。敵の体力が「名声」のスタック数を下回る場合はとどめを刺す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/DravenRCast.png",
-     "cd": "100/90/80"
+     "cd": "100/90/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0119/ability_0119_R1.mp4"
     }
    ],
    "sprite": {
@@ -747,35 +822,40 @@
      "name": "ゼロ・ドライブ",
      "desc": "同一の敵ユニットに通常攻撃または攻撃スキルが3回命中するたび、追加魔法ダメージを与える。対象がチャンピオンの場合、一時的に移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Ekko_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0245/ability_0245_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "タイムワインダー",
      "desc": "次元を捻じ曲げる一次元的グレネードを投げ、命中した敵ユニットにダメージとスロウ効果を与える。 数秒後、グレネードは巻き戻されて自身の元へ戻ってくる。グレネードは戻る時もダメージ判定を持ち、触れた敵ユニットにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/EkkoQ.png",
-     "cd": "9/8.5/8/7.5/7"
+     "cd": "9/8.5/8/7.5/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0245/ability_0245_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "パラレルトラップ",
      "desc": "残り体力の少ない敵に対する通常攻撃が追加魔法ダメージを与える。「パラレルトラップ」を発動すると時間軸を分岐させて数秒後に次元歪曲空間を出現させ、効果範囲内にいる敵にスロウ効果を与える。この次元歪曲空間へエコーが進入するとシールドを獲得し、範囲内の敵ユニットの時間を停止させてスタン効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/EkkoW.png",
-     "cd": "22/20/18/16/14"
+     "cd": "22/20/18/16/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0245/ability_0245_W1.mp4"
     },
     {
      "slot": "E",
      "name": "フェイズダイブ",
      "desc": "指定方向へ短い距離ダッシュし「ゼロ・ドライブ」にエネルギーをチャージする。次の通常攻撃の射程が延び、時空を歪曲させて対象のもとへ瞬間移動すると同時に追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/EkkoE.png",
-     "cd": "9/8.5/8/7.5/7"
+     "cd": "9/8.5/8/7.5/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0245/ability_0245_E1.mp4"
     },
     {
      "slot": "R",
      "name": "クロノブレイク",
      "desc": "エコーが時間軸を砕いて敵から対象指定されなくなり、時を巻き戻して数秒前に自身がいた場所へタイムワープする。数秒前の地点に戻ると、その間に受けたダメージの一部を回復する。到着地点付近にいる敵はエコー出現による時空共振により大ダメージを受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/EkkoR.png",
-     "cd": "110/80/50"
+     "cd": "110/80/50",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0245/ability_0245_R1.mp4"
     }
    ],
    "sprite": {
@@ -796,35 +876,40 @@
      "name": "デュエリスト・ダンス",
      "desc": "このチャンピオンの「急所」を特定している。「急所」を攻撃すると、自身は体力が回復して、移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Fiora_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0114/ability_0114_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ファント",
      "desc": "指定地点に向かってダッシュし、移動した地点から一番近くにいる敵ユニットをレイピアで突いて、物理ダメージと通常攻撃時効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/FioraQ.png",
-     "cd": "13/11.25/9.5/7.75/6"
+     "cd": "13/11.25/9.5/7.75/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0114/ability_0114_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "リポスト",
      "desc": "短時間自身への全ての攻撃を受け流し、指定方向に鋭い突きを行う。反撃が命中した最初の敵チャンピオンにスロウ効果を付与する。このスキルで移動妨害効果を無効化した場合、スロウ効果のかわりにスタン効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/FioraW.png",
-     "cd": "24/22/20/18/16"
+     "cd": "24/22/20/18/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0114/ability_0114_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ブレードワーク",
      "desc": "次の2回の攻撃速度が増加し、追加効果が付与される。最初の攻撃は対象にスロウ効果を付与し、次の攻撃はクリティカルとなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/FioraE.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0114/ability_0114_E1.mp4"
     },
     {
      "slot": "R",
      "name": "グランドチャレンジ",
      "desc": "敵チャンピオンの「急所」を4カ所特定して、その近くにいる間は移動速度が増加する。4カ所の「急所」をすべて攻撃するか、敵チャンピオンが倒れるまでに「急所」を1 カ所以上攻撃していると、その後数秒間、自身と味方の体力を回復するフィールドが展開される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/FioraR.png",
-     "cd": "110/90/70"
+     "cd": "110/90/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0114/ability_0114_R1.mp4"
     }
    ],
    "sprite": {
@@ -845,35 +930,40 @@
      "name": "背水の銃剣",
      "desc": "数秒毎に近接攻撃で敵に火を点ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Gangplank_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0041/ability_0041_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "偽りの発砲",
      "desc": "対象を撃ち抜き、そのユニットを倒すことでゴールドを奪うことができる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GangplankQWrapper.png",
-     "cd": "4.5"
+     "cd": "4.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0041/ability_0041_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "壊血病治癒",
      "desc": "オレンジをかじり、自身が受けている行動妨害効果を解消し、体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GangplankW.png",
-     "cd": "22/20/18/16/14"
+     "cd": "22/20/18/16/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0041/ability_0041_W1.mp4"
     },
     {
      "slot": "E",
      "name": "火薬樽",
      "desc": "指定地点に火薬樽を設置する。火薬樽はガングプランクが攻撃すると爆発し、範囲内の敵にその攻撃と同じダメージを与え、スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GangplankE.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0041/ability_0041_E1.mp4"
     },
     {
      "slot": "R",
      "name": "一斉砲撃",
      "desc": "海賊船に合図を送って指定したエリアを砲撃させ、効果範囲内の敵にスロウ効果とダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GangplankR.png",
-     "cd": "160/140/120"
+     "cd": "160/140/120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0041/ability_0041_R1.mp4"
     }
    ],
    "sprite": {
@@ -894,35 +984,40 @@
      "name": "タフガイ",
      "desc": "一定時間ダメージや敵のスキルを受けていなければ、毎秒最大体力の一定割合を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Garen_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0086/ability_0086_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "断固たる一撃",
      "desc": "自身にかけられたスロウ効果を解除し、移動速度が増加する。次の攻撃で敵の急所を斬りつけて追加ダメージを与え、サイレンス効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GarenQ.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0086/ability_0086_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "勇気の護り",
      "desc": "自動効果: 敵ユニットを倒すたびに物理防御と魔法防御が増加する。 発動効果: 瞬間的にシールドと行動妨害耐性を獲得し、その後は軽減率が低下するものの、ダメージ軽減効果が長い時間持続する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GarenW.png",
-     "cd": "22/19.5/17/14.5/12"
+     "cd": "22/19.5/17/14.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0086/ability_0086_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ジャッジメント",
      "desc": "高速で回転しながら剣を振り回し、周囲の敵に物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GarenE.png",
-     "cd": "9/8.25/7.5/6.75/6"
+     "cd": "9/8.25/7.5/6.75/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0086/ability_0086_E1.mp4"
     },
     {
      "slot": "R",
      "name": "デマーシアの正義",
      "desc": "デマーシア魂を燃え上がらせ、指定した敵チャンピオンに必殺の一撃を繰り出す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GarenR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0086/ability_0086_R1.mp4"
     }
    ],
    "sprite": {
@@ -943,35 +1038,40 @@
      "name": "ぷんすこ",
      "desc": "ナーは戦闘中に「怒り」が溜まっていく。「怒り」が最大の状態でスキルを使用するとメガナーに変身し、ステータスとスキルが変化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Gnar_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0150/ability_0150_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ブーメラン/ぽいっ",
      "desc": "ナーが投げるブーメランは、命中した敵にダメージとスロウ効果を与える。戻ってきたブーメランをキャッチすると、クールダウンが短縮される。 メガナーは、ブーメランのかわりに岩石を投げる。敵に命中するとその場に落下して、付近の敵すべてにダメージとスロウ効果を与える。落ちた岩石を拾うとクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GnarQ.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0150/ability_0150_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ごきげん/こてんぱん",
      "desc": "ナーが通常攻撃とスキルで相手にマークをつけるようになる。マークがたまった敵を攻撃するとナーは興奮し、追加ダメージを与えて移動速度が増加する。 メガナーは興奮を通りこし、怒りが爆発する。片腕を目の前におもいきり振り下ろし、範囲内の敵ユニットにダメージを与えてスタン効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GnarW.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0150/ability_0150_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ぴょんぴょん/ドーン！",
      "desc": "ナーがジャンプする。ユニットの上に着地すると、頭の上をはねてさらに遠くまでジャンプする。 メガナーは体が大きすぎて弾まない。そのかわり、着地するときに体をたたきつけて衝撃波をうみだし、周囲の敵にダメージを与える。着地地点にいる敵にはスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GnarE.png",
-     "cd": "22/19.5/17/14.5/12"
+     "cd": "22/19.5/17/14.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0150/ability_0150_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ナー！",
      "desc": "メガナーが周りのモノを根こそぎ指定方向へ投げ、命中した敵にダメージとスロウ効果を与える。投げられた敵が壁にぶつかるとスタン状態になり、追加ダメージを受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GnarR.png",
-     "cd": "90/60/30"
+     "cd": "90/60/30",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0150/ability_0150_R1.mp4"
     }
    ],
    "sprite": {
@@ -992,35 +1092,40 @@
      "name": "ハッピーアワー",
      "desc": "一定時間ごとにスキル使用時に体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/GragasPassiveHeal.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0079/ability_0079_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "タル転がし",
      "desc": "指定地点にタルを転がし、4秒後に爆発させる。タルは自分で起爆させることもできる。時間経過とともに爆発の威力が増加する。爆風を浴びた敵はスロウ状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GragasQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0079/ability_0079_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "飲みすぎ注意",
      "desc": "最新の醸造酒を1秒間試飲し、飲み終えると騒々しく好戦的になる。効果時間中は受けるダメージが軽減され、次の通常攻撃で付近のすべての敵に魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GragasW.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0079/ability_0079_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ボディスラム",
      "desc": "指定方向へ突進し、最初に衝突した敵ユニットとその周囲の敵にダメージを与え、ノックバックとスタンを付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GragasE.png",
-     "cd": "14/13.5/13/12.5/12"
+     "cd": "14/13.5/13/12.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0079/ability_0079_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ワシの奢りじゃ！",
      "desc": "指定地点にタルを放り投げる。着弾したタルは大爆発し、爆発範囲内の敵ユニットにダメージを与えてノックバックさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GragasR.png",
-     "cd": "100/85/70"
+     "cd": "100/85/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0079/ability_0079_R1.mp4"
     }
    ],
    "sprite": {
@@ -1041,35 +1146,40 @@
      "name": "裁断",
      "desc": "通常攻撃が対象の体力に応じて追加魔法ダメージを与える。この効果でチャンピオンに与えたダメージの一定割合を体力として回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Gwen_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0887/ability_0887_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "チョキチョキッ！",
      "desc": "ハサミで扇状の範囲を最大6回切りつけて魔法ダメージを与える。範囲の中心にいるユニットには確定ダメージを与え、切るたびに固有スキルの効果を適用する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GwenQ.png",
-     "cd": "6.5/5.75/5/4.25/3.5"
+     "cd": "6.5/5.75/5/4.25/3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0887/ability_0887_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "聖なる霧",
      "desc": "霧を召喚して、霧の外にいる敵から身を守る。霧の中にいる敵からしか対象指定されない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GwenW.png",
-     "cd": "22/21/20/19/18"
+     "cd": "22/21/20/19/18",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0887/ability_0887_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スキップスラッシュ",
      "desc": "短い距離をダッシュして数秒間、攻撃速度と射程が増加し、通常攻撃時効果で魔法ダメージを与える。効果時間中に通常攻撃を命中させた場合、このスキルのクールダウンが一定割合解消される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GwenE.png",
-     "cd": "13/12.5/12/11.5/11"
+     "cd": "13/12.5/12/11.5/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0887/ability_0887_E1.mp4"
     },
     {
      "slot": "R",
      "name": "針仕事",
      "desc": "針を投げ、命中した敵にスロウ効果と魔法ダメージを与えて、チャンピオンに命中した場合は「裁断」を適用する。 このスキルは最大2回まで再発動可能で、再発動するたびに投げる針の本数とダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/GwenR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0887/ability_0887_R1.mp4"
     }
    ],
    "sprite": {
@@ -1090,35 +1200,40 @@
      "name": "ヘクステックの親和性",
      "desc": "味方のタワーまたは自身が配置した砲台の近くにいると移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Heimerdinger_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0074/ability_0074_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "H-28G革新砲",
      "desc": "砲台を設置する。砲台は通常攻撃だけでなく、一定時間ごとに貫通レーザーを発射する(タワーに対して与えるダメージは半減する)。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/HeimerdingerQ.png",
-     "cd": "1"
+     "cd": "1",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0074/ability_0074_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ヘクステック小型ロケット",
      "desc": "指定地点へ向け、長射程のロケット弾を5発発射する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/HeimerdingerW.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0074/ability_0074_W1.mp4"
     },
     {
      "slot": "E",
      "name": "CH-2超電磁グレネード",
      "desc": "指定地点にグレネード弾を投げ、敵ユニットにダメージを与える。さらに中心で直撃した敵をスタンさせ、周囲の敵にスロウを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/HeimerdingerE.png",
-     "cd": "11"
+     "cd": "11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0074/ability_0074_E1.mp4"
     },
     {
      "slot": "R",
      "name": "アップグレード！！！",
      "desc": "天才的なひらめきによってアップグレードを開発し、次に発動するスキルを強化できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/HeimerdingerR.png",
-     "cd": "100/85/70"
+     "cd": "100/85/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0074/ability_0074_R1.mp4"
     }
    ],
    "sprite": {
@@ -1139,35 +1254,40 @@
      "name": "旧神の預言者",
      "desc": "イラオイと、イラオイに「器」にされた者は、周囲の地形に一定時間ごとに触手を発生させる。触手は魂、「器」、イラオイの「過酷なる教訓」をくらった者を攻撃する。触手は命中すると敵に物理ダメージを与え、敵チャンピオンにダメージを与えた場合はイラオイを回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Illaoi_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0420/ability_0420_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "触手の鉄槌",
      "desc": "触手の与ダメージが増加する。発動すると、触手を叩きつけて物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IllaoiQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0420/ability_0420_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "過酷なる教訓",
      "desc": "次の通常攻撃で対象に飛びかかって偶像で殴りつけ、物理ダメージを与える。周囲の触手にも対象を攻撃させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IllaoiW.png",
-     "cd": "4"
+     "cd": "4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0420/ability_0420_W1.mp4"
     },
     {
      "slot": "E",
      "name": "魂の試練",
      "desc": "偶像から触手を伸ばし、敵の肉体から魂を引きずり出して、自身の前に立たせる。魂は受けたダメージから一定の割合を、本体に反映させる。魂がキルされるか本体が遠く離れた場合、対象は「器」となり、その周囲に触手が発生するようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IllaoiE.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0420/ability_0420_E1.mp4"
     },
     {
      "slot": "R",
      "name": "信仰震",
      "desc": "偶像を地面に叩きつけて衝撃波を生み出し、周囲の敵に物理ダメージを与える。命中した敵チャンピオン1体ごとに、触手が1本発生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IllaoiR.png",
-     "cd": "120/95/70"
+     "cd": "120/95/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0420/ability_0420_R1.mp4"
     }
    ],
    "sprite": {
@@ -1188,35 +1308,40 @@
      "name": "アイオニアの熱情",
      "desc": "敵にスキルを当てるとスタックを獲得する。スタック数に応じて増加攻撃速度を獲得し、最大スタックになると通常攻撃時に追加ダメージを付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Irelia_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0039/ability_0039_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "瞬刃",
      "desc": "前方にダッシュして対象を攻撃し、自身の体力を回復する。これによって対象をキルするか、対象がマークされていた場合は、「瞬刃」のクールダウンが解消される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IreliaQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0039/ability_0039_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "不屈の舞",
      "desc": "チャージ攻撃を行う。チャージ時間が長いほど、与えるダメージが増加する。チャージ中は被物理ダメージが減少する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IreliaW.png",
-     "cd": "20/18/16/14/12"
+     "cd": "20/18/16/14/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0039/ability_0039_W1.mp4"
     },
     {
      "slot": "E",
      "name": "無欠の連舞",
      "desc": "2枚の刃を飛ばす。これらの刃は互いの方向に飛んで収束する。2枚の刃に挟まれた敵はダメージとスタン効果を受けてマークされる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IreliaE.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0039/ability_0039_E1.mp4"
     },
     {
      "slot": "R",
      "name": "先陣の刃",
      "desc": "大量の刃を飛ばす。刃は敵チャンピオンに当たると放射状に広がり、当たった敵はダメージを受けてマークされる。その後、刃が壁を形成し、この壁を越えた敵はダメージとスロウ効果を受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/IreliaR.png",
-     "cd": "125/105/85"
+     "cd": "125/105/85",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0039/ability_0039_R1.mp4"
     }
    ],
    "sprite": {
@@ -1237,35 +1362,40 @@
      "name": "アサルトアタック",
      "desc": "ジャックスは通常攻撃ごとにスタックが溜まり、そのスタック数に応じて攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Armsmaster_MasterOfArms.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0024/ability_0024_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "リープストライク",
      "desc": "対象のユニットに跳躍し、敵ユニットの場合は武器で攻撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JaxQ.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0024/ability_0024_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "パワーバッシュ",
      "desc": "武器に力を込め、次の攻撃で追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JaxW.png",
-     "cd": "7/6/5/4/3"
+     "cd": "7/6/5/4/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0024/ability_0024_W1.mp4"
     },
     {
      "slot": "E",
      "name": "カウンターストライク",
      "desc": "短時間、その卓越した戦闘技術を用いてあらゆる通常攻撃を回避した後、すばやく反撃に転じて、周囲の敵ユニットにスタン効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JaxE.png",
-     "cd": "17/15/13/11/9"
+     "cd": "17/15/13/11/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0024/ability_0024_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ウェポングランドマスター",
      "desc": "3回連続して通常攻撃を行うたびに、追加魔法ダメージを与える。また、このスキルを発動すると周囲にダメージを与え、決意を固めて短時間、物理防御と魔法防御が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JaxR.png",
-     "cd": "110/100/90"
+     "cd": "110/100/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0024/ability_0024_R1.mp4"
     }
    ],
    "sprite": {
@@ -1286,35 +1416,40 @@
      "name": "ヘクステック・コンデンサー",
      "desc": "武器を切り替えると少しの間移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Jayce_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0126/ability_0126_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "スカイバスター/ショックブラスト",
      "desc": "ハンマーモード: 敵に飛びかかって物理ダメージとスロウ効果を与える。 キャノンモード: 電流の玉を発射し、敵に命中するか最大射程に達すると爆発して、範囲内の敵ユニットに物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JayceToTheSkies.png",
-     "cd": "16/14/12/10/8/6"
+     "cd": "16/14/12/10/8/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0126/ability_0126_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ライトニング/ハイパーチャージ",
      "desc": "ハンマーモード: 自動効果: 攻撃のたびにマナが回復する。 発動効果: 雷のフィールドを発生させ、周囲の敵に数秒間ダメージを与える。 キャノンモード: 爆発的なエネルギーを得て、次の数回の攻撃速度が最大まで増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JayceStaticField.png",
-     "cd": "10"
+     "cd": "10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0126/ability_0126_W1.mp4"
     },
     {
      "slot": "E",
      "name": "サンダーブロー/アクセルゲート",
      "desc": "ハンマーモード: 敵に魔法ダメージを与え、わずかに突き飛ばす。 キャノンモード: そこを通過したすべての味方チャンピオンの移動速度が増加する「アクセルゲート」を配備する。「ショックブラスト」が「アクセルゲート」を通過すると、弾速、射程、ダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JayceThunderingBlow.png",
-     "cd": "20/18/16/14/12/10"
+     "cd": "20/18/16/14/12/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0126/ability_0126_E1.mp4"
     },
     {
      "slot": "R",
      "name": "マーキュリーキャノン/マーキュリーハンマー",
      "desc": "ハンマーモード: 「マーキュリーハンマー」が「マーキュリーキャノン」に切り替わり、スキルが変化すると同時に射程距離が広がる。モード変更後の最初の一撃には、対象の物理防御と魔法防御を低下させる効果がつく。 キャノンモード: 「マーキュリーキャノン」が「マーキュリーハンマー」に切り替わり、変化と同時に物理防御と魔法防御が増加する。モード変更後の最初の一撃には魔法ダメージが追加される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JayceStanceHtG.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0126/ability_0126_R1.mp4"
     }
    ],
    "sprite": {
@@ -1335,35 +1470,40 @@
      "name": "超エキサイティン！",
      "desc": "敵チャンピオン、エピックジャングルモンスター、建造物のキルまたは破壊に貢献すると、移動速度と攻撃速度が大幅に増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Jinx_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0222/ability_0222_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "スイッチング！",
      "desc": "スキルを使用するたび、通常攻撃が「パウパウガン」(ミニガン)と「フィッシュボーン」(ロケットランチャー)の間で切り替わる。「パウパウガン」で敵を攻撃し続けると攻撃速度が増加する。「フィッシュボーン」は射程が長く、範囲ダメージを発生させることができるが、攻撃速度が低下してマナを消費するようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JinxQ.png",
-     "cd": "0.9"
+     "cd": "0.9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0222/ability_0222_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "シビレーザー！",
      "desc": "スタンガンの一種であるシビレーザーを発射する。最初に命中した敵にダメージとスロウ効果を与え、さらに可視状態にする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JinxW.png",
-     "cd": "8/7/6/5/4"
+     "cd": "8/7/6/5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0222/ability_0222_W1.mp4"
     },
     {
      "slot": "E",
      "name": "パックンチョッパー！",
      "desc": "一列にならんだ爆雷を3個投げる。敵チャンピオンが爆雷に触れるとトラップが起動してスネア効果を与える。爆雷は触れられなくても5秒後に自動的に爆発し、周囲にいる敵にダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JinxE.png",
-     "cd": "24/20.5/17/13.5/10"
+     "cd": "24/20.5/17/13.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0222/ability_0222_E1.mp4"
     },
     {
      "slot": "R",
      "name": "スーパーメガデスロケット！",
      "desc": "指定方向にどこまでも直進してゆくスーパーメガデスロケットを発射する。 発射したロケット弾が敵チャンピオンに命中すればその場で爆発し、周囲の敵にもダメージを与える。ダメージは敵の現在体力が少ないほど威力が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JinxR.png",
-     "cd": "85/65/45"
+     "cd": "85/65/45",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0222/ability_0222_R1.mp4"
     }
    ],
    "sprite": {
@@ -1384,35 +1524,40 @@
      "name": "不屈の本能",
      "desc": "スキルが対象をマークする。マークされた対象への次の通常攻撃は、与えるダメージが増加する。 「オールアウト」中はあらゆる通常攻撃とスキルが与えるダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Icons_KSante_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0897/ability_0897_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "破撃のエントーフォ",
      "desc": "武器を叩きつけ、短い直線上にいた敵にダメージとスロウ効果を与える。 命中時に「破撃のエントーフォ」のスタックを獲得する。2スタックになると衝撃波を放って、敵を自身の方向に引き寄せる。 「オールアウト」中はクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KSanteQ.png",
-     "cd": "3.5"
+     "cd": "3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0897/ability_0897_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "切り開く猛進",
      "desc": "被ダメージを軽減させながらチャージし、その後ダッシュして敵をノックバックしてスタンさせる。 「オールアウト」中は与ダメージが増加するが、ノックバックとスタンを与えなくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KSanteW.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0897/ability_0897_W1.mp4"
     },
     {
      "slot": "E",
      "name": "辰砂の足取り",
      "desc": "ダッシュしてシールドを獲得する。味方を対象にした場合は距離が増加し、自身と味方の両方がシールドを獲得する。 「オールアウト」中はクールダウンが短縮され、速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KSanteE.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0897/ability_0897_E1.mp4"
     },
     {
      "slot": "R",
      "name": "オールアウト",
      "desc": "敵をノックバックし、敵は通り道のあらゆる壁を通り抜けて弾き飛ばされる。その後、自身は「オールアウト」状態になり、その敵をダッシュして追いかけ、防御力が低下する代わりにダメージと体力回復量が大幅に増加し、スキルが変化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KSanteR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0897/ability_0897_R1.mp4"
     }
    ],
    "sprite": {
@@ -1433,35 +1578,40 @@
      "name": "ヴォイドスキン",
      "desc": "カイ＝サの通常攻撃はプラズマスタックを付与し、スタック数に応じて与える追加魔法ダメージが増加していく。味方の移動不能効果もプラズマスタックを付与する。さらに、アイテム購入によってアルティメット以外のスキルがアップグレードされる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kaisa_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0145/ability_0145_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "イカシアの雨",
      "desc": "多数のミサイルを乱射する。ミサイルは周囲の敵を追尾する。 共生兵器: 「イカシアの雨」がアップグレードされて、ミサイル数が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KaisaQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0145/ability_0145_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ヴォイドシーカー",
      "desc": "遠距離ミサイルを発射して、命中した敵にプラズマスタックを付与する。 共生兵器: 「ヴォイドシーカー」がアップグレードされて、付与するスタック数が増加し、チャンピオンに当たるとクールダウンが短縮されるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KaisaW.png",
-     "cd": "20/18.5/17/15.5/14"
+     "cd": "20/18.5/17/15.5/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0145/ability_0145_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スーパーチャージ",
      "desc": "一時的に移動速度が増加し、その後攻撃速度が増加する。 共生兵器: 「スーパーチャージ」がアップグレードされて、一時的にインビジブル状態を獲得できるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KaisaE.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0145/ability_0145_E1.mp4"
     },
     {
      "slot": "R",
      "name": "キラーヴォイド",
      "desc": "敵チャンピオンの近くまでダッシュする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KaisaR.png",
-     "cd": "130/100/70"
+     "cd": "130/100/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0145/ability_0145_R1.mp4"
     }
    ],
    "sprite": {
@@ -1482,35 +1632,40 @@
      "name": "寄せ火",
      "desc": "自身の攻撃スキルが「マントラ」のクールダウンを短縮する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Karma_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0043/ability_0043_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "心炎",
      "desc": "精神の炎を解き放ち、敵に命中すると爆発してダメージを与える。 マントラボーナス: 爆発の威力が増し、さらに対象の足下に力場を発生させて範囲内に時間差でダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarmaQ.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0043/ability_0043_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "魂縛",
      "desc": "自身と標的を鎖でつなぎダメージを与え、ステルス状態を見破る。効果終了時まで鎖が破壊されなければ、敵はその場でスネア状態となり再びダメージを受ける。 マントラボーナス: 鎖が強化され自身の体力を回復し、敵に与えるスネア状態の効果時間が延長される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarmaSpiritBind.png",
-     "cd": "12"
+     "cd": "12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0043/ability_0043_W1.mp4"
     },
     {
      "slot": "E",
      "name": "激励",
      "desc": "指定した味方ユニットにシールドを付与し、ダメージから守ると同時に移動速度を増加させる。 マントラボーナス: 対象からエネルギーが放射され、初期シールドを強化し、周囲にいる味方チャンピオンにも「激励」の効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarmaSolKimShield.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0043/ability_0043_E1.mp4"
     },
     {
      "slot": "R",
      "name": "マントラ",
      "desc": "カルマが次に使用するスキルを強化し追加効果を付与する。 「マントラ」はレベル1から使用でき、スキルポイントを必要としない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarmaMantra.png",
-     "cd": "40/38/36/34"
+     "cd": "40/38/36/34",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0043/ability_0043_R1.mp4"
     }
    ],
    "sprite": {
@@ -1531,35 +1686,40 @@
      "name": "怨嗟の叫び",
      "desc": "カーサスは死亡すると同時に霊体化し、その場でスキルを発動できるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Karthus_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0030/ability_0030_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "根絶やし",
      "desc": "指定地点を時間差で爆発させ、周囲の敵にダメージを与える。命中した敵が1体の場合は与えるダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarthusLayWasteA1.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0030/ability_0030_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "嘆きの壁",
      "desc": "エネルギーを搾取する霊的な壁を出現させ、そこを通り抜けた敵の移動速度と魔法防御を一定時間低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarthusWallOfPain.png",
-     "cd": "15"
+     "cd": "15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0030/ability_0030_W1.mp4"
     },
     {
      "slot": "E",
      "name": "冒涜",
      "desc": "自動効果として、カーサスが倒した敵から生気を奪いマナを回復する。 発動すると自身の周囲に倒した獲物の魂を召喚し、範囲内の敵にダメージを与えるがマナを著しく消耗する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarthusDefile.png",
-     "cd": "0.5"
+     "cd": "0.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0030/ability_0030_E1.mp4"
     },
     {
      "slot": "R",
      "name": "鎮魂歌",
      "desc": "3秒間の詠唱後、すべての敵チャンピオンにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KarthusFallenOne.png",
-     "cd": "200/180/160"
+     "cd": "200/180/160",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0030/ability_0030_R1.mp4"
     }
    ],
    "sprite": {
@@ -1580,35 +1740,40 @@
      "name": "ヴォイドストーン",
      "desc": "受ける魔法ダメージが減少し、ユニットをすり抜けられるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kassadin_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0038/ability_0038_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ヴォイドスフィア",
      "desc": "指定した対象にヴォイドエネルギーの球体を発射してダメージを与え、詠唱を妨害する。 さらに余ったエネルギーがカサディンを包み込み、短時間魔法ダメージを防ぐシールドを発生させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NullLance.png",
-     "cd": "9/8.5/8/7.5/7"
+     "cd": "9/8.5/8/7.5/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0038/ability_0038_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ネザーブレード",
      "desc": "自動効果: 通常攻撃に追加魔法ダメージが付与される。 発動効果: 次の通常攻撃に強烈な追加魔法ダメージが付与され、敵に命中するとマナが回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NetherBlade.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0038/ability_0038_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ヴォイドパルス",
      "desc": "自身の付近でスキルが使用されると、そのエネルギーを「ヴォイドパルス」にスタックする。スタックが溜まると同時に「ヴォイドパルス」が発動可能になり、使用すると扇状の範囲内の敵にダメージを与え、スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ForcePulse.png",
-     "cd": "21/20/19/18/17"
+     "cd": "21/20/19/18/17",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0038/ability_0038_E1.mp4"
     },
     {
      "slot": "R",
      "name": "リフトウォーク",
      "desc": "近くの地点に瞬間移動し、付近の敵ユニットにダメージを与える。連続して使うとマナコストが増加するが、同時に与えるダメージも増えていく。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RiftWalk.png",
-     "cd": "5/3.5/2"
+     "cd": "5/3.5/2",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0038/ability_0038_R1.mp4"
     }
    ],
    "sprite": {
@@ -1629,35 +1794,40 @@
      "name": "聖なる上昇",
      "desc": "レベルアップしてスキルポイントを使用すると、通常攻撃が天界の力により強化されていく。強化段階にしたがってケイルの翼が炎を帯び、攻撃速度、移動速度、射程距離、通常攻撃時の炎の波動が強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kayle_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "裁きの射光",
      "desc": "次元の門を作り出し、敵を貫通する天界の剣を召喚する。この剣は命中するごとに敵にダメージを与え、スロウ効果を付与し、防御力を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KayleQ.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "天の祝福",
      "desc": "神の祝福によって自身と近くの味方チャンピオン1体の体力を回復し、移動速度を上昇させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KayleW.png",
-     "cd": "15"
+     "cd": "15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_W1.mp4"
     },
     {
      "slot": "E",
      "name": "星炎の刃",
      "desc": "自動効果: 手にした天界の剣で通常攻撃時に追加魔法ダメージを与える。 発動効果: 次の通常攻撃で対象を天界の炎で打ち抜き、その対象の減少体力に比例した追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KayleE.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_E1.mp4"
     },
     {
      "slot": "R",
      "name": "聖なる審判",
      "desc": "味方チャンピオンを無敵状態にし、前代の「正義の神髄」の力を借りて対象の周囲を聖なる剣の雨で浄化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KayleR.png",
-     "cd": "140/110/80"
+     "cd": "140/110/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_R1.mp4"
     }
    ],
    "sprite": {
@@ -1678,35 +1848,40 @@
      "name": "嵐の刻印",
      "desc": "スキルを3回命中させた敵をスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kennen_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0085/ability_0085_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "雷遁手裏剣",
      "desc": "ケネンが狙った場所に手裏剣を連投し、命中した敵ユニットにダメージと「嵐の刻印」を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KennenShurikenHurlMissile1.png",
-     "cd": "7/6.25/5.5/4.75/4"
+     "cd": "7/6.25/5.5/4.75/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0085/ability_0085_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "稲妻の奔流",
      "desc": "自動効果: ケネンの数回ごとの攻撃が、対象に追加ダメージと「嵐の刻印」を与えるようになる。 発動効果: 周囲の刻印を受けている対象にダメージを与え、 新たに「嵐の刻印」を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KennenBringTheLight.png",
-     "cd": "13/11.25/9.5/7.75/6"
+     "cd": "13/11.25/9.5/7.75/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0085/ability_0085_W1.mp4"
     },
     {
      "slot": "E",
      "name": "疾風迅雷",
      "desc": "稲妻と化したケネンがユニットをすり抜け、接触したユニットに「嵐の刻印」を与える。この形態になるときに移動速度が増加し、この形態から抜けるときには攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KennenLightningRush.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0085/ability_0085_E1.mp4"
     },
     {
      "slot": "R",
      "name": "雷撃の大嵐",
      "desc": "ケネンが雷雲を召喚し、周囲にいる敵チャンピオンに魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KennenShurikenStorm.png",
-     "cd": "120"
+     "cd": "120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0085/ability_0085_R1.mp4"
     }
    ],
    "sprite": {
@@ -1727,35 +1902,40 @@
      "name": "キンドレッドの刻印",
      "desc": "獲物とする対象に印を付ける。印をつけた獲物を狩ることで、通常スキルを恒常的に強化する。獲物を4体狩るごとに、通常攻撃の射程も強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kindred_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0203/ability_0203_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "矢の輪舞",
      "desc": "素早く移動し、周囲の対象に最大3本の矢を放つ。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KindredQ.png",
-     "cd": "9"
+     "cd": "9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0203/ability_0203_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "狼の激昂",
      "desc": "狼が猛り、周囲の敵に攻撃を繰り出す。子羊は自動効果により移動と通常攻撃でスタックを獲得する。チャージが完了すると子羊の次の攻撃で体力が回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KindredW.png",
-     "cd": "18/17/16/15/14"
+     "cd": "18/17/16/15/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0203/ability_0203_W1.mp4"
     },
     {
      "slot": "E",
      "name": "忍び寄る恐怖",
      "desc": "子羊が対象に狙いを定めて攻撃し、スロウ効果を与える。子羊が同じ対象をさらに2回攻撃すると、その次の攻撃で狼が代わりに襲撃して大ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KindredEWrapper.png",
-     "cd": "14/12.5/11/9.5/8"
+     "cd": "14/12.5/11/9.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0203/ability_0203_E1.mp4"
     },
     {
      "slot": "R",
      "name": "羊の執行猶予",
      "desc": "子羊が展開した効果範囲内にいるすべての生命は死から免れる。効果時間中は誰も倒されることはない。効果時間終了時に全ユニットの体力が一定数回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KindredR.png",
-     "cd": "160/140/120"
+     "cd": "160/140/120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0203/ability_0203_R1.mp4"
     }
    ],
    "sprite": {
@@ -1776,35 +1956,40 @@
      "name": "弱虫トカゲ「スカール」",
      "desc": "クレッドが彼の信頼する愛馬、スカールに騎乗している時は、クレッドの代わりにスカールがダメージを受けてくれる。スカールの体力がなくなるとクレッドはスカールから降ろされる。 非騎乗時はクレッドのスキルが変化して敵チャンピオンに与えるダメージが減少する。クレッドは敵と交戦することでスカールの「勇気」を回復できる。「勇気」が最",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Kled_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0240/ability_0240_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "トラバサミロープ",
      "desc": "ダメージを与えるトラバサミを投げて、敵チャンピオンに引っ掛ける。引っ掛かった状態を少しの間維持すると、対象に追加物理ダメージを与えて自身の方向に引き寄せる。 非騎乗時では、このスキルは「ポケットピストル」に変化する。これは銃を発砲する遠隔攻撃で、反動で自らを後方に飛ばし、「勇気」を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KledQ.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0240/ability_0240_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "狂暴の宴",
      "desc": "次の4回の通常攻撃を繰り出す速度が大きく増加する。4回目の通常攻撃はダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KledW.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0240/ability_0240_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ジャウスト",
      "desc": "ダッシュして物理ダメージを与え、一時的に移動速度が増加する。スキルを再使用すると、最初に攻撃した対象にダッシュで戻り、初回と同量のダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KledE.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0240/ability_0240_E1.mp4"
     },
     {
      "slot": "R",
      "name": "チャァァァァァァァジ！！！",
      "desc": "クレッドとスカールが指定した位置に突撃してシールドを獲得し、通り道に移動速度を増加させる効果を残していく。スカールは最初に遭遇した敵チャンピオンにロックオンして体当たりする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/KledR.png",
-     "cd": "140/125/110"
+     "cd": "140/125/110",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0240/ability_0240_R1.mp4"
     }
    ],
    "sprite": {
@@ -1825,35 +2010,40 @@
      "name": "練気",
      "desc": "スキル使用後、次の通常攻撃2回の攻撃速度が増加し、それぞれ気を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/LeeSinPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0064/ability_0064_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "響掌/共鳴撃",
      "desc": "響掌: 敵の位置を探るひずんだ音波を発射して、最初に当たった敵に物理ダメージを与える。また、命中してから3秒間は「共鳴撃」を発動できる。 共鳴撃: 「響掌」が命中した敵に素早く接近し、対象の減少体力に応じた物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LeeSinQOne.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0064/ability_0064_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "守りの型/鉄の意志",
      "desc": "守りの型: 指定した味方に素早く接近し、シールドを出現させてダメージから自身を守る。接近した相手が味方チャンピオンの場合、自身と相手を両方シールドで保護する。また、使用後は「鉄の意志」を発動できる。 鉄の意志: 厳しい修行の成果により、オムニヴァンプを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LeeSinWOne.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0064/ability_0064_W1.mp4"
     },
     {
      "slot": "E",
      "name": "破風/縛脚",
      "desc": "破風: 地面を強打して衝撃波を発生させることで魔法ダメージを与え、命中した敵ユニットを可視状態にする。「破風」が敵に命中した場合は、「縛脚」で追撃できる。 縛脚: 「破風」でダメージを受けた敵にスロウ効果を付与する。低下した移動速度は時間の経過とともに徐々に元に戻る。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LeeSinEOne.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0064/ability_0064_E1.mp4"
     },
     {
      "slot": "R",
      "name": "龍の怒り",
      "desc": "対象に強力な回し蹴りを食らわせ、物理ダメージを与えると同時に後方へノックバックさせ、その際に衝突した敵ユニットにも物理ダメージを与える。ノックバックした対象と接触した敵は、短時間ノックアップ状態になる(この技はジェシー・パーリングにより伝授されたものだが、リー・シンはプレイヤーをゲームからキックすることはない…きっと)。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LeeSinR.png",
-     "cd": "110/85/60"
+     "cd": "110/85/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0064/ability_0064_R1.mp4"
     }
    ],
    "sprite": {
@@ -1874,35 +2064,40 @@
      "name": "アイスボーンへの服従",
      "desc": "リサンドラの近くで倒された敵チャンピオンは「氷の奴隷」になる。「氷の奴隷」は周囲の敵にスロウ効果を与え、少ししてから極度の寒さに砕け散り、周囲の対象に魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Lissandra_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0127/ability_0127_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "アイスシャード",
      "desc": "氷の槍を放ち、最初に命中した敵に魔法ダメージとスロウ効果を与える。槍は対象に当たると破片になって、背後にいる敵に同量の魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LissandraQ.png",
-     "cd": "7/6/5/4/3"
+     "cd": "7/6/5/4/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0127/ability_0127_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "リング・オブ・フロスト",
      "desc": "周囲にいる敵ユニットを氷漬けにして魔法ダメージを与え、スネア効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LissandraW.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0127/ability_0127_W1.mp4"
     },
     {
      "slot": "E",
      "name": "グラシアルパス",
      "desc": "前進する氷の爪を召喚し、触れた敵ユニットに魔法ダメージを与える。効果時間内に再度発動すると、爪の位置へワープする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LissandraE.png",
-     "cd": "24/21/18/15/12"
+     "cd": "24/21/18/15/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0127/ability_0127_E1.mp4"
     },
     {
      "slot": "R",
      "name": "フローズングレイブ",
      "desc": "敵チャンピオンに使用した場合、対象は凍結してスタン状態になる。自身に使用すると、体が闇の氷で覆われ体力を回復するとともに、対象指定されず無敵になる。発動後対象の足元から闇の氷が広がり、触れた敵ユニットに魔法ダメージとスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LissandraR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0127/ability_0127_R1.mp4"
     }
    ],
    "sprite": {
@@ -1923,35 +2118,40 @@
      "name": "シルバー・ステイク",
      "desc": "通常攻撃は命中時に追加魔法ダメージを与える。このダメージは対象の減少体力に応じて増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Locke_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": null
     },
     {
      "slot": "Q",
      "name": "リチュアル・ネイル",
      "desc": "「魂の釘」を構えて投げ、命中した敵にダメージを与えてマークを付与する。マークを消費して、通常攻撃で追加ダメージを与えられる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LockeQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": null
     },
     {
      "slot": "W",
      "name": "ソウル・イグニッション",
      "desc": "魂を燃やし、攻撃速度と移動速度を増加させ、自身にダメージを与える。効果時間終了時、効果中に受けたダメージの一部を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LockeW.png",
-     "cd": "18/17/16/15/14"
+     "cd": "18/17/16/15/14",
+     "video": null
     },
     {
      "slot": "E",
      "name": "灰塵の追撃",
      "desc": "指定地点にテレポートしてから次の対象へダッシュし、通過した敵にダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LockeE.png",
-     "cd": "10"
+     "cd": "10",
+     "video": null
     },
     {
      "slot": "R",
      "name": "煉獄",
      "desc": "拘束のアーティファクトを投げ、命中した敵にダメージを与え、場合によってはとどめを刺す。敵チャンピオンを封印すると、さらなる力を獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/LockeR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": null
     }
    ],
    "sprite": {
@@ -1972,35 +2172,40 @@
      "name": "グラナイトシールド",
      "desc": "自身の最大体力の10%までのダメージを吸収する岩のシールドを生成する。このシールドは数秒間攻撃を受けないと再生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Malphite_GraniteShield.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0054/ability_0054_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "サイズミックシャード",
      "desc": "指定した敵に向かって岩の円盤を転がし、衝突時にダメージを与えて3秒間移動速度を奪う。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SeismicShard.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0054/ability_0054_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "サンダークラップ",
      "desc": "大きな力で攻撃してソニックブームを発生させる。その後数秒間、通常攻撃で自身の前方に余波が発生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Obduracy.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0054/ability_0054_W1.mp4"
     },
     {
      "slot": "E",
      "name": "グラウンドスラム",
      "desc": "地面を強打して衝撃波を起こし、自身の物理防御に応じた魔法ダメージを与える。衝撃波に当たった敵は、攻撃速度が短時間低下する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Landslide.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0054/ability_0054_E1.mp4"
     },
     {
      "slot": "R",
      "name": "アンストッパブル・フォース",
      "desc": "指定地点に勢いよく跳躍し、敵ユニットにダメージを与えてノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UFSlash.png",
-     "cd": "130/115/100"
+     "cd": "130/115/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0054/ability_0054_R1.mp4"
     }
    ],
    "sprite": {
@@ -2021,35 +2226,40 @@
      "name": "ヴォイドシフト",
      "desc": "一定時間ダメージか行動妨害を受けていない時、マルザハールは強力なダメージ軽減と行動阻害無効を得る。この効果はダメージを受けた後も短期間継続する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Malzahar_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0090/ability_0090_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ヴォイドコール",
      "desc": "ヴォイドへ繋がるゲートを2カ所に発生させる。発動から一瞬遅れてゲートからエネルギーが発射され、命中した敵ユニットに魔法ダメージを与える。敵チャンピオンに対しては、さらにサイレンス効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MalzaharQ.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0090/ability_0090_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ヴォイドスワーム",
      "desc": "近くの敵を攻撃する「ヴォイドリング」を召喚する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MalzaharW.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0090/ability_0090_W1.mp4"
     },
     {
      "slot": "E",
      "name": "虚性侵蝕",
      "desc": "指定した対象の精神を痛みに悶え苦しむ幻覚で蝕み、継続ダメージを与える。対象に他のスペルを使用すると幻覚の効果が更新される。 幻覚に侵蝕されている敵が倒れると近くの敵ユニットに効果が伝染し、マルザハールのマナが回復する。幻覚に蝕まれている敵は、マルザハールが召喚した「ヴォイドリング」に狙われる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MalzaharE.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0090/ability_0090_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ネザーグラスプ",
      "desc": "ダメージを与える負のエネルギーに満ちた領域上で敵チャンピオンにヴォイドのエネルギーを注ぎ込み、サプレッション効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MalzaharR.png",
-     "cd": "140/110/80"
+     "cd": "140/110/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0090/ability_0090_R1.mp4"
     }
    ],
    "sprite": {
@@ -2070,35 +2280,40 @@
      "name": "灼熱の輝き",
      "desc": "スキルを使用するたび、次の通常攻撃で追加の飛翔物を3発発射する(最大9発までスタック可能)。 スキルまたは通常攻撃でダメージを与えると、敵に「圧倒」のスタックを付与する。これは無限にスタックする。敵に蓄積した「圧倒」スタックが一定のダメージ量に達すると、スタックを消費して敵にとどめを刺す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Mel_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "輝きの斉射",
      "desc": "魔法ダメージを与える複数の飛翔物を一斉に発射する。敵チャンピオンに命中すると、このスキルのクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "反駁",
      "desc": "屈折のノヴァを解き放つ。ノヴァは衝突した敵の飛翔物を破壊し、レーザー弾で反撃する。 このノヴァは自身と味方にシールドと増加移動速度を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelW.png",
-     "cd": "30/28.5/27/25.5/24"
+     "cd": "30/28.5/27/25.5/24",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_W1.mp4"
     },
     {
      "slot": "E",
      "name": "陽光の枷",
      "desc": "前方に輝くオーブを発射し、中心にいた敵にはスネア効果を与え、周囲にいた敵にはスロウ効果と継続ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelE.png",
-     "cd": "11/10.5/10/9.5/9"
+     "cd": "11/10.5/10/9.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_E1.mp4"
     },
     {
      "slot": "R",
      "name": "黄金蝕",
      "desc": "距離に関係なく、「圧倒」を付与しているすべての敵を攻撃し、「圧倒」のスタック数に応じて追加ダメージを与える。 「黄金蝕」のスキルレベルが上がると、「圧倒」のダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelR.png",
-     "cd": "120/90/60"
+     "cd": "120/90/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_R1.mp4"
     }
    ],
    "sprite": {
@@ -2119,35 +2334,40 @@
      "name": "灼熱の輝き",
      "desc": "スキルを使用するたび、次の通常攻撃で追加の飛翔物を3発発射する(最大9発までスタック可能)。 スキルまたは通常攻撃でダメージを与えると、敵に「圧倒」のスタックを付与する。これは無限にスタックする。敵に蓄積した「圧倒」スタックが一定のダメージ量に達すると、スタックを消費して敵にとどめを刺す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Mel_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "輝きの斉射",
      "desc": "魔法ダメージを与える複数の飛翔物を一斉に発射する。敵チャンピオンに命中すると、このスキルのクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "反駁",
      "desc": "屈折のノヴァを解き放つ。ノヴァは衝突した敵の飛翔物を破壊し、レーザー弾で反撃する。 このノヴァは自身と味方にシールドと増加移動速度を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelW.png",
-     "cd": "30/28.5/27/25.5/24"
+     "cd": "30/28.5/27/25.5/24",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_W1.mp4"
     },
     {
      "slot": "E",
      "name": "陽光の枷",
      "desc": "前方に輝くオーブを発射し、中心にいた敵にはスネア効果を与え、周囲にいた敵にはスロウ効果と継続ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelE.png",
-     "cd": "11/10.5/10/9.5/9"
+     "cd": "11/10.5/10/9.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_E1.mp4"
     },
     {
      "slot": "R",
      "name": "黄金蝕",
      "desc": "距離に関係なく、「圧倒」を付与しているすべての敵を攻撃し、「圧倒」のスタック数に応じて追加ダメージを与える。 「黄金蝕」のスキルレベルが上がると、「圧倒」のダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MelR.png",
-     "cd": "120/90/60"
+     "cd": "120/90/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0800/ability_0800_R1.mp4"
     }
    ],
    "sprite": {
@@ -2168,35 +2388,40 @@
      "name": "ラブタップ",
      "desc": "新しい対象に通常攻撃するたびに追加物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/MissFortune_W.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0021/ability_0021_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ダブルアップ",
      "desc": "指定した敵に発砲しダメージを与える。対象の背後に敵がいた場合、跳弾して後ろの敵にもダメージを与える。弾丸はどちらも「ラブタップ」の効果が適用される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MissFortuneRicochetShot.png",
-     "cd": "7/6/5/4/3"
+     "cd": "7/6/5/4/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0021/ability_0021_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ストラット",
      "desc": "攻撃を受けずにいると、自動効果により移動速度が増加するようになる。発動すると、短時間攻撃速度が増加する。クールダウン中は、「ラブタップ」によってクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MissFortuneViciousStrikes.png",
-     "cd": "12"
+     "cd": "12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0021/ability_0021_W1.mp4"
     },
     {
      "slot": "E",
      "name": "レイニングバレット",
      "desc": "一定範囲内に弾丸の雨を降らせて視界を確保するとともに、範囲内の敵に継続ダメージを与えてスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MissFortuneScattershot.png",
-     "cd": "18/17/16/15/14"
+     "cd": "18/17/16/15/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0021/ability_0021_E1.mp4"
     },
     {
      "slot": "R",
      "name": "バレットタイム",
      "desc": "前方の扇状範囲に大量の銃弾を放ち、範囲内にいる敵に大量のダメージを与える。波状に発射される弾丸の各ウェーブ毎にクリティカル判定を持つ。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MissFortuneBulletTime.png",
-     "cd": "120/110/100"
+     "cd": "120/110/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0021/ability_0021_R1.mp4"
     }
    ],
    "sprite": {
@@ -2217,35 +2442,40 @@
      "name": "無窮の闇",
      "desc": "チャンピオンまたはモンスターに通常攻撃かスキルを3回命中させると、ダメージを与える強力なオーラを発生させ、移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/MordekaiserPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0082/ability_0082_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "滅魂の一撃",
      "desc": "地面にメイスを叩きつけ、命中したすべての敵にダメージを与える。対象が1体のみだった場合はダメージが上昇する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MordekaiserQ.png",
-     "cd": "8/7/6/5/4"
+     "cd": "8/7/6/5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0082/ability_0082_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "不滅の鎧",
      "desc": "与えたダメージや受けたダメージを蓄え、シールドを作り出す。シールドを消費して体力を回復することも可能。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MordekaiserW.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0082/ability_0082_W1.mp4"
     },
     {
      "slot": "E",
      "name": "死の呪縛",
      "desc": "範囲内にいるすべての敵を引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MordekaiserE.png",
-     "cd": "16/14/12/10/8"
+     "cd": "16/14/12/10/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0082/ability_0082_E1.mp4"
     },
     {
      "slot": "R",
      "name": "死の国",
      "desc": "獲物を別の次元へと引きずり込み、ステータスの一部を奪い取る。対象を倒した場合は、その対象が復活するまで奪ったステータスが維持される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MordekaiserR.png",
-     "cd": "120/110/100"
+     "cd": "120/110/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0082/ability_0082_R1.mp4"
     }
    ],
    "sprite": {
@@ -2266,35 +2496,40 @@
      "name": "ソウルイーター",
      "desc": "敵の魂のエネルギーを吸い取り、自身のライフスティールが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Nasus_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0075/ability_0075_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "サイフォンストライク",
      "desc": "敵を攻撃してダメージを与える。さらに、対象にとどめを刺すと「サイフォンストライク」の威力が増していく。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NasusQ.png",
-     "cd": "7.5/6.5/5.5/4.5/3.5"
+     "cd": "7.5/6.5/5.5/4.5/3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0075/ability_0075_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ウィザー",
      "desc": "指定した敵チャンピオンを老化させる。効果時間中、敵の移動速度と攻撃速度が徐々に減少する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NasusW.png",
-     "cd": "15/14/13/12/11"
+     "cd": "15/14/13/12/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0075/ability_0075_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スピリットファイア",
      "desc": "指定範囲に神秘的な炎を呼び寄せ、範囲内の敵にダメージを与えて物理防御を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NasusE.png",
-     "cd": "12"
+     "cd": "12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0075/ability_0075_E1.mp4"
     },
     {
      "slot": "R",
      "name": "アヌビスの怒り",
      "desc": "巨大化して、強力な砂嵐を身にまとう。砂嵐をまとっている間は、体力と通常攻撃の射程距離が増加する。またその間は、周囲の敵にダメージを与え、「サイフォンストライク」のクールダウンが短くなり、物理防御と魔法防御が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NasusR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0075/ability_0075_R1.mp4"
     }
    ],
    "sprite": {
@@ -2315,35 +2550,40 @@
      "name": "駆け巡る色彩",
      "desc": "味方チャンピオンまたはマップ上の他のユニットの姿に化けることができる。行動妨害効果を受けるか、ダメージスキルを詠唱するか、チャンピオン以外のユニットに擬態した状態で敵タワーにダメージを与えるか、擬態したユニットの体力バーと同量のダメージを受けると擬態が解除される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Neeko_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0518/ability_0518_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "弾ける花弁",
      "desc": "魔法ダメージを与える種を投げる。種はチャンピオンに当たるか敵ユニットをキルすると再度爆発する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NeekoQ.png",
-     "cd": "9/8.5/8/7.5/7"
+     "cd": "9/8.5/8/7.5/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0518/ability_0518_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "シェイプスプリッター",
      "desc": "自動効果により通常攻撃3回ごとに追加魔法ダメージを与え、少しの間、移動速度が増加する。発動すると指定方向にクローンを送り出し、再発動するとクローンの進行方向を変えられる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NeekoW.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0518/ability_0518_W1.mp4"
     },
     {
      "slot": "E",
      "name": "からまれ！",
      "desc": "輪を飛ばして当たった敵すべてにダメージとスネア効果を与える。輪は敵をキルするかチャンピオンに触れると大きくなり、速度とスネア効果時間が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NeekoE.png",
-     "cd": "12/11.5/11/10.5/10"
+     "cd": "12/11.5/11/10.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0518/ability_0518_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ポップブロッサム",
      "desc": "少しの間準備してから宙に舞い上がり、周囲のすべての敵をノックアップさせる。さらに着地時に周囲の敵にダメージを与えてスタンさせる。擬態中は密かに準備を行える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NeekoR.png",
-     "cd": "120/105/90"
+     "cd": "120/105/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0518/ability_0518_R1.mp4"
     }
    ],
    "sprite": {
@@ -2364,35 +2604,40 @@
      "name": "夢幻斬",
      "desc": "数秒ごとに次の攻撃が範囲攻撃になり、周囲の敵に追加物理ダメージを与えて自身の体力を回復する。 通常攻撃するたびにクールダウンが短縮する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Nocturne_UmbraBlades.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0056/ability_0056_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "闇の手",
      "desc": "指定方向に影の刃を投げてダメージを与える。刃の軌跡や命中した敵チャンピオンが残す影の上にいる間はユニットをすり抜けられ、移動速度と攻撃力が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NocturneDuskbringer.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0056/ability_0056_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "漆黒の帳",
      "desc": "自動効果: 刃に念が送られ、攻撃速度が増加する。 発動効果: 魔法のバリアを張って敵のスキルを一度だけ無効化する。無効化成功後は自動効果による攻撃速度の増加率が倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NocturneShroudofDarkness.png",
-     "cd": "20/18/16/14/12"
+     "cd": "20/18/16/14/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0056/ability_0056_W1.mp4"
     },
     {
      "slot": "E",
      "name": "底知れぬ恐怖",
      "desc": "対象におぞましい悪夢を見せ、毎秒ダメージを与える。効果終了までに範囲内から抜け出せなかった対象にはフィアー効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NocturneUnspeakableHorror.png",
-     "cd": "15/14/13/12/11"
+     "cd": "15/14/13/12/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0056/ability_0056_E1.mp4"
     },
     {
      "slot": "R",
      "name": "パラノイア",
      "desc": "すべての敵チャンピオンの視界が悪化し、自分以外の視界を失う。効果中、指定した近くの敵チャンピオンに突撃して攻撃できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/NocturneParanoia.png",
-     "cd": "160/130/100"
+     "cd": "160/130/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0056/ability_0056_R1.mp4"
     }
    ],
    "sprite": {
@@ -2413,35 +2658,40 @@
      "name": "狂戦士の怒り",
      "desc": "減少体力に応じて攻撃速度とライフスティールが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Olaf_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0002/ability_0002_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "斧投げ",
      "desc": "指定地点の地面をめがけて斧を投げ、命中した敵にダメージを与えて、物理防御と移動速度を低下させる。斧を拾うと、このスキルのクールダウンがリセットされる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OlafAxeThrowCast.png",
-     "cd": "9"
+     "cd": "9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0002/ability_0002_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "根性比べ",
      "desc": "攻撃速度が増加し、シールドを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OlafFrenziedStrikes.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0002/ability_0002_W1.mp4"
     },
     {
      "slot": "E",
      "name": "捨て身切り",
      "desc": "体力を消費して強烈な攻撃を繰り出し、対象に確定ダメージを与える。対象を倒した場合は消費した体力が回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OlafRecklessStrike.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0002/ability_0002_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ラグナロク",
      "desc": "自動効果で物理防御と魔法防御が増加する。このスキルを発動すると、通常攻撃を続けている限りは行動妨害効果を受けなくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OlafRagnarok.png",
-     "cd": "100/90/80"
+     "cd": "100/90/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0002/ability_0002_R1.mp4"
     }
    ],
    "sprite": {
@@ -2462,35 +2712,40 @@
      "name": "ぜんまい仕掛け",
      "desc": "通常攻撃が追加で魔法ダメージを与える。このダメージは同じ対象を続けて攻撃すると増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/OriannaPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0061/ability_0061_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "オーダー: 攻撃",
      "desc": "オリアナが指定地点を攻撃するようボールに命じ、軌道上の敵ユニットに魔法ダメージを与える (敵に命中する度にダメージは低下する)。ボールは攻撃後もその場に留まる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrianaIzunaCommand.png",
-     "cd": "7/6/5/4/3"
+     "cd": "7/6/5/4/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0061/ability_0061_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "オーダー: 乱磁場",
      "desc": "オリアナの命令により、ボールがエネルギー波を発射して周囲の敵に魔法ダメージを与える。後には力場が残され、範囲内に入ると、味方の移動速度が増加し、敵はスロウ状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrianaDissonanceCommand.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0061/ability_0061_W1.mp4"
     },
     {
      "slot": "E",
      "name": "オーダー: 防御",
      "desc": "オリアナの命令により、ボールが味方チャンピオンに貼りつき、シールドを付与する。ボールは移動時に触れたすべての敵に魔法ダメージを与える。さらに、ボールは貼り付いたチャンピオンの物理防御と魔法防御を増加させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrianaRedactCommand.png",
-     "cd": "9"
+     "cd": "9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0061/ability_0061_E1.mp4"
     },
     {
      "slot": "R",
      "name": "オーダー: ショックウェーブ",
      "desc": "オリアナが命令してから一瞬後、ボールが衝撃波を発射して周囲の敵に魔法ダメージを与え、ボールの方向へ引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrianaDetonateCommand.png",
-     "cd": "110/95/80"
+     "cd": "110/95/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0061/ability_0061_R1.mp4"
     }
    ],
    "sprite": {
@@ -2511,35 +2766,40 @@
      "name": "歩く鍛冶場",
      "desc": "オーンが獲得するあらゆる追加物理防御と追加魔法防御は、獲得量が増加する。 オーンはどこにいても、ゴールドを消費して消費アイテム以外のアイテムを作り出せる。 さらに、自身と味方のために名匠アイテムを作り出せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/OrnnP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0516/ability_0516_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "溶岩隆起",
      "desc": "地面を叩きつけて裂け目を発生させ、敵ユニットにダメージを与えて移動速度を低下させる。少ししてから、裂け目の終端に溶岩の柱が発生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrnnQ.png",
-     "cd": "9/8.5/8/7.5/7"
+     "cd": "9/8.5/8/7.5/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0516/ability_0516_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ふいごの息",
      "desc": "前進し、炎を吐き出す。炎の最後の塊が当たった敵は「脆弱」状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrnnW.png",
-     "cd": "12/11.5/11/10.5/10"
+     "cd": "12/11.5/11/10.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0516/ability_0516_W1.mp4"
     },
     {
      "slot": "E",
      "name": "灼熱の突撃",
      "desc": "ダッシュして当たった敵ユニットにダメージを与える。ダッシュ中に地形にぶつかると周囲に衝撃波が発生し、敵ユニットにダメージを与えてノックアップする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrnnE.png",
-     "cd": "14/13.5/13/12.5/12"
+     "cd": "14/13.5/13/12.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0516/ability_0516_E1.mp4"
     },
     {
      "slot": "R",
      "name": "鍛冶神の呼び声",
      "desc": "指定地点に巨大な精霊を呼び出す。精霊はどんどん速度を上げながらオーンがいる方向に進んでくる。精霊にぶつかった敵ユニットはダメージを受けて移動速度が低下し、「脆弱」状態になる。スキルを再使用するとオーンが精霊に向かって突撃し、彼がぶつかった方向に精霊の進行方向を変える。この精霊に当たった敵ユニットはノックアップされて、最初と同量のダメージを受け、再び「脆弱」が適用される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/OrnnR.png",
-     "cd": "140/120/100"
+     "cd": "140/120/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0516/ability_0516_R1.mp4"
     }
    ],
    "sprite": {
@@ -2560,35 +2820,40 @@
      "name": "定命の意志",
      "desc": "スキルまたは通常攻撃を数回行うと、次のスキルが強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Pantheon_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0080/ability_0080_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "彗星の槍",
      "desc": "指定方向に槍を突く、または槍を投げる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PantheonQ.png",
-     "cd": "11/10.25/9.5/8.75/8"
+     "cd": "11/10.25/9.5/8.75/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0080/ability_0080_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "跳撃の盾",
      "desc": "対象に向かってダッシュし、ダメージを与えてスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PantheonW.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0080/ability_0080_W1.mp4"
     },
     {
      "slot": "E",
      "name": "イージスの猛攻",
      "desc": "盾を構え、正面からのダメージを無効化しながら、槍で連続攻撃を繰り出す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PantheonE.png",
-     "cd": "22/21/20/19/18"
+     "cd": "22/21/20/19/18",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0080/ability_0080_E1.mp4"
     },
     {
      "slot": "R",
      "name": "偉大なる星路",
      "desc": "精神を集中させて空高く跳びあがり、流星となって指定地点に上空から突撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PantheonR.png",
-     "cd": "180/165/150"
+     "cd": "180/165/150",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0080/ability_0080_R1.mp4"
     }
    ],
    "sprite": {
@@ -2609,35 +2874,40 @@
      "name": "鋼鉄の大使",
      "desc": "対象にバックラーを投げつける。対象に命中し跳ね返って落ちたバックラーを拾うことで、一時的にシールドを得る。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Poppy_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0078/ability_0078_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ハンマーショック",
      "desc": "ハンマーを振り下ろしてダメージを与え、敵をスロウ状態にした後時間を置いて爆発する効果範囲を作り出す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PoppyQ.png",
-     "cd": "8/7/6/5/4"
+     "cd": "8/7/6/5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0078/ability_0078_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ステッドファスト",
      "desc": "自動効果で物理防御と魔法防御が増加する。このボーナスは体力が低下するとさらに増加する。発動すると移動速度が増加し、自身の周囲にいる敵のダッシュ行動を阻止する。ダッシュを中断させられた敵はスロウ状態および釘付け状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PoppyW.png",
-     "cd": "20/18/16/14/12"
+     "cd": "20/18/16/14/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0078/ability_0078_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ヒロイックチャージ",
      "desc": "対象に向かってダッシュし、突き飛ばす。対象が壁にぶつかった場合、スタン状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PoppyE.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0078/ability_0078_E1.mp4"
     },
     {
      "slot": "R",
      "name": "守護者の鉄鎚",
      "desc": "ハンマーに力を溜め、敵を遥か彼方に殴り飛ばす。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PoppyR.png",
-     "cd": "140/120/100"
+     "cd": "140/120/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0078/ability_0078_R1.mp4"
     }
    ],
    "sprite": {
@@ -2658,35 +2928,40 @@
      "name": "女帝の威風",
      "desc": "それぞれの敵に対する最初の通常攻撃またはスキルに追加ダメージが付与される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Qiyana_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0246/ability_0246_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "エレメントの怒り/イシュタルの切先",
      "desc": "武器を振り、保持しているエレメントに応じた追加効果の付いたダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QiyanaQ.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0246/ability_0246_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "大地の力",
      "desc": "目標地点までダッシュし、武器にエレメントの力を付与する。武器にエレメントの力がついている間は、通常攻撃とスキルに追加ダメージが付与される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QiyanaW.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0246/ability_0246_W1.mp4"
     },
     {
      "slot": "E",
      "name": "俊烈",
      "desc": "敵に向かってダッシュし、ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QiyanaE.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0246/ability_0246_E1.mp4"
     },
     {
      "slot": "R",
      "name": "天賦絢爛",
      "desc": "エレメントに命中すると爆発する衝撃波を放ち、周囲の敵をスタンさせながらダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QiyanaR.png",
-     "cd": "120"
+     "cd": "120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0246/ability_0246_R1.mp4"
     }
    ],
    "sprite": {
@@ -2707,35 +2982,40 @@
      "name": "鷲匠",
      "desc": "相棒であるデマーシアの鷲、ヴァロールが定期的に周囲の敵を「鷲匠」でマークする。「鷲匠」のマークが付与された敵に対して、クインの次の通常攻撃が追加物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Quinn_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0133/ability_0133_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "暗闇の強襲",
      "desc": "ヴァロールを呼び、敵にマークをつけさせた後、その場の対象にダメージを与えるとともに、視界を奪う。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QuinnQ.png",
-     "cd": "11/10.5/10/9.5/9"
+     "cd": "11/10.5/10/9.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0133/ability_0133_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "鷲の眼",
      "desc": "自動効果により「鷲匠」のマークが付与された敵を攻撃すると、クインの攻撃速度と移動速度が増加する。発動すると、ヴァロールが周囲の広範囲を可視化する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QuinnW.png",
-     "cd": "50/45/40/35/30"
+     "cd": "50/45/40/35/30",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0133/ability_0133_W1.mp4"
     },
     {
      "slot": "E",
      "name": "飛翔撃",
      "desc": "敵に飛びかかり、対象に物理ダメージを与え、移動速度を低下させる。クインは対象に接触すると同時に、一瞬ノックバックさせて飛び離れ、自身の最大射程距離付近に着地する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QuinnE.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0133/ability_0133_E1.mp4"
     },
     {
      "slot": "R",
      "name": "相棒",
      "desc": "クインとヴァロールが連携し、高速で飛行する。スキルが終了すると「スカイストライク」が発動して周囲の敵にダメージを与え、敵チャンピオンには「鷲匠」のマークを付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/QuinnR.png",
-     "cd": "3"
+     "cd": "3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0133/ability_0133_R1.mp4"
     }
    ],
    "sprite": {
@@ -2756,35 +3036,40 @@
      "name": "激情の支配",
      "desc": "攻撃に「フューリー」を獲得する。自身の体力が低下していると「フューリー」の獲得量が増加する。「フューリー」を消費するとスキルに追加効果を付与できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Renekton_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0058/ability_0058_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ミートカット",
      "desc": "武器を振り回して周囲の敵に物理ダメージを与え、ダメージの数パーセントに相当する体力を回復する。「フューリー」が50以上たまっている場合は、ダメージと回復量が増える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RenektonCleave.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0058/ability_0058_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "メッタ斬り",
      "desc": "敵を2回斬りつけて物理ダメージを与え、0.75秒間スタン効果を付与する。「フューリー」が50以上たまっている場合は攻撃回数が3回に増え、対象のダメージシールドを消滅させてより多くのダメージを与える。また、スタン時間が1.5秒に延びる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RenektonPreExecute.png",
-     "cd": "16/14/12/10/8"
+     "cd": "16/14/12/10/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0058/ability_0058_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スライス・アンド・ダイス",
      "desc": "ダッシュ攻撃を繰り出し、進路上の敵にダメージを与える。強化時は与えるダメージが増え、2回目のダッシュ攻撃が命中した敵の物理防御を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RenektonSliceAndDice.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0058/ability_0058_E1.mp4"
     },
     {
      "slot": "R",
      "name": "セベクの怒り",
      "desc": "凶暴化して最大体力が増加し、周囲の敵にダメージを与える。凶暴化中は毎秒「フューリー」がたまっていく。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RenektonReignOfTheTyrant.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0058/ability_0058_R1.mp4"
     }
    ],
    "sprite": {
@@ -2805,35 +3090,40 @@
      "name": "ルーンブレード",
      "desc": "スキルを使用すると剣に力が宿り、通常攻撃でその力を消費して追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/RivenRunicBlades.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0092/ability_0092_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "折れた翼",
      "desc": "連続して敵を斬りつける。断続的に3回まで再使用でき、3回目を命中させると周囲の敵をノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RivenTriCleave.png",
-     "cd": "13"
+     "cd": "13",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0092/ability_0092_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "気功破",
      "desc": "「気功破」を放ち、周囲にいる敵にダメージを与えてスタン効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RivenMartyr.png",
-     "cd": "11/10/9/8/7"
+     "cd": "11/10/9/8/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0092/ability_0092_W1.mp4"
     },
     {
      "slot": "E",
      "name": "勇躍",
      "desc": "前方へ短いステップを踏み、敵の攻撃を軽減するシールドを身にまとう。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RivenFeint.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0092/ability_0092_E1.mp4"
     },
     {
      "slot": "R",
      "name": "追放者の剣",
      "desc": "神秘的な力によって砕けた剣を再生させ、攻撃力と射程を増加させる。さらに効果時間中、強力な遠隔攻撃である「ウィンドスラッシュ」を一度だけ発動できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RivenFengShuiEngine.png",
-     "cd": "120/90/60"
+     "cd": "120/90/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0092/ability_0092_R1.mp4"
     }
    ],
    "sprite": {
@@ -2854,35 +3144,40 @@
      "name": "ポンコツタイタン",
      "desc": "スキルを使用するたび、ヒートが溜まっていく。ヒートゲージが50%に達すると「デンジャーゾーン」に突入し、すべての通常スキルに追加効果が付与される。100%に達すると「オーバーヒート」し、攻撃速度が増加して通常攻撃に追加ダメージがつくが、数秒間スキルを使えなくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Rumble_JunkyardTitan1.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0068/ability_0068_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "スピットファイア",
      "desc": "扇状の範囲を3秒間にわたって焼き払い魔法ダメージを与える。「デンジャーゾーン」突入時はダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RumbleFlameThrower.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0068/ability_0068_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ジャンクシールド",
      "desc": "シールドを発生させてダメージを防ぎ、さらに移動速度が一瞬増加する。「デンジャーゾーン」突入時はシールド耐久値と、増加移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RumbleShield.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0068/ability_0068_W1.mp4"
     },
     {
      "slot": "E",
      "name": "エレクトロハープーン",
      "desc": "銛を発射し、対象を感電させて魔法ダメージとスロウ効果を与え、魔法防御を低下させる。2発まで発射できる。「デンジャーゾーン」突入時はダメージとスロウ効果が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RumbleGrenade.png",
-     "cd": "0.5"
+     "cd": "0.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0068/ability_0068_E1.mp4"
     },
     {
      "slot": "R",
      "name": "イコライザー",
      "desc": "複数のロケット弾を投下し、その地点を炎上させて敵にダメージとスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RumbleCarpetBomb.png",
-     "cd": "130/105/80"
+     "cd": "130/105/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0068/ability_0068_R1.mp4"
     }
    ],
    "sprite": {
@@ -2903,35 +3198,40 @@
      "name": "古代の呪術",
      "desc": "ライズのスキルは増加したマナに応じて追加ダメージを与え、魔力に応じて最大マナが一定割合増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Ryze_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0013/ability_0013_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "オーバーロード",
      "desc": "自動効果: 他の通常スキルを使うと「オーバーロード」のクールダウンがリセットされ、「ルーン」がチャージされる。「ルーン」が2つチャージされた状態で「オーバーロード」を使用すると、少しの間移動速度が増加する。 発動効果: 凝縮したエネルギー弾を直線上に発射して、最初に当たった敵にダメージを与える。すでに対象に「フラックス」が付与されていた場合、「オーバーロード」は追加ダメージを与え、周囲の敵に「フラックス」が波及する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RyzeQWrapper.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0013/ability_0013_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ルーンプリズン",
      "desc": "対象をルーンの檻に捕らえ、ダメージとスロウ効果を与える。対象に「フラックス」が付与されている場合は、スロウの代わりにスネア状態にする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RyzeW.png",
-     "cd": "11/10.5/10/9.5/9"
+     "cd": "11/10.5/10/9.5/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0013/ability_0013_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スペルフラックス",
      "desc": "純粋な魔力を凝縮したオーブを発射して対象にダメージを与え、対象とその周囲のすべての敵にデバフを与える。ライズのスキルはデバフを受けた敵には追加効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RyzeE.png",
-     "cd": "3.5/3.25/3/2.75/2.5"
+     "cd": "3.5/3.25/3/2.75/2.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0013/ability_0013_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ポータルワープ",
      "desc": "自動効果: 「フラックス」が付与された対象に「オーバーロード」で与える追加ダメージが増加する。 発動効果: 近くにポータルを発生させる。数秒後、指定した場所にポータルの範囲内の味方をテレポートさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/RyzeR.png",
-     "cd": "180/160/140"
+     "cd": "180/160/140",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0013/ability_0013_R1.mp4"
     }
    ],
    "sprite": {
@@ -2952,35 +3252,40 @@
      "name": "極北の激憤",
      "desc": "非戦闘状態が続くと、「氷結の鎧」を獲得して物理防御と魔法防御が増加し、スロウ効果を受けなくなる。「氷結の鎧」はダメージを受けたあとも少しの間だけ継続する。自身がスタンさせた敵を攻撃すると、その氷が砕けて大きな魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Sejuani_passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0113/ability_0113_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "猪突凍進",
      "desc": "敵に突進してノックアップする。敵チャンピオンをノックアップすると、そこで突進が止まる。﻿",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SejuaniQ.png",
-     "cd": "18/16.5/15/13.5/12"
+     "cd": "18/16.5/15/13.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0113/ability_0113_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "氷河の怒り",
      "desc": "メイスを2回振り、ダメージとスロウ効果を与えて「凍傷」のスタックを付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SejuaniW.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0113/ability_0113_W1.mp4"
     },
     {
      "slot": "E",
      "name": "永久凍土",
      "desc": "「凍傷」のスタックが最大になった敵チャンピオンを凍らせてスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SejuaniE.png",
-     "cd": "1.5"
+     "cd": "1.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0113/ability_0113_E1.mp4"
     },
     {
      "slot": "R",
      "name": "グレイシャルプリズン",
      "desc": "ボーラを投げて、最初に当たった敵チャンピオンを凍らせてスタンさせる。さらに氷の嵐を巻き起こして、他の敵ユニットにスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SejuaniR.png",
-     "cd": "120/105/90"
+     "cd": "120/105/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0113/ability_0113_R1.mp4"
     }
    ],
    "sprite": {
@@ -3001,35 +3306,40 @@
      "name": "ファイティングスピリット",
      "desc": "通常攻撃で左右のパンチを交互に繰り出す。右のパンチの方が少し強く、速い。また、セトは負けず嫌いで、減少体力に応じて体力自動回復が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Sett_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0875/ability_0875_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ナックルダウン",
      "desc": "次の2回の通常攻撃が対象の最大体力に応じた追加ダメージを与える。また、敵チャンピオンに向かう際は移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SettQ.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0875/ability_0875_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ヘイメイカー",
      "desc": "自動効果により、受けたダメージを「闘魂」として蓄える。発動するとすべての「闘魂」を消費してシールドを獲得し、パンチして一定範囲内の中心にいる敵には確定ダメージ、端にいる敵には物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SettW.png",
-     "cd": "18/16.5/15/13.5/12"
+     "cd": "18/16.5/15/13.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0875/ability_0875_W1.mp4"
     },
     {
      "slot": "E",
      "name": "フェイスブレイカー",
      "desc": "自身の両側にいるすべての敵を引き寄せ、ダメージを与えてスタンさせる。敵が片側のみにいた場合はスタンの代わりにスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SettE.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0875/ability_0875_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ショーストッパー",
      "desc": "敵チャンピオンを担いでジャンプして移動後に地面に叩きつけ、着地時に周囲のすべての敵にダメージとスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SettR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0875/ability_0875_R1.mp4"
     }
    ],
    "sprite": {
@@ -3050,35 +3360,40 @@
      "name": "バックスタブ",
      "desc": "対象の背後から攻撃した場合、通常攻撃と「ポイズンダガー」が追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Jester_CarefulStrikes.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0035/ability_0035_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "幻惑",
      "desc": "インビジブル状態になり、瞬間移動する。 インビジブル中の最初の通常攻撃は追加ダメージを与え、対象の背後から攻撃した場合はクリティカルになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Deceive.png",
-     "cd": "13/12.5/12/11.5/11"
+     "cd": "13/12.5/12/11.5/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0035/ability_0035_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "びっくり箱",
      "desc": "隠された「びっくり箱」をフィールド上に設置する。敵が近づくと発動して、周囲の敵すべてを恐怖に陥れて攻撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/JackInTheBox.png",
-     "cd": "15"
+     "cd": "15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0035/ability_0035_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ポイズンダガー",
      "desc": "「ポイズンダガー」は自動効果により通常攻撃が命中した敵に毒を与え、移動速度を低下させる。発動した場合は対象にナイフを投げ、ダメージと毒を与える。対象の体力が30%未満の場合は追加ダメージが発生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TwoShivPoison.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0035/ability_0035_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ハルシネイト",
      "desc": "シャコの分身が生成され周囲の敵を攻撃する(タワーに対してはダメージが減少する)。分身の体力が尽きると爆発して、3つの「ミニびっくり箱」を発生させ、周囲の敵にダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/HallucinateFull.png",
-     "cd": "100/90/80"
+     "cd": "100/90/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0035/ability_0035_R1.mp4"
     }
    ],
    "sprite": {
@@ -3099,35 +3414,40 @@
      "name": "内気功",
      "desc": "スキルを使用すると、自身にシールドを展開する。また味方、もしくは敵チャンピオンに対してスキルを使用すると、この効果のクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Shen_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0098/ability_0098_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "護刃招来",
      "desc": "「スピリットブレード」を自身のもとへ呼び寄せ、通常攻撃に対象の最大体力に応じた追加ダメージを付与する。移動中の「スピリットブレード」が敵チャンピオンを斬りつけると追加ダメージが強化され、斬りつけられた敵はシェンから逃げる際にスロウ状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShenQ.png",
-     "cd": "8/7.25/6.5/5.75/5"
+     "cd": "8/7.25/6.5/5.75/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0098/ability_0098_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "防人の帳",
      "desc": "「スピリットブレード」を中心に、敵チャンピオンの通常攻撃をブロックするフィールドを展開する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShenW.png",
-     "cd": "16/14.5/13/11.5/10"
+     "cd": "16/14.5/13/11.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0098/ability_0098_W1.mp4"
     },
     {
      "slot": "E",
      "name": "殺気駆け",
      "desc": "指定方向にダッシュし、触れた敵チャンピオンにタウント効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShenE.png",
-     "cd": "18/16/14/12/10"
+     "cd": "18/16/14/12/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0098/ability_0098_E1.mp4"
     },
     {
      "slot": "R",
      "name": "瞬身護法",
      "desc": "指定した味方チャンピオンにシールドを展開し、印を結んだあと「スピリットブレード」と共にそのチャンピオンのもとへワープする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShenR.png",
-     "cd": "200/180/160"
+     "cd": "200/180/160",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0098/ability_0098_R1.mp4"
     }
    ],
    "sprite": {
@@ -3148,35 +3468,40 @@
      "name": "スケールメイル",
      "desc": "敵チャンピオン、大型ミニオン、大型モンスターのキルかアシストで「スケールメイル」のスタックを獲得し、シヴァーナの防御力が向上する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Shyvana_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0102/ability_0102_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "エンバーストライク",
      "desc": "次の通常攻撃で、対象とその周囲の両方を攻撃する。このスキルは再発動が可能。ドラゴンフォーム中は再発動が1回追加され、単体の敵に大ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShyvanaQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0102/ability_0102_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "インフェルノイージス",
      "desc": "シールドと移動速度を獲得し、少ししてから周囲を爆発させる。ドラゴンフォーム中は、爆発が敵チャンピオンに命中すると自身の体力が回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShyvanaW.png",
-     "cd": "13/12.25/11.5/10.75/10"
+     "cd": "13/12.25/11.5/10.75/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0102/ability_0102_W1.mp4"
     },
     {
      "slot": "E",
      "name": "モルテンバースト",
      "desc": "火球を放ち、大型の対象に命中すると爆発して、スロウ効果を付与する。ドラゴンフォーム中は敵を貫通し、大型の敵に命中すると爆発して、炎の軌跡を残す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShyvanaE.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0102/ability_0102_E1.mp4"
     },
     {
      "slot": "R",
      "name": "龍の降臨",
      "desc": "ドラゴンに変身して前方にジャンプし、進路上の敵を逃走させる。ドラゴンフォーム中は巨大化し、通常スキルが強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ShyvanaR.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0102/ability_0102_R1.mp4"
     }
    ],
    "sprite": {
@@ -3197,35 +3522,40 @@
      "name": "スリップストリーム",
      "desc": "周囲のチャンピオンを利用して空気抵抗を減らし、通り過ぎる際に一時的に移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Singed_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0027/ability_0027_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "毒の軌跡",
      "desc": "背中から毒ガスをまき散らし、ガスに接触した敵にダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/PoisonTrail.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0027/ability_0027_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "強力粘着剤",
      "desc": "強力な粘着剤の入ったビンを地面に投げ、接触した敵にスロウ効果を与えて釘付けにする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MegaAdhesive.png",
-     "cd": "17/16/15/14/13"
+     "cd": "17/16/15/14/13",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0027/ability_0027_W1.mp4"
     },
     {
      "slot": "E",
      "name": "すくい投げ",
      "desc": "対象の敵ユニットにダメージを与え、シンジドの背後へ投げ飛ばす。 「強力粘着剤」の上に着地した場合は、スネア状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/Fling.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0027/ability_0027_E1.mp4"
     },
     {
      "slot": "R",
      "name": "狂人のポーション",
      "desc": "強力な調合薬を飲んで戦闘能力が一時的に強化され、「毒の軌跡」が「重傷」を付与するようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/InsanityPotion.png",
-     "cd": "100"
+     "cd": "100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0027/ability_0027_R1.mp4"
     }
    ],
    "sprite": {
@@ -3246,35 +3576,40 @@
      "name": "名誉ある死",
      "desc": "サイオンは死亡後、体力が急速に減っていく状態で一時的に復活する。攻撃速度が飛躍的に上昇して通常攻撃で体力を回復するようになり、対象の最大体力に応じた追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Sion_Passive1.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0014/ability_0014_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "破滅の斧",
      "desc": "サイオンが斧を振り上げ、力を溜めてから前方に振り下ろして、範囲内の敵すべてにダメージを与える。十分に力を溜めた状態で振り下ろすと、ダメージに加えて命中した敵がノックアップし、その後スタン状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SionQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0014/ability_0014_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "魂の炉心",
      "desc": "サイオンがシールドを張り、時間が経過するか3秒たった後に再発動すると爆発して、周囲の敵に魔法ダメージを与える。また自動効果として、敵ユニットをキルするたびにサイオンの最大体力が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SionW.png",
-     "cd": "15/14/13/12/11"
+     "cd": "15/14/13/12/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0014/ability_0014_W1.mp4"
     },
     {
      "slot": "E",
      "name": "殺意の雄叫び",
      "desc": "サイオンが短射程の衝撃波を発射し、最初に命中した敵にダメージとスロウ効果を与え、さらに物理防御を低下させる。ミニオンおよび中立モンスターに当たった場合は長い距離をノックバックし、接触した敵すべてにダメージとスロウ効果を与え、さらに物理防御を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SionE.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0014/ability_0014_E1.mp4"
     },
     {
      "slot": "R",
      "name": "猪突猛進",
      "desc": "サイオンが指定方向に突進し、時間とともに加速してゆく。突進中も、わずかに方向を制御できる。敵チャンピオンか壁に衝突すると停止し、敵チャンピオンの場合は突進距離に応じてダメージを与え、さらにノックアップする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SionR.png",
-     "cd": "140/100/60"
+     "cd": "140/100/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0014/ability_0014_R1.mp4"
     }
    ],
    "sprite": {
@@ -3295,35 +3630,40 @@
      "name": "駆けだしドラゴン",
      "desc": "スキルをチャンピオンに命中させる、または「スーパーこげこげブレス」で敵をキルすると、「駆けだしドラゴン」のスタックを1つ獲得する。スタック数に応じて通常スキルのダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Icons_Smolder_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0901/ability_0901_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "スーパーこげこげブレス",
      "desc": "敵1体に炎のブレスを吐きかける。スタックを獲得するほど、このスキルが強化されていく。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SmolderQ.png",
-     "cd": "5.5/5/4.5/4/3.5"
+     "cd": "5.5/5/4.5/4/3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0901/ability_0901_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "くしゅん！",
      "desc": "可愛らしいくしゃみと共に炎を吐く。この炎は敵チャンピオンに命中すると爆発する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SmolderW.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0901/ability_0901_W1.mp4"
     },
     {
      "slot": "E",
      "name": "パタパタパタ",
      "desc": "飛翔して地形を無視するようになり、最も体力が低い敵を空から攻撃する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SmolderE.png",
-     "cd": "24/22/20/18/16"
+     "cd": "24/22/20/18/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0901/ability_0901_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ママーッ！！",
      "desc": "母ドラゴンを呼び寄せて、上空から炎を吐いてもらう。炎の中心部にいる敵には、追加ダメージとスロウ効果を与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SmolderR.png",
-     "cd": "120/110/100"
+     "cd": "120/110/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0901/ability_0901_R1.mp4"
     }
    ],
    "sprite": {
@@ -3344,35 +3684,40 @@
      "name": "恐襲の魔鴉",
      "desc": "鴉たちが「魂のかけら」を回収し、スウェインの体力を回復して、最大体力を恒久的に上昇させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Swain_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0050/ability_0050_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "死の手",
      "desc": "この世ならざる力の稲妻を複数放ち、敵を貫通する。当たった稲妻の数に応じて与えるダメージが増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SwainQ.png",
-     "cd": "7/6/5/4/3"
+     "cd": "7/6/5/4/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0050/ability_0050_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "帝国の眼",
      "desc": "指定地点に悪魔の眼を開いて視界を得て、敵ユニットにダメージとスロウ効果を与える。その後の爆発が当たった敵チャンピオンは可視状態になり、「魂のかけら」を獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SwainW.png",
-     "cd": "20/19/18/17/16"
+     "cd": "20/19/18/17/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0050/ability_0050_W1.mp4"
     },
     {
      "slot": "E",
      "name": "束縛の爪",
      "desc": "悪魔のエネルギー波を前方に発射する。その後エネルギー波を呼び戻し、命中した敵にスネア効果を与える。スネア効果を与えたすべてのチャンピオンは、任意で引き寄せることができる。「魔帝戴冠」を発動中は、このスキルのクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SwainE.png",
-     "cd": "12/11.5/11/10.5/10"
+     "cd": "12/11.5/11/10.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0050/ability_0050_E1.mp4"
     },
     {
      "slot": "R",
      "name": "魔帝戴冠",
      "desc": "悪魔に変身して周囲の敵チャンピオン、ミニオン、また中立モンスターから体力を吸収する。その後、「悪魔の紅炎」が発動可能になり、周囲の敵ユニットに魂の炎の爆発を浴びせて、スロウ効果を与える。この形態は敵チャンピオンから体力を吸収している間は無限に持続する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SwainR.png",
-     "cd": "120"
+     "cd": "120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0050/ability_0050_R1.mp4"
     }
    ],
    "sprite": {
@@ -3393,35 +3738,40 @@
      "name": "ペトリサイトバースト",
      "desc": "スキル使用後、「ペトリサイトバースト」がチャージされる。通常攻撃でチャージを解放し、魔力のこもった鎖を旋回させて当たった敵に追加魔法ダメージを与える。「ペトリサイトバースト」のチャージを保持している間は攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/SylasP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0517/ability_0517_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "鎖の鞭",
      "desc": "指定地点で交わるように2本の鎖を叩きつけ、敵にダメージとスロウ効果を与える。 少ししてから交差地点で魔法エネルギーが爆発し、ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SylasQ.png",
-     "cd": "10/9/8/7/6"
+     "cd": "10/9/8/7/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0517/ability_0517_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "王殺し",
      "desc": "魔法エネルギーを纏って敵に突進し、ダメージを与える。対象がチャンピオンの場合は自身の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SylasW.png",
-     "cd": "12/10.5/9/7.5/6"
+     "cd": "12/10.5/9/7.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0517/ability_0517_W1.mp4"
     },
     {
      "slot": "E",
      "name": "逃亡/拉致",
      "desc": "指定地点にダッシュする。再発動で鎖を投げつけて命中した敵に向かって自身を引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SylasE.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0517/ability_0517_E1.mp4"
     },
     {
      "slot": "R",
      "name": "乗っ取り",
      "desc": "敵のアルティメットスキルを奪い、自由に発動できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/SylasR.png",
-     "cd": "80/55/30"
+     "cd": "80/55/30",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0517/ability_0517_R1.mp4"
     }
    ],
    "sprite": {
@@ -3442,35 +3792,40 @@
      "name": "舌慣らし",
      "desc": "巨大な体躯から繰り出す通常攻撃に、自身の合計体力に応じた追加ダメージを付与する。ダメージを受けた敵チャンピオンには「舌慣らし」がスタックされ、3スタックたまった敵チャンピオンに対しては「丸呑み」を使えるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/TahmKenchP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0223/ability_0223_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "味見",
      "desc": "舌をムチを打つように放つ。最初に命中したユニットにダメージを与え、スロウ効果を付与する。対象が敵チャンピオンだった場合は自分の体力を回復する。 敵チャンピオンに「舌慣らし」のスタックを付与する。「舌慣らし」を3スタック付与しているチャンピオンにこのスキルを使用すると、スタックを消費して対象をスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TahmKenchQ.png",
-     "cd": "7/6.5/6/5.5/5"
+     "cd": "7/6.5/6/5.5/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0223/ability_0223_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "川潜り",
      "desc": "水中に潜ってから指定地点に現れ、範囲内のすべての敵にダメージを与えてノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TahmKenchW.png",
-     "cd": "21/20/19/18/17"
+     "cd": "21/20/19/18/17",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0223/ability_0223_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ゆるゆる皮膜",
      "desc": "自動効果: 受けたダメージの一定割合を蓄え、非戦闘時にそれに応じて体力を回復する。 発動効果: 蓄えていた全ダメージを一時的なシールドに変換する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TahmKenchE.png",
-     "cd": "3"
+     "cd": "3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0223/ability_0223_E1.mp4"
     },
     {
      "slot": "R",
      "name": "丸呑み",
      "desc": "数秒間チャンピオンを丸呑みし、敵には魔法ダメージを与え、味方にはシールドを付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TahmKenchRWrapper.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0223/ability_0223_R1.mp4"
     }
    ],
    "sprite": {
@@ -3491,35 +3846,40 @@
      "name": "やぶからヨードル",
      "desc": "短時間行動せずにいると無限にインビジブル状態になる。茂みの中であれば移動中でもインビジブル状態になり、動き回っても解除されない。インビジブル状態が解除されると「奇襲モード」になり、攻撃速度が数秒間増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/TeemoPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0017/ability_0017_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "目つぶしダーツ",
      "desc": "強力な毒で敵1体の視力を低下させる。攻撃を受けた敵はダメージを受け、一定時間ブラインド状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TeemoQ.png",
-     "cd": "7"
+     "cd": "7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0017/ability_0017_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "駆け足！",
      "desc": "移動速度が増加。ただし、敵チャンピオンまたはタワーから攻撃を受けると効果が消滅する。数秒間、移動速度が増加。この間は、攻撃を受けても効果が持続する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TeemoW.png",
-     "cd": "14"
+     "cd": "14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0017/ability_0017_W1.mp4"
     },
     {
      "slot": "E",
      "name": "毒たっぷり吹き矢",
      "desc": "通常攻撃のたびに、対象を毒状態%i:OnHit%通常攻撃時効果にする。攻撃を受けた対象は命中時にダメージを受け、さらにその後4秒にわたって毎秒ダメージを受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TeemoE.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0017/ability_0017_E1.mp4"
     },
     {
      "slot": "R",
      "name": "毒キノコ",
      "desc": "バックパックに収納した「毒キノコ」を1つ取り出し、破裂性の毒トラップを仕掛ける。敵がトラップを踏むと毒霧が放出され、近くにいる敵ユニットをスロウ状態にし、継続ダメージを与える。毒キノコを他の毒キノコに投げつけると、バウンドしてさらに遠くに飛んでいく。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TeemoR.png",
-     "cd": "0.25"
+     "cd": "0.25",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0017/ability_0017_R1.mp4"
     }
    ],
    "sprite": {
@@ -3540,35 +3900,40 @@
      "name": "ドロー＆グロー",
      "desc": "レベルが上がるごとに射程が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Tristana_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0018/ability_0018_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ラピッドファイア",
      "desc": "高速で連射を行い、攻撃速度が数秒間増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TristanaQ.png",
-     "cd": "20/19/18/17/16"
+     "cd": "20/19/18/17/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0018/ability_0018_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "ロケットジャンプ",
      "desc": "地面を砲撃した反動で指定地点へジャンプし、着地と同時に周辺のユニット全員にダメージを与え、短時間スロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TristanaW.png",
-     "cd": "22/20/18/16/14"
+     "cd": "22/20/18/16/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0018/ability_0018_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ヨードルグレネード",
      "desc": "自動効果: ユニットを倒すと砲弾が炸裂して金属片が飛び散り、周辺の敵ユニットにダメージを与える。 発動効果: 対象にグレネードを付着させる。グレネードは数秒後に起爆し、対象と周囲のユニットにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TristanaE.png",
-     "cd": "16/15.5/15/14.5/14"
+     "cd": "16/15.5/15/14.5/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0018/ability_0018_E1.mp4"
     },
     {
      "slot": "R",
      "name": "バスターショット",
      "desc": "敵ユニット1体へ向けて巨大な砲弾を発射し、魔法ダメージを与えてノックバックさせる。対象に「ヨードルグレネード」が付着していた場合、爆発半径が2倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TristanaR.png",
-     "cd": "100"
+     "cd": "100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0018/ability_0018_R1.mp4"
     }
    ],
    "sprite": {
@@ -3589,35 +3954,40 @@
      "name": "王への貢物",
      "desc": "近くにいる敵ユニットの体力がゼロになると、自身の体力が回復する。回復量は、倒れたユニットの最大体力に比例する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Trundle_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0048/ability_0048_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "咬み付き",
      "desc": "敵に咬み付いてダメージを与える。咬み付かれた対象は一瞬スロウ状態となり、攻撃力が低下する。この攻撃でトランドルの攻撃力が上昇し、対象の攻撃力をその半分低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TrundleTrollSmash.png",
-     "cd": "3.5"
+     "cd": "3.5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0048/ability_0048_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "凍てつく大地",
      "desc": "指定範囲を自身の領土にする。範囲内にいる間はトランドルの攻撃速度と移動速度が増加し、あらゆる体力回復効果が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/trundledesecrate.png",
-     "cd": "18/17/16/15/14"
+     "cd": "18/17/16/15/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0048/ability_0048_W1.mp4"
     },
     {
      "slot": "E",
      "name": "氷冷の柱",
      "desc": "指定地点に氷の柱を出現させて通行不能にし、近接する敵ユニット全員をスロウ効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TrundleCircle.png",
-     "cd": "21/19.5/18/16.5/15"
+     "cd": "21/19.5/18/16.5/15",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0048/ability_0048_E1.mp4"
     },
     {
      "slot": "R",
      "name": "暴虐なる搾取",
      "desc": "発動と同時に対象の体力、物理防御、魔法防御の一部を吸収する。 その後4秒かけて、さらに同量の体力、物理防御、魔法防御を吸収する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TrundlePain.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0048/ability_0048_R1.mp4"
     }
    ],
    "sprite": {
@@ -3638,35 +4008,40 @@
      "name": "戦場の咆哮",
      "desc": "通常攻撃やクリティカル発生、敵にとどめを刺した際に「フューリー」がたまっていく。 自動効果: たまった「フューリー」の量に応じてクリティカル率が増加する。 たまった「フューリー」を消費して「血の欲望」を強化して発動できる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Tryndamere_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0023/ability_0023_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "血の欲望",
      "desc": "戦闘で負傷するほど攻撃力が増加する。発動させるとたまっている「フューリー」を消費し、体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TryndamereQ.png",
-     "cd": "12"
+     "cd": "12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0023/ability_0023_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "嘲りの叫び",
      "desc": "敵を嘲る言葉を叫び、周囲にいる敵チャンピオンの攻撃力を低下させる。トリンダメアに背を向けている敵は、移動速度も低下する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TryndamereW.png",
-     "cd": "14"
+     "cd": "14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0023/ability_0023_W1.mp4"
     },
     {
      "slot": "E",
      "name": "スピンスラッシュ",
      "desc": "指定地点へ回転しながら移動し、移動中に当たった敵ユニットにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TryndamereE.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0023/ability_0023_E1.mp4"
     },
     {
      "slot": "R",
      "name": "不死の憤激",
      "desc": "戦い続けたいという強い欲望に取りつかれ、一定時間はどれだけダメージを受けても体力がゼロにならない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UndyingRage.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0023/ability_0023_R1.mp4"
     }
    ],
    "sprite": {
@@ -3687,35 +4062,40 @@
      "name": "スゴイ毒ダ！",
      "desc": "通常攻撃で対象を毒%i:OnHit%通常攻撃時効果に侵し、毎秒確定ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Twitch_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0029/ability_0029_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "オイラだヨ！",
      "desc": "数秒間カモフラージュ状態になり、その間移動速度が増加する。カモフラージュの解除時に短時間攻撃速度が増加する。 「スゴイ毒ダ！」でチャンピオンを倒すと、「オイラだヨ！」のクールダウンがリセットされる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TwitchHideInShadows.png",
-     "cd": "16"
+     "cd": "16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0029/ability_0029_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "コイツを食らエ！",
      "desc": "毒物が入った容器を投げて破裂させ、効果範囲内の敵ユニットをスロウ状態にし、猛毒効果をかける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TwitchVenomCask.png",
-     "cd": "13/12/11/10/9"
+     "cd": "13/12/11/10/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0029/ability_0029_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ボーン！",
      "desc": "猛毒状態にした敵を病原菌に侵し、さらにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TwitchExpunge.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0029/ability_0029_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ヒャッハー！",
      "desc": "クロスボウの最大威力を引き出し、射程距離を大幅に拡大する。発射した矢は命中した敵ユニットを貫通してダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/TwitchFullAutomatic.png",
-     "cd": "90"
+     "cd": "90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0029/ability_0029_R1.mp4"
     }
    ],
    "sprite": {
@@ -3736,35 +4116,40 @@
      "name": "精霊の繋ぎ手",
      "desc": "4つの通常スキルで「型」を切り替え、スキルを再発動すると「型」がリフレッシュされて究極の効果を得る。さらに、スキル使用後、次の2回の通常攻撃の攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Udyr_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0077/ability_0077_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "野性の爪",
      "desc": "攻撃速度が増加し、次の2回の通常攻撃が追加物理ダメージを与える。 再発動: 攻撃速度がさらに増加し、次の2回の通常攻撃が対象に電撃を放つようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UdyrQ.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0077/ability_0077_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "鉄の外皮",
      "desc": "シールドを獲得し、次の2回の通常攻撃で自身の体力を回復する。 再発動: より耐久値の高いシールドを獲得し、数秒間かけて最大体力の一定割合を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UdyrW.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0077/ability_0077_W1.mp4"
     },
     {
      "slot": "E",
      "name": "焔の猛進",
      "desc": "移動速度が増加し、各対象への最初の通常攻撃が対象をスタンさせる。 再発動: 少しの間、移動速度がさらに増加し、移動不能効果を受けなくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UdyrE.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0077/ability_0077_E1.mp4"
     },
     {
      "slot": "R",
      "name": "氷翼の嵐",
      "desc": "極寒の嵐に身を包み、周囲の敵にダメージとスロウ効果を与える。 再発動: 嵐を強化して解き放ち、敵を追跡させて追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UdyrR.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0077/ability_0077_R1.mp4"
     }
    ],
    "sprite": {
@@ -3785,35 +4170,40 @@
      "name": "エコーフレイム",
      "desc": "通常攻撃時と「パージ」発動時にその方向にある脚から散発的に炎が放射され、物理ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Urgot_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0006/ability_0006_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "コラプトシェル",
      "desc": "指定地点に榴弾を発射する。周囲の敵に物理ダメージを与えて、移動速度を低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UrgotQ.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0006/ability_0006_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "パージ",
      "desc": "最も近くにいる敵に速射攻撃を行う。その間は移動速度が低下する。直前に他のスキルで攻撃した敵チャンピオンを優先して攻撃し、「エコーフレイム」を発動する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UrgotW.png",
-     "cd": "12/9/6/3/0"
+     "cd": "12/9/6/3/0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0006/ability_0006_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ディスデイン",
      "desc": "指定方向に突撃しながらシールドを展開し、チャンピオン以外の敵ユニットを横に弾き飛ばす。敵チャンピオンを捕まえるとその場で止まり、そのチャンピオンを後方に投げ飛ばす。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UrgotE.png",
-     "cd": "16/15.5/15/14.5/14"
+     "cd": "16/15.5/15/14.5/14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0006/ability_0006_E1.mp4"
     },
     {
      "slot": "R",
      "name": "デスグラインダー",
      "desc": "ケミドリルを発射する。ドリルは最初に当たった敵チャンピオンに突き刺さる。その敵チャンピオンの体力が一定未満になると、アーゴットが弱者とみなして処刑する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/UrgotR.png",
-     "cd": "100/85/70"
+     "cd": "100/85/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0006/ability_0006_R1.mp4"
     }
    ],
    "sprite": {
@@ -3834,35 +4224,40 @@
      "name": "復讐の化身",
      "desc": "キルまたはアシストを獲得すると、一時的に攻撃力と魔力が増加する。相手が敵チャンピオンの場合、このボーナスはさらに大きくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/VarusPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0110/ability_0110_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "乾坤一擲",
      "desc": "弓を引き絞り、強力な一矢を放つ。構えてから発動するまでの時間が長ければ長いほど、射程距離とダメージ量が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VarusQ.png",
-     "cd": "16/15/14/13/12"
+     "cd": "16/15/14/13/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0110/ability_0110_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "枯死の矢筒",
      "desc": "自動効果: 通常攻撃に追加魔法ダメージがつき、命中時に「枯死の呪い」を付与する。「枯死の呪い」がかかった敵に自身の他のスキルが命中すると、対象の最大体力に応じた魔法ダメージを与える。 発動効果: 次の「乾坤一擲」が強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VarusW.png",
-     "cd": "40"
+     "cd": "40",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0110/ability_0110_W1.mp4"
     },
     {
      "slot": "E",
      "name": "滅びの矢雨",
      "desc": "複数の矢を射かけて物理ダメージを与え、範囲内の土壌に穢れをもたらす。穢された範囲内に入った敵は、スロウ状態になり、自己回復スキルの効果と、体力自動回復が低下する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VarusE.png",
-     "cd": "18/16/14/12/10"
+     "cd": "18/16/14/12/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0110/ability_0110_E1.mp4"
     },
     {
      "slot": "R",
      "name": "穢れの連鎖",
      "desc": "穢れの蔓を放ち、最初に命中した敵にダメージを与え、スネア効果を付与する。蔓は近接する別のチャンピオンの位置に向かって拡散し、命中するとそのチャンピオンにも同様にダメージを与えてスネア効果を付与する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VarusR.png",
-     "cd": "100/80/60"
+     "cd": "100/80/60",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0110/ability_0110_R1.mp4"
     }
    ],
    "sprite": {
@@ -3883,35 +4278,40 @@
      "name": "ナイトハンター",
      "desc": "敵チャンピオンに向かって移動する時、移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Vayne_NightHunter.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0067/ability_0067_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "タンブル",
      "desc": "指定方向に前転して移動し、次の攻撃の準備をする。次の通常攻撃が追加ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VayneTumble.png",
-     "cd": "6/5/4/3/2"
+     "cd": "6/5/4/3/2",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0067/ability_0067_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "シルバーボルト",
      "desc": "邪悪な存在が嫌う銀の矢を、クロスボウにつがえる。同じ対象に通常攻撃またはスキルを3回連続で命中させると、対象の最大体力に比例する追加確定ダメージが発生する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VayneSilveredBolts.png",
-     "cd": "0"
+     "cd": "0",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0067/ability_0067_W1.mp4"
     },
     {
      "slot": "E",
      "name": "パニッシュメント",
      "desc": "背中に担いだ特大クロスボウを構え、指定対象に巨大な矢を撃ち込む。矢を受けたユニットはノックバックされダメージを受ける。ノックバック中に対象が地形に衝突した場合は、追加のダメージが発生し、スタン状態になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VayneCondemn.png",
-     "cd": "20/18/16/14/12"
+     "cd": "20/18/16/14/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0067/ability_0067_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ファイナルアワー",
      "desc": "敵を殲滅すべく特大クロスボウを構え、攻撃力が増加する。効果時間中は「タンブル」発動時にインビジブル状態になり、「タンブル」のクールダウンが短縮される。また、「ナイトハンター」の移動速度増加量が上昇する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VayneInquisition.png",
-     "cd": "100/85/70"
+     "cd": "100/85/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0067/ability_0067_R1.mp4"
     }
    ],
    "sprite": {
@@ -3932,35 +4332,40 @@
      "name": "王の支配",
      "desc": "ヴィエゴの周囲で倒された敵は亡霊になる。ヴィエゴは亡霊に通常攻撃を行うことで、その倒された敵の死体を一時的に操れるようになり、対象の最大体力の一定割合にあたる体力を回復し、対象の通常スキルとアイテムを使用できる。対象のアルティメットスキルは自身のものと入れ替わり、自由に1回発動できるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Viego_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0234/ability_0234_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "滅びの王剣",
      "desc": "自動効果により、霊体の刃が通常攻撃時効果で現在体力に応じた追加ダメージを与える。直前にスキルで攻撃した敵には2回攻撃を行い、体力を奪う。 このスキルを発動すると、剣で前方に突きを放ち、自身の前にいる敵を貫く。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ViegoQ.png",
-     "cd": "5/4.5/4/3.5/3"
+     "cd": "5/4.5/4/3.5/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0234/ability_0234_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "亡霊の嘆き",
      "desc": "チャージしてから前方にダッシュし、凝縮した「黒き霧」を発射して最初に当たった敵をスタンさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ViegoW.png",
-     "cd": "8"
+     "cd": "8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0234/ability_0234_W1.mp4"
     },
     {
      "slot": "E",
      "name": "彷徨える苦悶",
      "desc": "「黒き霧」を出現させて、地形の周囲を覆う。自身は「霧」の中では亡霊となって隠れることができ、カモフラージュ状態となり、移動速度と攻撃速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ViegoE.png",
-     "cd": "14/12/10/8/6"
+     "cd": "14/12/10/8/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0234/ability_0234_E1.mp4"
     },
     {
      "slot": "R",
      "name": "ハートブレイカー",
      "desc": "近くの地点に瞬間移動し、到着時に敵チャンピオンを斬りつけ、対象の心臓を貫いて衝撃を発生させ、周囲の敵をノックバックさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ViegoR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0234/ability_0234_R1.mp4"
     }
    ],
    "sprite": {
@@ -3981,35 +4386,40 @@
      "name": "真紅の盟約",
      "desc": "増加体力を30得るたび魔力が1増加する。また、魔力1につき体力が1.6増加する(この固有スキル自身の効果とは重複しない)。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/VladimirP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0008/ability_0008_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "吸血",
      "desc": "指定した敵ユニットから血を吸い取り、体力を吸収する。リソースが溜まっている状態の時、「吸血」のダメージと回復量が一定時間大幅に増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VladimirQ.png",
-     "cd": "9/7.9/6.8/5.7/4.6"
+     "cd": "9/7.9/6.8/5.7/4.6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0008/ability_0008_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "紅血の沼",
      "desc": "2秒間血の池に潜り、敵に対象指定されなくなる。また、池に接触した敵にスロウとダメージを与え、与えたダメージに応じた体力を吸収する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VladimirSanguinePool.png",
-     "cd": "28/25/22/19/16"
+     "cd": "28/25/22/19/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0008/ability_0008_W1.mp4"
     },
     {
      "slot": "E",
      "name": "血液奔流",
      "desc": "自分の体力を消費して血液をチャージし、解放した時に自分の周囲にダメージを与える。この攻撃は敵ユニットを貫通せず、遮られる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VladimirE.png",
-     "cd": "13/11/9/7/5"
+     "cd": "13/11/9/7/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0008/ability_0008_E1.mp4"
     },
     {
      "slot": "R",
      "name": "呪血の渦",
      "desc": "指定範囲に急速に進行する疫病をばら撒き、感染した敵は一定時間、あらゆる被ダメージが増加する。さらに数秒後爆発が起こり、感染した敵は魔法ダメージを受け、さらにブラッドミアは感染させた敵チャンピオンの数に応じて体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VladimirHemoplague.png",
-     "cd": "120"
+     "cd": "120",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0008/ability_0008_R1.mp4"
     }
    ],
    "sprite": {
@@ -4030,35 +4440,40 @@
      "name": "無慈悲の嵐",
      "desc": "通常攻撃およびスキルの使用で攻撃速度が増加していき、最終的に通常攻撃が周囲の敵に追加魔法ダメージを与えるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Volibear_Icon_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0106/ability_0106_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "稲妻の猛攻",
      "desc": "敵に向かう際の移動速度が増加し、発動後最初に通常攻撃を行った対象にスタン効果とダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VolibearQ.png",
-     "cd": "12/11.5/11/10.5/10"
+     "cd": "12/11.5/11/10.5/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0106/ability_0106_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "激昂の斬撃",
      "desc": "敵にダメージと通常攻撃時効果を与えてマークする。同じ対象にもう一度発動すると追加ダメージを与えて自身の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VolibearW.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0106/ability_0106_W1.mp4"
     },
     {
      "slot": "E",
      "name": "天破の一撃",
      "desc": "指定地点に雷を落として周囲の敵にダメージとスロウ効果を与え、自身が範囲内にいた場合はシールドを獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VolibearE.png",
-     "cd": "16"
+     "cd": "16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0106/ability_0106_E1.mp4"
     },
     {
      "slot": "R",
      "name": "嵐を起こす者",
      "desc": "指定地点に飛びかかって踏みつけた敵にスロウ効果とダメージを与え、自身は体力が増加する。着地地点の近くにある敵のタワーは一時的に無効化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/VolibearR.png",
-     "cd": "160/135/110"
+     "cd": "160/135/110",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0106/ability_0106_R1.mp4"
     }
    ],
    "sprite": {
@@ -4079,35 +4494,40 @@
      "name": "永遠の渇き",
      "desc": "通常攻撃が追加魔法ダメージを与える。自身の体力が50%未満の場合、追加魔法ダメージと同量の体力を回復する。自身の体力が25%未満の場合、この回復効果は3倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/WarwickP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0019/ability_0019_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "野獣の牙",
      "desc": "前方にダッシュして対象に噛みつき、対象の最大体力に応じたダメージを与え、与えたダメージに応じて自身の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/WarwickQ.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0019/ability_0019_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "血の追跡",
      "desc": "体力が50%未満の敵ユニットを感知して、その敵ユニットに向かう際に移動速度と攻撃速度が増加する。その敵ユニットの体力が25%未満に低下した場合は、ワーウィックが狂乱状態になってこれらの効果が3倍になる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/WarwickW.png",
-     "cd": "80/70/60/50/40"
+     "cd": "80/70/60/50/40",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0019/ability_0019_W1.mp4"
     },
     {
      "slot": "E",
      "name": "怒りの咆哮",
      "desc": "2.5秒間、受けるダメージが減少する。効果の終了時、またはスキルを再発動すると、咆哮をあげて周囲の敵ユニットを1秒間逃走させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/WarwickE.png",
-     "cd": "15/14/13/12/11"
+     "cd": "15/14/13/12/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0019/ability_0019_E1.mp4"
     },
     {
      "slot": "R",
      "name": "絶狼牙連撃",
      "desc": "指定方向にジャンプして、最初に接触した敵チャンピオンに1.5秒間サプレッション効果を与える(増加した移動速度に応じて射程が拡大)。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/WarwickR.png",
-     "cd": "110/90/70"
+     "cd": "110/90/70",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0019/ability_0019_R1.mp4"
     }
    ],
    "sprite": {
@@ -4128,35 +4548,40 @@
      "name": "岩の皮膚",
      "desc": "チャンピオンまたはモンスターと戦闘中は、スタック可能な物理防御と最大体力に応じた自動回復を獲得する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/MonkeyKingStoneSkin.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0062/ability_0062_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "強棒打",
      "desc": "次の通常攻撃の射程が増加して追加ダメージを与え、対象の物理防御を数秒間低下させる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MonkeyKingDoubleAttack.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0062/ability_0062_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "戦士の幻惑",
      "desc": "インビジブル状態になって指定方向にダッシュする。元いた場所には近くの敵を攻撃する分身が残る。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MonkeyKingDecoy.png",
-     "cd": "22/21/20/19/18"
+     "cd": "22/21/20/19/18",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0062/ability_0062_W1.mp4"
     },
     {
      "slot": "E",
      "name": "乱像猿技",
      "desc": "指定した対象に向かって突撃し、複数の残像を発生させる。残像は対象の近くにいる敵ユニットを攻撃し、対象それぞれにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MonkeyKingNimbus.png",
-     "cd": "10/9.25/8.5/7.75/7"
+     "cd": "10/9.25/8.5/7.75/7",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0062/ability_0062_E1.mp4"
     },
     {
      "slot": "R",
      "name": "旋風猿舞",
      "desc": "如意棒を伸ばして回転し、自身の移動速度が増加する。 如意棒に触れた敵にダメージを与えてノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/MonkeyKingSpinToWin.png",
-     "cd": "130/110/90"
+     "cd": "130/110/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0062/ability_0062_R1.mp4"
     }
    ],
    "sprite": {
@@ -4177,35 +4602,40 @@
      "name": "マナサージ",
      "desc": "一定時間ごとに、通常攻撃でダメージを与えると自身のマナを回復する。ユニットをキルするたびに、このクールダウンが短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Xerath_Passive1.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0101/ability_0101_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "アルカノパルス",
      "desc": "長射程のエネルギービームを発射し、命中したすべての敵ユニットに魔法ダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XerathArcanopulseChargeUp.png",
-     "cd": "9/8/7/6/5"
+     "cd": "9/8/7/6/5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0101/ability_0101_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "デストラクションアイ",
      "desc": "神秘のエネルギーを空から撃ち落とし、範囲内の敵ユニットにスロウと魔法ダメージを与える。範囲内の中心にいる敵ユニットは、より大きなダメージとスロウを受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XerathArcaneBarrage2.png",
-     "cd": "14/13/12/11/10"
+     "cd": "14/13/12/11/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0101/ability_0101_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ショックオーブ",
      "desc": "敵ユニットに魔法ダメージとスタンを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XerathMageSpear.png",
-     "cd": "13/12.5/12/11.5/11"
+     "cd": "13/12.5/12/11.5/11",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0101/ability_0101_E1.mp4"
     },
     {
      "slot": "R",
      "name": "アーケーンライト",
      "desc": "移動できなくなるかわりに、超長距離射程の攻撃を行えるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XerathLocusOfPower2.png",
-     "cd": "130/115/100"
+     "cd": "130/115/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0101/ability_0101_R1.mp4"
     }
    ],
    "sprite": {
@@ -4226,35 +4656,40 @@
      "name": "不退転",
      "desc": "通常攻撃が3回毎に追加ダメージを与えて自身を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/XinZhaoReworkP.png",
-     "cd": null
+     "cd": null,
+     "video": null
     },
     {
      "slot": "Q",
      "name": "三槍撃",
      "desc": "通常攻撃が3回分強化され、3回目で敵をノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XinZhaoQ.png",
-     "cd": "7/6.5/6/5.5/5"
+     "cd": "7/6.5/6/5.5/5",
+     "video": null
     },
     {
      "slot": "W",
      "name": "風成雷鳴",
      "desc": "前方を槍で薙ぎ払い、次に槍を突いて敵ユニットにスロウを与え、挑戦対象としてマークする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XinZhaoW.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": null
     },
     {
      "slot": "E",
      "name": "兵貴神速",
      "desc": "敵に突進して攻撃速度が増加し、範囲内にいるすべての敵にダメージと短時間のスロウ効果を与える。挑戦対象に対しては、このスキルの射程が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XinZhaoE.png",
-     "cd": "11"
+     "cd": "11",
+     "video": null
     },
     {
      "slot": "R",
      "name": "三日月槍守",
      "desc": "自動効果で、直前にダメージを与えた敵が挑戦対象になる。発動すると、周囲にいる敵に対象の現在体力に応じたダメージを与え、挑戦対象以外をノックバックさせる。発生した円の外にいる敵チャンピオンからはダメージを受けなくなる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/XinZhaoR.png",
-     "cd": "120/110/100"
+     "cd": "120/110/100",
+     "video": null
     }
    ],
    "sprite": {
@@ -4275,35 +4710,40 @@
      "name": "浪人道",
      "desc": "クリティカル率が増加する。また、移動距離に応じてシールドがチャージされ、敵チャンピオンおよび中立モンスターからダメージを受けると発動する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Yasuo_Passive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0157/ability_0157_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "抜刀",
      "desc": "指定方向に突きを放ち、直線上の敵すべてにダメージを与える。 このスキルが命中するとヤスオは「つむじ風」のスタックを数秒間得る。スタックが2つたまるとヤスオは風を身にまとい、次の「抜刀」と同時に「つむじ風」を放つ。「つむじ風」は指定方向に吹き抜け、触れた敵ユニットをノックアップさせる。 「抜刀」は通常攻撃扱いのため、通常攻撃と同じように強化される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YasuoQ1Wrapper.png",
-     "cd": "4"
+     "cd": "4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0157/ability_0157_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "風殺の壁",
      "desc": "4秒間持続し、少しずつ前進する風の壁を生み出す。敵のあらゆる発射物は、この壁に触れると消滅する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YasuoW.png",
-     "cd": "25/23/21/19/17"
+     "cd": "25/23/21/19/17",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0157/ability_0157_W1.mp4"
     },
     {
      "slot": "E",
      "name": "風薙ぎ",
      "desc": "指定した敵を通り過ぎるようにダッシュし、魔法ダメージを与える。発動ごとに、その後のダッシュで与えるダメージが増加する(上限あり)。 同一の敵に対しては数秒間、このスキルを再発動できない。 このスキルのダッシュ中に「抜刀」を発動すると、円状に斬撃を繰り出す。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YasuoE.png",
-     "cd": "0.5/0.4/0.3/0.2/0.1"
+     "cd": "0.5/0.4/0.3/0.2/0.1",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0157/ability_0157_E1.mp4"
     },
     {
      "slot": "R",
      "name": "鬼哭啾々",
      "desc": "ノックアップ状態の敵チャンピオンのもとへブリンクし、空中で斬撃を繰り出して物理ダメージを与える。また、範囲内のノックアップ中の敵をさらにノックアップさせる。発動と同時に波動ゲージが満タンになるが「つむじ風」のスタックをすべて消費する。 少しの間、クリティカル時に対象の物理防御増加分を大きく貫通する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YasuoR.png",
-     "cd": "70/50/30"
+     "cd": "70/50/30",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0157/ability_0157_R1.mp4"
     }
    ],
    "sprite": {
@@ -4324,35 +4764,40 @@
      "name": "狩鬼道",
      "desc": "通常攻撃2回ごとに魔法ダメージを与える。さらに、クリティカル率が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/YonePassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0777/ability_0777_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "斬命刀",
      "desc": "前方に突きを放ち、直線上の敵すべてにダメージを与える。 このスキルが命中すると「つむじ風」のスタックを数秒間得る。2スタックになると、「斬命刀」を使用した際、一陣の風をまとって前方にダッシュし、敵をノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YoneQ.png",
-     "cd": "4"
+     "cd": "4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0777/ability_0777_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "霊断刀",
      "desc": "前方をなぎ払い、扇状の範囲内にいるすべての敵にダメージを与え、シールドを獲得する。シールド量はなぎ払いが命中したチャンピオンの数に応じて増加する。 攻撃速度が増加すると「霊断刀」のクールダウンと詠唱時間が短縮される。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YoneW.png",
-     "cd": "14"
+     "cd": "14",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0777/ability_0777_W1.mp4"
     },
     {
      "slot": "E",
      "name": "縛魂の解放",
      "desc": "自身の霊魂が肉体を離れ、移動速度が増加する。スキル終了時にこの霊魂は肉体に強制的に戻り、霊魂として与えたダメージの一部をもう一度与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YoneE.png",
-     "cd": "22/19/16/13/10"
+     "cd": "22/19/16/13/10",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0777/ability_0777_E1.mp4"
     },
     {
      "slot": "R",
      "name": "冥封一閃",
      "desc": "直線上の最後にいるチャンピオンの背後に強力な斬撃を与えてブリンクし、当たった敵すべてを自身の方向に引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YoneR.png",
-     "cd": "120/100/80"
+     "cd": "120/100/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0777/ability_0777_R1.mp4"
     }
    ],
    "sprite": {
@@ -4373,35 +4818,40 @@
      "name": "魂の導き手",
      "desc": "呪われし一群: 周囲の敵に襲いかかり攻撃する「ミストウォーカー」を召喚する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/Yorick_P.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0083/ability_0083_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "葬送",
      "desc": "次に行う通常攻撃が追加ダメージを与えて自身を回復する。対象がチャンピオンか大型モンスターだった場合、または対象が倒された場合は墓が掘られる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YorickQ.png",
-     "cd": "6/5.5/5/4.5/4"
+     "cd": "6/5.5/5/4.5/4",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0083/ability_0083_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "屍の列",
      "desc": "指定した地点に破壊可能な壁を召喚し、敵ユニットの動きを阻止する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YorickW.png",
-     "cd": "20/18/16/14/12"
+     "cd": "20/18/16/14/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0083/ability_0083_W1.mp4"
     },
     {
      "slot": "E",
      "name": "悲嘆の霧",
      "desc": "「黒き霧」の塊を投げつけて物理防御を低下させ、ダメージとスロウ効果を与え、対象をマークする。召喚したユニットはマークされた対象に向かう際は移動速度が増加する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YorickE.png",
-     "cd": "12/11/10/9/8"
+     "cd": "12/11/10/9/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0083/ability_0083_E1.mp4"
     },
     {
      "slot": "R",
      "name": "嘆きの墓標",
      "desc": "ヨリックが「霧の乙女」を召喚する。「霧の乙女」が攻撃している対象を自身が攻撃すると追加ダメージを与える。「霧の乙女」は倒された敵から自動的に「ミストウォーカー」を召喚する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/YorickR.png",
-     "cd": "160/130/100"
+     "cd": "160/130/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0083/ability_0083_R1.mp4"
     }
    ],
    "sprite": {
@@ -4422,35 +4872,40 @@
      "name": "戦威修養",
      "desc": "敵チャンピオンに対する攻撃およびスキルで「不退転」のスタックを獲得し、スタックごとに攻撃力が増加する。「不退転」が最大スタックになると、攻撃力が増加し、復活できるようになる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/ZaahenP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0904/ability_0904_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "ダーキングレイヴ",
      "desc": "次の通常攻撃で2回斬りつけ、追加ダメージを与え、自身を回復する。スキルを再使用すると、次の通常攻撃で追加ダメージを与え、対象をノックアップさせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZaahenQ.png",
-     "cd": "8/7.5/7/6.5/6"
+     "cd": "8/7.5/7/6.5/6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0904/ability_0904_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "戦慄の再臨",
      "desc": "指定方向を突き刺し、命中した敵にダメージを与えた後、自身の方向へ引き寄せる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZaahenW.png",
-     "cd": "14/13.5/13/12.5/12"
+     "cd": "14/13.5/13/12.5/12",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0904/ability_0904_W1.mp4"
     },
     {
      "slot": "E",
      "name": "絢爛たる進撃",
      "desc": "前方に突進し、周囲を斬りつける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZaahenE.png",
-     "cd": "10/9.5/9/8.5/8"
+     "cd": "10/9.5/9/8.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0904/ability_0904_E1.mp4"
     },
     {
      "slot": "R",
      "name": "無慈悲なる裁き",
      "desc": "上昇した後、下方へ突き刺し、敵にダメージを与え、与えたダメージの一定割合の体力を回復する。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZaahenR.png",
-     "cd": "110/95/80"
+     "cd": "110/95/80",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0904/ability_0904_R1.mp4"
     }
    ],
    "sprite": {
@@ -4471,35 +4926,40 @@
      "name": "はぐれスライム",
      "desc": "スキルによる攻撃を命中させるたびスライムが飛び散り、回収すると体力が回復する。致命的なダメージを受けた場合、ザックは4体のスライムに分裂する。その後数秒かけて再融合し、この時に生き残っていたスライムの体力に応じた体力で復活する。各スライムはザックの最大体力、物理防御、魔法防御の数パーセントに相当するステータスを持つ。ザ",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/ZacPassive.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0154/ability_0154_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "スライムパンチ",
      "desc": "片手を伸ばして敵ユニットを掴む。別の敵ユニットを攻撃すると両者を互いにぶつけ合わせる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZacQ.png",
-     "cd": "14/12.5/11/9.5/8"
+     "cd": "14/12.5/11/9.5/8",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0154/ability_0154_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "スライムクラッシュ",
      "desc": "体を爆発させることで近くの敵に向かって突進し、最大体力の一定割合を魔法ダメージとして与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZacW.png",
-     "cd": "5"
+     "cd": "5",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0154/ability_0154_W1.mp4"
     },
     {
      "slot": "E",
      "name": "ブッ飛びスライム",
      "desc": "ザックが両手をついて反発力を溜め込み、対象に勢いよく飛びかかる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZacE.png",
-     "cd": "21/18/15/12/9"
+     "cd": "21/18/15/12/9",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0154/ability_0154_E1.mp4"
     },
     {
      "slot": "R",
      "name": "レッツバウンス！",
      "desc": "4回バウンドし、命中した敵をノックアップさせてスロウ状態にする。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZacR.png",
-     "cd": "120/105/90"
+     "cd": "120/105/90",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0154/ability_0154_R1.mp4"
     }
    ],
    "sprite": {
@@ -4520,35 +4980,40 @@
      "name": "弱者必衰",
      "desc": "残り体力の少ない敵を通常攻撃した場合、追加魔法ダメージを与える。同じ敵チャンピオンには数秒に1度しか効果が発生しない。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/passive/ZedP.png",
-     "cd": null
+     "cd": null,
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0238/ability_0238_P1.mp4"
     },
     {
      "slot": "Q",
      "name": "風魔手裏剣",
      "desc": "自身と影が平型手裏剣を投げる。 手裏剣が命中した敵それぞれにダメージを与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZedQ.png",
-     "cd": "6"
+     "cd": "6",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0238/ability_0238_Q1.mp4"
     },
     {
      "slot": "W",
      "name": "影分身",
      "desc": "自動効果: 自身と影が特定の敵に同一のスキルを命中させるたびに、気が回復する(各スキルの発動中、一度のみ有効)。 発動効果: 影を指定方向に放つ。影は数秒間その場に留まる。再発動で自身と影の位置が入れ替わる。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZedW.png",
-     "cd": "20/19/18/17/16"
+     "cd": "20/19/18/17/16",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0238/ability_0238_W1.mp4"
     },
     {
      "slot": "E",
      "name": "影薙ぎ",
      "desc": "自身と影が回転斬りを放ち、周囲の敵にダメージを与える。影の回転斬りが命中した敵はスロウ効果を受ける。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZedE.png",
-     "cd": "5/4.5/4/3.5/3"
+     "cd": "5/4.5/4/3.5/3",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0238/ability_0238_E1.mp4"
     },
     {
      "slot": "R",
      "name": "死の刻印",
      "desc": "対象指定されなくなり、指定した敵チャンピオンにダッシュして印を付与する。3秒後に印が爆発して、印が付与されている間に自身が対象に与えた全ダメージの一定割合のダメージをもう一度与える。",
      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/spell/ZedR.png",
-     "cd": "120/110/100"
+     "cd": "120/110/100",
+     "video": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0238/ability_0238_R1.mp4"
     }
    ],
    "sprite": {
@@ -4585,5 +5050,6 @@
    480,
    144
   ]
- }
+ },
+ "video_source": "Riot official ability-preview clips (leagueoflegends.com champion pages CDN)"
 }

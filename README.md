@@ -18,23 +18,38 @@ Choose a lane and an opponent champion, and the app shows one card with:
   or N/A when he never rated it), derived from the creator's own difficulty
   comments across his videos (method: `tools/derive_rating.py`)
 - **The opponent's kit** — passive and Q/W/E/R with icons, cooldowns and plain
-  descriptions, plus a one-tap official ability clip for each skill, so you
-  can see what each enemy ability actually does and how it moves
-- **Trade-scene clips** — the detail view embeds a short looping clip (about 15 seconds, no audio) cut from the exact moment in the creator's own video where he plays the trading pattern the card describes, located via the caption timestamps. Full-length videos are deliberately not embedded: nobody can watch 30 minutes before a match.
-  exact matchup (click-to-play embeds), because how a matchup is played is
-  easier to picture from real play than from text
+  descriptions, shown in full with a short looping preview clip for each
+  skill (Riot's official ability previews, bundled locally at low
+  resolution). The kit section is expanded by default and can be collapsed.
+- **Trade examples** — up to three short looping clips (about 15 seconds,
+  no audio) per matchup, cut from the creator's own source games and chosen
+  for variety — different games and phases rather than the same trade three
+  times. Each example links back to its source video. Matchups where no
+  clear trade moment exists ship without one rather than with a wrong clip.
+- **Yi Techniques** — a dedicated view of Master Yi mechanics from the same
+  knowledge base: Alpha Strike aggro drops and repositioning, Meditate
+  resets and damage reduction, Hydra reset combos, Double Strike trading,
+  and more.
 
 Champion portraits and ability icons are shown in the pickers and cards.
 Search and lane filters keep it to three interactions: type, tap a lane, tap a card.
 Video counts are intentionally not displayed — they say nothing about how a
 matchup plays.
 
-A **Draft view** (the 「ドラフト」 toggle at the top) covers the whole enemy
-team: pick the five enemy champions by lane (TOP / JG / MID / BOT / SUP) and
-get a one-screen summary — the hardest matchup among your picks, how many of
-the five have data, and a compact card per pick with the trade pattern and
-win condition in one line each. Picks with no matchup data say so plainly
-(データなし) instead of guessing.
+A **Draft view** covers the whole enemy team: pick the five enemy champions
+by lane (TOP / JG / MID / BOT / SUP) and get a one-screen summary — the
+hardest matchup among your picks, how many of the five have data, and a
+compact card per pick with the trade pattern and win condition. Picks with
+no matchup data say so plainly instead of guessing.
+
+## The format
+
+This app is the reference viewer for an open **Matchup Card Format**
+(`docs/matchup-format.md`): a fixed card shape — trading, danger, wave,
+win condition, a five-step difficulty rating, sources attached — that any
+one-trick player can use to publish their own champion's deck the same
+way, and carry it as their own product. This repository ships the first
+deck: Master Yi, by Monster SSS's knowledge.
 
 ## Scope: pre-game only, by design
 
@@ -67,13 +82,16 @@ python3 -m http.server 8000
 - `tools/build_data.py` regenerates `data/matchups.json` from the overlay's
   bundled data, keeping only pre-game fields.
 - `data/abilities.json` (opponent kits, portraits, icons) comes from Riot's
-  official Data Dragon static data, ja_JP locale, version recorded in the file.
+  official Data Dragon static data, en_US locale, version recorded in the file.
   Champion portraits use Data Dragon's sprite sheets, bundled locally under
   `assets/sprites/` (6 files, ~830 KB total) so the app works offline and never
   fires off a burst of image requests; ability icons load from the Data Dragon
-  CDN (only the five of the champion you are viewing).
-- Matchup text is currently in Japanese (the KB's working language);
-  an English translation pass is on the roadmap.
+  CDN (only the five of the champion you are viewing). Ability preview clips
+  are bundled locally under `assets/skill-clips/`.
+- All matchup text is in English, translated from the KB with an editorial
+  rule: card content must be about the matchup itself — advice tied to a
+  specific teammate or a third champion who happened to be in the same game
+  is removed, and genuinely general statements stay without the names.
 
 ## Tests
 
@@ -93,8 +111,10 @@ the repository is public under the MIT License as required by the hackathon.
 
 ## Roadmap
 
-- English translation of matchup text
-- Source-video links per matchup (IDs are already in the data)
+- Fearless Draft support in the Draft view (series-wide champion pool tracking)
+- A blank deck template + validator so other OTPs can publish their own decks
+- Cards for the champions still missing, from the source channel's
+  not-yet-transcribed videos
 
 ## Acknowledgements
 

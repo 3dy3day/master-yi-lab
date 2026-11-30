@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "matchups.json"
 ABILITIES = ROOT / "data" / "abilities.json"
-REQUIRED = {"champion", "lane", "difficulty", "trading", "danger",
+REQUIRED = {"champion", "lane", "trading", "danger",
             "wave_policy", "win_condition", "videos", "rating"}
 FORBIDDEN = {"key_skill", "key_skill_cd_seconds", "key_skill_note"}
 RATINGS = {"Very Easy", "Easy", "Mid", "Hard", "Very Hard", "N/A"}
@@ -36,12 +36,19 @@ class TestMatchupData(unittest.TestCase):
             self.assertIn(m["lane"], {"TOP", "MID", "JG", "BOT", "SUP"}, key)
 
     def test_trade_clips_exist(self):
-        import os
         for key, m in self.matchups.items():
-            clip = m.get("trade_clip")
-            if clip:
-                self.assertTrue((ROOT / clip).exists(), f"{key} clip missing: {clip}")
-                self.assertIn("video_id", m.get("trade_clip_source", {}), key)
+            clips = m.get("trade_clips") or []
+            self.assertLessEqual(len(clips), 3, f"{key} has more than 3 trade examples")
+            for c in clips:
+                self.assertTrue((ROOT / c["path"]).exists(), f"{key} clip missing: {c['path']}")
+                self.assertIn("video_id", c, key)
+
+    def test_card_text_is_english(self):
+        import re
+        jp = re.compile(r"[\u3040-\u30ff]")
+        for key, m in self.matchups.items():
+            for f in ("trading", "danger", "wave_policy_text", "win_condition", "wave_policy"):
+                self.assertFalse(jp.search(m.get(f) or ""), f"{key} {f} still Japanese")
 
     def test_ratings_valid(self):
         for key, m in self.matchups.items():
@@ -65,10 +72,23 @@ class TestAbilitiesData(unittest.TestCase):
             for s in a["spells"]:
                 self.assertTrue(s["name"], champ)
                 self.assertTrue(s["desc"], champ)
-                self.assertTrue(
-                    s["video"] is None or s["video"].startswith(
-                        "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/"),
-                    f"{champ} {s['slot']} video")
+                v = s["video"]
+                if v is None:
+                    continue
+                if v.startswith("assets/skill-clips/"):
+                    self.assertTrue((ROOT / v).exists(), f"{champ} {s['slot']} local clip missing")
+                else:
+                    self.assertTrue(
+                        v.startswith("https://d28xe8vt774jo5.cloudfront.net/champion-abilities/"),
+                        f"{champ} {s['slot']} video")
+
+class TestTechniques(unittest.TestCase):
+    def test_techniques_present_and_shaped(self):
+        tech = json.loads((ROOT / "data" / "techniques.json").read_text(encoding="utf-8"))["techniques"]
+        self.assertGreaterEqual(len(tech), 10)
+        for t in tech:
+            for f in ("name", "input", "summary", "how", "when"):
+                self.assertTrue(t.get(f), f"technique missing {f}: {t.get('name')}")
 
 if __name__ == "__main__":
     unittest.main()

@@ -3,27 +3,28 @@ const grid = document.getElementById("grid");
 const detail = document.getElementById("detail");
 const search = document.getElementById("search");
 const count = document.getElementById("count");
+const techGrid = document.getElementById("tech-grid");
 let all = [];
 let byKey = {};
 let abilities = {};
+let techniques = [];
 let lane = "ALL";
 let selectedKey = null;
 let mode = "single";
 const DRAFT_LANES = ["TOP", "JG", "MID", "BOT", "SUP"];
 const draftPicks = { TOP: "", JG: "", MID: "", BOT: "", SUP: "" };
 let pickerLane = null;
-const singleView = document.getElementById("single-view");
-const draftView = document.getElementById("draft-view");
+const VIEWS = { single: document.getElementById("single-view"), draft: document.getElementById("draft-view"), tech: document.getElementById("tech-view") };
 const draftSummary = document.getElementById("draft-summary");
 const draftSlots = document.getElementById("draft-slots");
 const draftPicker = document.getElementById("draft-picker");
 const draftResults = document.getElementById("draft-results");
 
-const RATING_CLASS = { "Very Easy": "veasy", "Easy": "easy", "Mid": "mid", "Hard": "hard", "Very Hard": "vhard", "N/A": "na" };
+const RATING_CLASS = { "Very Easy": "r-veasy", "Easy": "r-easy", "Mid": "r-mid", "Hard": "r-hard", "Very Hard": "r-vhard", "N/A": "r-na" };
 const RATING_RANK = { "Very Hard": 5, "Hard": 4, "Mid": 3, "Easy": 2, "Very Easy": 1, "N/A": 0 };
-function ratingBadge(r) {
+function ratingHtml(r) {
   const rating = r || "N/A";
-  return `<span class="badge ${RATING_CLASS[rating] || "na"}">${esc(rating)}</span>`;
+  return `<span class="rating ${RATING_CLASS[rating] || "r-na"}">${esc(rating)}</span>`;
 }
 let spriteSizes = {};
 function champIcon(champion, size) {
@@ -45,24 +46,26 @@ function filtered() {
     (lane === "ALL" || m.lane === lane) &&
     (!q || m.champion.toLowerCase().includes(q)));
 }
-function samplePlayHtml(m) {
-  if (!m.trade_clip) return "";
-  const src = m.trade_clip_source || {};
-  return `<h3>トレードの場面（本人のプレイから切り抜き）</h3>
-    <video class="trade-clip" src="${esc(m.trade_clip)}" autoplay muted loop playsinline></video>
-    <p class="sample-note">「${esc(m.trading || "")}」— まさにその場面。${src.video_id ? `<a class="sample-link" href="https://www.youtube.com/watch?v=${esc(src.video_id)}" target="_blank" rel="noopener">元動画（YouTube）</a>` : ""}</p>`;
+function fieldHtml(label, text) {
+  return `<h3 class="sec-label">${label}</h3>` +
+    (text ? `<p>${esc(text)}</p>` : `<p class="notkb">Not in the deck.</p>`);
 }
-function wireDetailClips() {
-  detail.querySelectorAll(".clip-btn").forEach(b =>
-    b.addEventListener("click", () => {
-      const slot = b.nextElementSibling;
-      if (slot.innerHTML) { slot.innerHTML = ""; b.textContent = "▶ スキルの動きをクリップで見る"; return; }
-      slot.innerHTML = `<video src="${esc(b.dataset.video)}" controls autoplay muted loop playsinline></video>`;
-      slot.querySelector("video").addEventListener("error", () => {
-        slot.innerHTML = `<p class="clip-missing">クリップを読み込めませんでした。</p>`;
-      }, { once: true });
-      b.textContent = "✕ クリップを閉じる";
-    }));
+function tradeExamplesHtml(m) {
+  const clips = (m.trade_clips || []).slice(0, 3);
+  if (!clips.length) return "";
+  const vids = clips.map((c, i) => `
+    <figure class="trade-ex">
+      <video src="${esc(c.path)}" autoplay muted loop playsinline preload="metadata"></video>
+      <figcaption>Example ${i + 1} — <a href="https://www.youtube.com/watch?v=${esc(c.video_id)}" target="_blank" rel="noopener">source game (YouTube)</a></figcaption>
+    </figure>`).join("");
+  return `<h3 class="sec-label">Trade examples</h3><div class="trade-examples">${vids}</div>`;
+}
+function sourcesHtml(m) {
+  const ids = m.source_video_ids || [];
+  if (!ids.length) return "";
+  const links = ids.map((id, i) =>
+    `<a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">Game ${i + 1}</a>`).join("");
+  return `<h3 class="sec-label">Sources</h3><p class="sources">${links}</p>`;
 }
 function skillsHtml(champion) {
   const a = abilities[champion];
@@ -71,41 +74,49 @@ function skillsHtml(champion) {
     <div class="skill">
       <img src="${esc(s.icon)}" alt="" loading="lazy" onerror="this.remove()">
       <div class="skill-body">
-        <p class="skill-head"><span class="slot">${esc(s.slot)}</span> ${esc(s.name)}${s.cd ? ` <span class="cd">CD ${esc(s.cd)}s</span>` : ""}</p>
+        <p class="skill-head"><span class="slotkey">${esc(s.slot)}</span>${esc(s.name)}${s.cd ? `<span class="cd">CD ${esc(s.cd)}s</span>` : ""}</p>
         <p class="skill-desc">${esc(s.desc)}</p>
-        ${s.video ? `<button class="clip-btn" data-video="${esc(s.video)}">▶ スキルの動きをクリップで見る</button><div class="clip-slot"></div>` : ""}
       </div>
+      ${s.video
+        ? `<video src="${esc(s.video)}" autoplay muted loop playsinline preload="metadata"></video>`
+        : `<div class="no-clip">No preview clip</div>`}
     </div>`).join("");
-  return `<h3>相手のスキル（${esc(a.name_ja)}）</h3><div class="skills">${rows}</div>`;
+  return `<details class="kit" open>
+    <summary><span>Opponent's kit — ${esc(champion)}</span><span class="chev"></span></summary>
+    <div class="skills">${rows}</div>
+  </details>`;
 }
 function render() {
   const list = filtered();
-  count.textContent = `対面 ${list.length} 件 — カードを押すと右に詳しく出ます`;
+  count.textContent = `${list.length} matchups`;
   grid.innerHTML = list.map(m => `
     <button class="card ${m.key === selectedKey ? "selected" : ""}" data-key="${esc(m.key)}">
-      ${champIcon(m.champion, 40)}
+      ${champIcon(m.champion, 36)}
       <span class="name">${esc(m.champion)}</span>
       <span class="meta">${esc(m.lane)}</span>
-      ${ratingBadge(m.rating)}
+      ${ratingHtml(m.rating)}
     </button>`).join("");
   grid.querySelectorAll(".card").forEach(el =>
     el.addEventListener("click", () => { selectedKey = el.dataset.key; render(); }));
   const sel = all.find(m => m.key === selectedKey) || list[0];
-  if (!sel) { detail.innerHTML = `<p class="empty">見つかりませんでした。検索語を変えてみてください。</p>`; return; }
+  if (!sel) { detail.innerHTML = `<p class="empty">No matchup matches that search.</p>`; return; }
   selectedKey = sel.key;
-  const wave = sel.wave_policy_text && sel.wave_policy_text !== "KBに明記なし"
-    ? `${esc(sel.wave_policy)} — ${esc(sel.wave_policy_text)}` : esc(sel.wave_policy || "KBに明記なし");
-  const a = abilities[sel.champion];
+  const waveText = [sel.wave_policy, sel.wave_policy_text].filter(Boolean).join(" — ");
   detail.innerHTML = `
-    <h2>${champIcon(sel.champion, 44)} vs ${esc(sel.champion)} ${ratingBadge(sel.rating)}</h2>
-    <p class="sub">${esc(sel.lane)}${a ? ` ・ ${esc(a.name_ja)}` : ""} ・ 難易度は本人の評価ベース（Very Easy 〜 Very Hard）</p>
-    <h3>どうトレードするか</h3><p>${esc(sel.trading || "KBに明記なし")}</p>
-    <h3>何に警戒するか</h3><p>${esc(sel.danger || "KBに明記なし")}</p>
-    <h3>ウェーブはどうするか</h3><p>${wave}</p>
-    <h3>どう勝つか</h3><p>${esc(sel.win_condition || "KBに明記なし")}</p>
-    ${samplePlayHtml(sel)}
+    <h2>${champIcon(sel.champion, 44)} vs ${esc(sel.champion)}</h2>
+    <div class="detail-meta"><span>${esc(sel.lane)} lane</span>${ratingHtml(sel.rating)}</div>
+    ${fieldHtml("How to trade", sel.trading)}
+    ${fieldHtml("What to respect", sel.danger)}
+    ${fieldHtml("The wave", waveText)}
+    ${fieldHtml("Win condition", sel.win_condition)}
+    ${tradeExamplesHtml(sel)}
+    ${sourcesHtml(sel)}
     ${skillsHtml(sel.champion)}`;
-  wireDetailClips();
+  detail.scrollTop = 0;
+  const kit = detail.querySelector(".kit");
+  if (kit) kit.addEventListener("toggle", () => {
+    kit.querySelectorAll("video").forEach(v => { if (kit.open) { v.play().catch(() => {}); } else { v.pause(); } });
+  });
 }
 document.querySelectorAll(".lane").forEach(b =>
   b.addEventListener("click", () => {
@@ -114,22 +125,36 @@ document.querySelectorAll(".lane").forEach(b =>
   }));
 search.addEventListener("input", render);
 
+// ---- Techniques ----
+function renderTech() {
+  techGrid.innerHTML = techniques.map(t => `
+    <div class="tech">
+      <span class="input">${esc(t.input)}</span>
+      <h3>${esc(t.name)}</h3>
+      <p class="summary">${esc(t.summary)}</p>
+      <p><span class="lbl">How</span>${esc(t.how)}</p>
+      <p><span class="lbl">When</span>${esc(t.when)}</p>
+    </div>`).join("");
+}
+
 // ---- Draft view ----
 function setMode(next) {
   mode = next;
+  for (const [name, el] of Object.entries(VIEWS)) el.hidden = name !== mode;
   document.getElementById("mode-single").classList.toggle("active", mode === "single");
   document.getElementById("mode-draft").classList.toggle("active", mode === "draft");
-  singleView.hidden = mode !== "single";
-  draftView.hidden = mode !== "draft";
+  document.getElementById("mode-tech").classList.toggle("active", mode === "tech");
   if (mode === "draft") renderDraft();
+  if (mode === "tech") renderTech();
 }
 document.getElementById("mode-single").addEventListener("click", () => setMode("single"));
 document.getElementById("mode-draft").addEventListener("click", () => setMode("draft"));
+document.getElementById("mode-tech").addEventListener("click", () => setMode("tech"));
 
 function buildDraftSlots() {
   draftSlots.innerHTML = DRAFT_LANES.map(l => `
     <div class="slot">
-      <span class="slot-lane">敵 ${esc(l)}</span>
+      <span class="slot-lane">Enemy ${esc(l)}</span>
       <button class="slot-btn" data-lane="${esc(l)}"></button>
     </div>`).join("");
   draftSlots.querySelectorAll(".slot-btn").forEach(b =>
@@ -143,9 +168,9 @@ function renderPicker() {
   const champions = [...new Set(all.map(m => m.champion))].sort((a, b) => a.localeCompare(b));
   draftPicker.hidden = false;
   draftPicker.innerHTML = `
-    <p class="picker-title">敵 ${esc(pickerLane)} を選んでください（画像を押すだけ）</p>
+    <p class="picker-title">Enemy ${esc(pickerLane)} — pick a champion</p>
     <div class="picker-grid">
-      <button class="pick none" data-champ="">なし</button>
+      <button class="pick none" data-champ="">None</button>
       ${champions.map(c => `
         <button class="pick ${draftPicks[pickerLane] === c ? "selected" : ""}" data-champ="${esc(c)}" title="${esc(c)}">
           ${champIcon(c, 40)}<span>${esc(c)}</span>
@@ -164,7 +189,7 @@ function renderDraft() {
     const c = draftPicks[l];
     b.innerHTML = c
       ? `${champIcon(c, 34)}<span>${esc(c)}</span>`
-      : `<span class="slot-empty">＋ 選ぶ</span>`;
+      : `<span class="slot-empty">+ Pick</span>`;
     b.classList.toggle("open", pickerLane === l);
   });
   renderPicker();
@@ -174,37 +199,32 @@ function renderDraft() {
   const withData = picks.filter(p => p.entry);
   let hardestHtml;
   if (!picks.length) {
-    hardestHtml = `一番難しい対面: まだ選ばれていません`;
+    hardestHtml = `Hardest matchup: nothing picked yet`;
   } else if (!withData.length) {
-    hardestHtml = `一番難しい対面: データのある対面がありません`;
+    hardestHtml = `Hardest matchup: no data for the picked champions`;
   } else {
     const hardest = withData.reduce((a, b) =>
       (RATING_RANK[b.entry.rating] || 0) > (RATING_RANK[a.entry.rating] || 0) ? b : a);
     hardestHtml = (RATING_RANK[hardest.entry.rating] || 0) > 0
-      ? `一番難しい対面: <strong>vs ${esc(hardest.champion)}（${esc(hardest.lane)}）</strong> ${ratingBadge(hardest.entry.rating)}`
-      : `一番難しい対面: 難易度評価のあるデータがありません`;
+      ? `Hardest matchup: <strong>vs ${esc(hardest.champion)} (${esc(hardest.lane)})</strong> ${ratingHtml(hardest.entry.rating)}`
+      : `Hardest matchup: no rated data among the picks`;
   }
-  draftSummary.innerHTML = `${hardestHtml}<span class="draft-count">データあり ${withData.length} / ${picks.length} 件（5枠中 ${picks.length} 件選択）</span>`;
+  draftSummary.innerHTML = `${hardestHtml}<span class="draft-count">Data for ${withData.length} of ${picks.length} picks</span>`;
   if (!picks.length) {
-    draftResults.innerHTML = `<p class="empty">上の枠から敵チャンピオンを選んでください。</p>`;
+    draftResults.innerHTML = `<p class="empty">Pick enemy champions above to build the draft sheet.</p>`;
     return;
   }
   draftResults.innerHTML = picks.map(p => {
     if (!p.entry) return `
       <div class="draft-card nodata">
-        ${champIcon(p.champion, 40)}
-        <span class="name">vs ${esc(p.champion)}</span>
-        <span class="meta">${esc(p.lane)}</span>
-        <p class="nodata-text">データなし</p>
+        <div class="dc-head">${champIcon(p.champion, 36)}<span class="name">vs ${esc(p.champion)}</span><span class="meta">${esc(p.lane)}</span></div>
+        <p class="nodata-text">No data in the deck.</p>
       </div>`;
     return `
       <div class="draft-card">
-        ${champIcon(p.champion, 40)}
-        <span class="name">vs ${esc(p.champion)}</span>
-        <span class="meta">${esc(p.lane)}</span>
-        ${ratingBadge(p.entry.rating)}
-        <h3>トレード</h3><p class="oneline">${esc(p.entry.trading || "KBに明記なし")}</p>
-        <h3>勝ち筋</h3><p class="oneline">${esc(p.entry.win_condition || "KBに明記なし")}</p>
+        <div class="dc-head">${champIcon(p.champion, 36)}<span class="name">vs ${esc(p.champion)}</span>${ratingHtml(p.entry.rating)}</div>
+        <h3>Trading</h3><p>${esc(p.entry.trading || "Not in the deck.")}</p>
+        <h3>Win condition</h3><p>${esc(p.entry.win_condition || "Not in the deck.")}</p>
       </div>`;
   }).join("");
 }
@@ -212,15 +232,17 @@ function renderDraft() {
 Promise.all([
   fetch("data/matchups.json").then(r => r.json()),
   fetch("data/abilities.json").then(r => r.json()).catch(() => ({ champions: {} })),
-]).then(([d, ab]) => {
+  fetch("data/techniques.json").then(r => r.json()).catch(() => ({ techniques: [] })),
+]).then(([d, ab, tech]) => {
   all = Object.entries(d.matchups).map(([key, m]) => ({ key, ...m }));
   all.sort((a, b) => a.champion.localeCompare(b.champion));
   byKey = Object.fromEntries(all.map(m => [m.key, m]));
   abilities = ab.champions || {};
   spriteSizes = ab.sprites || {};
+  techniques = tech.techniques || [];
   render();
   buildDraftSlots();
   renderDraft();
 }).catch(() => {
-  detail.innerHTML = `<p class="empty">データを読み込めませんでした。ローカルサーバー経由で開いてください（README参照）。</p>`;
+  detail.innerHTML = `<p class="empty">Could not load the data. Serve the folder over HTTP (see README) instead of opening the file directly.</p>`;
 });

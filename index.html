@@ -1,56 +1,60 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Master Yi Matchup Lab — 試合前に、対面の答えを10秒で</title>
+<title>Master Yi Matchup Lab — know the matchup before the game starts</title>
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<header class="hero">
-  <h1>Master Yi Matchup Lab</h1>
-  <p class="tagline">相手を選ぶだけ。トレードの仕方・警戒点・勝ち筋が、カード1枚で分かります。</p>
-  <p class="scope">これは<strong>試合前専用</strong>のツールです。試合中のオーバーレイ、タイマー、リアルタイム補助は入れていません。</p>
+<header class="topbar">
+  <div class="brand">
+    <h1>Master Yi Matchup Lab</h1>
+    <p class="brand-sub">Pre-game scouting for Master Yi, distilled from one-trick gameplay.</p>
+  </div>
+  <nav class="modes" aria-label="View">
+    <button id="mode-single" class="mode active">Matchups</button>
+    <button id="mode-draft" class="mode">Draft</button>
+    <button id="mode-tech" class="mode">Yi Techniques</button>
+  </nav>
 </header>
 
 <main>
-  <div class="modes" role="group" aria-label="表示モード">
-    <button id="mode-single" class="mode active">1対面</button>
-    <button id="mode-draft" class="mode">ドラフト</button>
+  <div id="single-view" class="view">
+    <section class="col-list" aria-label="Matchup list">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search opponent (e.g. Darius)" autocomplete="off">
+        <div class="lanes" role="group" aria-label="Lane filter">
+          <button data-lane="ALL" class="lane active">All</button>
+          <button data-lane="TOP" class="lane">TOP</button>
+          <button data-lane="MID" class="lane">MID</button>
+          <button data-lane="JG" class="lane">JG</button>
+          <button data-lane="BOT" class="lane">BOT</button>
+          <button data-lane="SUP" class="lane">SUP</button>
+        </div>
+        <p id="count" class="count"></p>
+      </div>
+      <div id="grid" class="list"></div>
+    </section>
+    <article id="detail" class="col-detail" aria-live="polite"></article>
   </div>
 
-  <div id="single-view">
-  <section class="controls" aria-label="相手を探す">
-    <input id="search" type="search" placeholder="相手チャンピオン名で検索（例: Darius）" autocomplete="off">
-    <div class="lanes" role="group" aria-label="レーン">
-      <button data-lane="ALL" class="lane active">全部</button>
-      <button data-lane="TOP" class="lane">TOP</button>
-      <button data-lane="MID" class="lane">MID</button>
-      <button data-lane="JG" class="lane">JG</button>
-      <button data-lane="BOT" class="lane">BOT</button>
-      <button data-lane="SUP" class="lane">SUP</button>
-    </div>
-    <p id="count" class="count"></p>
-  </section>
-
-  <section class="layout">
-    <div id="grid" class="grid" aria-label="対面一覧"></div>
-    <article id="detail" class="detail" aria-live="polite"></article>
-  </section>
-  </div>
-
-  <section id="draft-view" hidden aria-label="ドラフト表示">
-    <p class="draft-intro">敵チームの5人をレーンごとに選ぶと、対面の要点が一画面にまとまります。データがない組み合わせは「データなし」と正直に出ます。</p>
+  <section id="draft-view" class="view scroll" hidden aria-label="Draft view">
+    <p class="draft-intro">Pick the five enemy champions by lane. You get the trading plan and win condition for each, plus the hardest matchup of the draft. Missing data is shown as missing.</p>
     <div id="draft-summary" class="draft-summary" aria-live="polite"></div>
     <div id="draft-slots" class="draft-slots"></div>
     <div id="draft-picker" class="draft-picker" hidden></div>
     <div id="draft-results" class="draft-results"></div>
   </section>
+
+  <section id="tech-view" class="view scroll" hidden aria-label="Yi techniques">
+    <p class="draft-intro">Master Yi mechanics and habits from the same one-trick knowledge base — the things that separate an OTP from a first-timer.</p>
+    <div id="tech-grid" class="tech-grid"></div>
+  </section>
 </main>
 
 <footer>
-  <p>データ出典: Master Yi KB v1.7 — MonsterSSSLab の動画505本分のノート（9,916ポイント）から生成。対面データは試合開始前に分かる静的情報のみで構成しています。</p>
-  <p>Acknowledgements: This project is a fan work built on the gameplay and commentary of <strong>MonsterSSSLab</strong>. The author is a fan of his — thank you for everything there is to learn from your Master Yi. Unofficial; not affiliated with or endorsed by MonsterSSSLab.</p>
+  <p>Data: Master Yi KB v1.8 — 856 games analysed across the Monster SSS and MonsterSSSLab channels, 800 notes used. Acknowledgements: a fan work built on the gameplay and commentary of <strong>Monster SSS</strong>. The author is a fan of his. Unofficial; not affiliated with or endorsed by him, Riot Games, or Cloud9.</p>
 </footer>
 
 <script src="assets/app.js"></script>

@@ -20,7 +20,7 @@ Choose a lane and an opponent champion, and the app shows one card with:
 - **The opponent's kit** — passive and Q/W/E/R with icons, cooldowns and plain
   descriptions, plus a one-tap official ability clip for each skill, so you
   can see what each enemy ability actually does and how it moves
-- **Sample play** — every matchup card links the creator's own videos of that
+- **Trade-scene clips** — the detail view embeds a short looping clip (about 15 seconds, no audio) cut from the exact moment in the creator's own video where he plays the trading pattern the card describes, located via the caption timestamps. Full-length videos are deliberately not embedded: nobody can watch 30 minutes before a match.
   exact matchup (click-to-play embeds), because how a matchup is played is
   easier to picture from real play than from text
 

@@ -35,6 +35,14 @@ class TestMatchupData(unittest.TestCase):
         for key, m in self.matchups.items():
             self.assertIn(m["lane"], {"TOP", "MID", "JG", "BOT"}, key)
 
+    def test_trade_clips_exist(self):
+        import os
+        for key, m in self.matchups.items():
+            clip = m.get("trade_clip")
+            if clip:
+                self.assertTrue((ROOT / clip).exists(), f"{key} clip missing: {clip}")
+                self.assertIn("video_id", m.get("trade_clip_source", {}), key)
+
     def test_ratings_valid(self):
         for key, m in self.matchups.items():
             self.assertIn(m["rating"], RATINGS, key)

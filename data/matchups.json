@@ -32,7 +32,14 @@
     "vp-Mg-PhZTI",
     "xyO_2eCBoLc"
    ],
-   "rating": "Very Hard"
+   "rating": "Very Hard",
+   "trade_clip": "assets/clips/aatrox-top.mp4",
+   "trade_clip_source": {
+    "video_id": "_L92JfD-efQ",
+    "start": 8,
+    "end": 24,
+    "quote": "going to Q into him and go for a small trade, kite away from his third [Q]"
+   }
   },
   "Akali|TOP": {
    "champion": "Akali",
@@ -237,7 +244,14 @@
     "qJsQt7Oep1c",
     "toJf48Vp7so"
    ],
-   "rating": "Mid"
+   "rating": "Mid",
+   "trade_clip": "assets/clips/darius-top.mp4",
+   "trade_clip_source": {
+    "video_id": "-0ezAw_p-IY",
+    "start": 6,
+    "end": 20,
+    "quote": "You need to go for small trades. Kite him away... small trades, then Q out to the minions"
+   }
   },
   "Diana|TOP": {
    "champion": "Diana",

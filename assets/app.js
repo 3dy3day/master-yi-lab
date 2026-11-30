@@ -46,19 +46,11 @@ function filtered() {
     (!q || m.champion.toLowerCase().includes(q)));
 }
 function samplePlayHtml(m) {
-  const ids = (m.source_video_ids || []).slice(0, 2);
-  if (!ids.length) return "";
-  const items = ids.map(id => `
-    <div class="sample">
-      <button class="sample-thumb" data-yt="${esc(id)}" aria-label="サンプルプレイを再生">
-        <img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
-        <span class="play-mark">▶</span>
-      </button>
-      <a class="sample-link" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">YouTubeで開く</a>
-    </div>`).join("");
-  return `<h3>サンプルプレイ（MonsterSSSLab本人のこの対面）</h3>
-    <p class="sample-note">言葉だけでは伝わらない「どう動くか」は、本人のプレイで見るのが一番早いです。</p>
-    <div class="samples">${items}</div>`;
+  if (!m.trade_clip) return "";
+  const src = m.trade_clip_source || {};
+  return `<h3>トレードの場面（本人のプレイから切り抜き）</h3>
+    <video class="trade-clip" src="${esc(m.trade_clip)}" autoplay muted loop playsinline></video>
+    <p class="sample-note">「${esc(m.trading || "")}」— まさにその場面。${src.video_id ? `<a class="sample-link" href="https://www.youtube.com/watch?v=${esc(src.video_id)}" target="_blank" rel="noopener">元動画（YouTube）</a>` : ""}</p>`;
 }
 function wireDetailClips() {
   detail.querySelectorAll(".clip-btn").forEach(b =>
@@ -70,10 +62,6 @@ function wireDetailClips() {
         slot.innerHTML = `<p class="clip-missing">クリップを読み込めませんでした。</p>`;
       }, { once: true });
       b.textContent = "✕ クリップを閉じる";
-    }));
-  detail.querySelectorAll(".sample-thumb").forEach(b =>
-    b.addEventListener("click", () => {
-      b.outerHTML = `<iframe class="sample-frame" src="https://www.youtube-nocookie.com/embed/${esc(b.dataset.yt)}?autoplay=1" title="サンプルプレイ" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
     }));
 }
 function skillsHtml(champion) {

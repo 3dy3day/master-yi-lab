@@ -1,0 +1,37 @@
+:root{
+  --bg:#0f1420; --panel:#182032; --panel2:#1f2942; --text:#eef2f8; --muted:#9fb0c9;
+  --accent:#ffd34d; --hard:#ff7a6b; --easy:#6bd68a; --mixed:#ffcf5c; --unknown:#9fb0c9;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+.hero{padding:28px 20px 8px;max-width:1100px;margin:0 auto}
+.hero h1{margin:0 0 6px;font-size:30px}
+.tagline{margin:0 0 8px;color:var(--muted);font-size:16px}
+.scope{background:var(--panel);border-left:4px solid var(--accent);padding:10px 14px;border-radius:8px;font-size:14px}
+main{max-width:1100px;margin:0 auto;padding:12px 20px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#search{flex:1 1 260px;padding:12px 14px;border-radius:10px;border:1px solid #2c3a5c;background:var(--panel);color:var(--text);font-size:16px}
+.lanes{display:flex;gap:6px}
+.lane{padding:10px 14px;border-radius:999px;border:1px solid #2c3a5c;background:var(--panel);color:var(--text);cursor:pointer}
+.lane.active{background:var(--accent);color:#141414;font-weight:700}
+.count{width:100%;color:var(--muted);margin:2px 0 0;font-size:13px}
+.layout{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;margin-top:14px}
+@media (max-width:820px){.layout{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;align-content:start}
+.card{text-align:left;background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:12px;cursor:pointer;color:var(--text)}
+.card:hover{background:var(--panel2)}
+.card.selected{outline:2px solid var(--accent)}
+.card .name{font-size:16px;font-weight:700;display:block}
+.card .meta{color:var(--muted);font-size:12px;display:block;margin-top:4px}
+.badge{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;color:#141414}
+.badge.hard{background:var(--hard)} .badge.easy{background:var(--easy)}
+.badge.mixed{background:var(--mixed)} .badge.unknown{background:var(--unknown)}
+.detail{background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:18px;align-self:start;position:sticky;top:12px}
+@media (max-width:820px){.detail{position:static}}
+.detail h2{margin:0 0 4px;font-size:24px}
+.detail .sub{color:var(--muted);margin:0 0 14px}
+.detail h3{margin:16px 0 4px;font-size:14px;color:var(--accent);letter-spacing:.04em}
+.detail p{margin:0;line-height:1.65}
+.detail .empty{color:var(--muted)}
+footer{max-width:1100px;margin:0 auto;padding:10px 20px 28px;color:var(--muted);font-size:13px;line-height:1.6}

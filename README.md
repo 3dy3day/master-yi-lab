@@ -1,0 +1,78 @@
+# Master Yi Matchup Lab
+
+**Pick your opponent. Get the trade plan on one card — before the game starts.**
+
+A pre-game matchup reference for Master Yi players, built from a knowledge base
+distilled from 505 analysed videos (9,916 extracted points) of the Master Yi
+one-trick channel MonsterSSSLab.
+
+## What it does
+
+Choose a lane and an opponent champion, and the app shows one card with:
+
+- **How to trade** — the trading pattern for this matchup
+- **What to watch out for** — the one danger that kills you in this matchup
+- **Wave plan** — push / pull / freeze, and why
+- **How you win** — the win condition, in one line
+- **Difficulty** — the creator's own rating, with the number of source videos
+
+Search and lane filters keep it to three interactions: type, tap a lane, tap a card.
+
+## Scope: pre-game only, by design
+
+This is **not** an in-game overlay. It contains only static information that is
+knowable before a match starts. It deliberately excludes:
+
+- real-time assistance or decision prompts during a game
+- enemy ability / ultimate cooldown timers
+- any reading of game memory or the live game client
+
+The shipped data file (`data/matchups.json`) is generated with those fields
+removed at build time (see `tools/build_data.py`), so the boundary is enforced
+in the data, not just in the UI.
+
+## Run it
+
+No build step. Serve the folder with any static server:
+
+```sh
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Data
+
+- Source: Master Yi KB v1.7 — 505 notes / 495 included / 9,916 points,
+  96 matchups across 93 champions (TOP 82, BOT 7, MID 4, JG 3).
+- `tools/build_data.py` regenerates `data/matchups.json` from the overlay's
+  bundled data, keeping only pre-game fields.
+- Matchup text is currently in Japanese (the KB's working language);
+  an English translation pass is on the roadmap.
+
+## Tests
+
+```sh
+python3 -m unittest discover -s tests
+```
+
+The tests check the data contract: every matchup has the required pre-game
+fields, and no timer / key-skill cooldown fields are present in shipped data.
+
+## Hackathon context
+
+Prepared for the Cloud9 × JetBrains "Sky's The Limit" hackathon,
+LoL scouting / draft-support category: a coach- and player-facing pre-match
+tool, not a live-game assistant. Development uses JetBrains tooling;
+the repository is public under the MIT License as required by the hackathon.
+
+## Roadmap
+
+- English translation of matchup text
+- Draft view: enter both team compositions, get all five matchup cards at once
+- Source-video links per matchup (IDs are already in the data)
+
+## License
+
+MIT — see `LICENSE`. Matchup knowledge was distilled from publicly available
+videos; champion names and game terms belong to Riot Games. This is a fan-made
+study tool and is not affiliated with Riot Games or Cloud9.

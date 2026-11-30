@@ -1,0 +1,1735 @@
+{
+ "schema": 2,
+ "source": "Master Yi KB v1.7 (505 notes / 9,916 points, distilled from MonsterSSSLab videos)",
+ "champion_count": 93,
+ "notes_used": 479,
+ "matchups": {
+  "Aatrox|TOP": {
+   "champion": "Aatrox",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画16本）",
+   "trading": "小トレードを繰り返すのが基本。Qで殴って3段目をかわす",
+   "danger": "ウルトを持ったエイトロックスへのダイブは難易度が跳ね上がる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ローテーションの前には必ずウェーブを押し込む",
+   "win_condition": "リード後はダイブを繰り返して相手を機能停止させる",
+   "videos": 16,
+   "source_video_ids": [
+    "5KlsfMg7LDY",
+    "6gsKHeEJUxE",
+    "CG8wEvpTTls",
+    "Ds3z2Mi5_m8",
+    "FqZIGOgl_4M",
+    "LMf9l2AB1t4",
+    "LaAVr6xv96E",
+    "RZl9YO1KDFo",
+    "_L92JfD-efQ",
+    "bKXo__KoqMc",
+    "kUBH40NhMEk",
+    "noxGdc9rFjQ",
+    "r6wrI4SB_F4",
+    "v2ccUBlmKF8",
+    "vp-Mg-PhZTI",
+    "xyO_2eCBoLc"
+   ]
+  },
+  "Akali|TOP": {
+   "champion": "Akali",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画5本）",
+   "trading": "小トレードを繰り返してHPを削り、Wを吐かせた瞬間に仕掛ける",
+   "danger": "アカリがレベル6になった直後の短いタイミングでは、逆にキルを狙われる側になる",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "相手をダイブできない時は、ウェーブをTier2塔まで押し込んでからローテーションし、人数差とテンポ差で戦闘を勝つ。これはイーに…",
+   "win_condition": "デスダンス完成後はタワーダイブも容易になる",
+   "videos": 5,
+   "source_video_ids": [
+    "0L86zb64N_Y",
+    "Ye127wxjGag",
+    "jV_i3YlcZLs",
+    "vL7tNdD1x4U",
+    "xD1pEH-2Ct0"
+   ]
+  },
+  "Ambessa|TOP": {
+   "champion": "Ambessa",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画5本）",
+   "trading": "Qでアンベッサの2発目のQを躱しながら小トレードする",
+   "danger": "ブライアのウルトを聞き逃すと死ぬ（本人の実例）",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "フリーズで満足せず、ウェーブを押してダイブを狙い続ける",
+   "win_condition": "序盤のキルリードを、タワー間のゾーニングとダイブ反復に変換する",
+   "videos": 5,
+   "source_video_ids": [
+    "CvGc6pccWFM",
+    "Ib_9h2EUrjI",
+    "U2PmiwjinlM",
+    "yqONqMU0CDE",
+    "zEBEYSu2Wy8"
+   ]
+  },
+  "Ashe|BOT": {
+   "champion": "Ashe",
+   "lane": "BOT",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "ダイブを毎ウェーブ繰り返す。相手ボットレーンにはカウンタープレイがない",
+   "danger": "相手サポートがロームで不在の時ほど相手ADCには対処手段がない。逆に敵が複数寄せてくる場面では2v4になるので、回復量とHP管理が前提になる",
+   "wave_policy": "プロキシ切替",
+   "wave_policy_text": "レベル4〜5からタワー間でプロキシし、圧を2本目のタワーまで伸ばして相手ボットを大きく遅らせる",
+   "win_condition": "レベル4〜5からタワー間でプロキシし、圧を2本目のタワーまで伸ばして相手ボットを大きく遅らせる",
+   "videos": 1,
+   "source_video_ids": [
+    "R0JmJthkK1g"
+   ]
+  },
+  "Blitzcrank|TOP": {
+   "champion": "Blitzcrank",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "ダイブの仕上げではWで最後のタワーショットを受ける",
+   "danger": "ダイブする時は敵JG（カジックス）のLv2ガンクが来る前提で動く。実際この試合でもLv2ガンクが来た",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "小トレード後にウェーブが自軍側でフリーズする形なら、タワーショットを受けてでもトレードしてよい",
+   "win_condition": "リードしたらTPで他レーンに合流し、マップ全体のファイトでキルを広げる",
+   "videos": 1,
+   "source_video_ids": [
+    "iw04azBM928"
+   ]
+  },
+  "Brand|BOT": {
+   "champion": "Brand",
+   "lane": "BOT",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "敵がリコールしたらタワー間でゾーニングし、歩いて戻ってきたところを殺す",
+   "danger": "ジリアンのR（復活）がある相手は一度倒してから起き上がりを処理する必要がある",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを押し込んでからローテーションし、マップ全体を制圧する",
+   "win_condition": "ボットで大きく勝ったらTOPのタワー1本目を取りにレーンを移す",
+   "videos": 1,
+   "source_video_ids": [
+    "wVp9_bwkBVA"
+   ]
+  },
+  "Briar|TOP": {
+   "champion": "Briar",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "ティアマット取得後はウェーブを押し続けてダイブを狙い続ける",
+   "danger": "ブライアのウルトが来たら、ウルトが終わるまで待ち、Qで範囲外へ出てカイトする",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ティアマット取得後はウェーブを押し続けてダイブを狙い続ける",
+   "win_condition": "タワーはあえて取らず、ブライアが失うファームを最大化する",
+   "videos": 1,
+   "source_video_ids": [
+    "13PxJWf_qKM"
+   ]
+  },
+  "Caitlyn|TOP": {
+   "champion": "Caitlyn",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "小トレードを打ったら、ケイトリンのトラップを避けながらカイトして下がる",
+   "danger": "アカリはWを使うまでは完全にはダイブできないので、Wを確認してから仕掛ける",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "全レーンが負けている状況でもチームのことは気にせず、自分のゲームに集中する",
+   "videos": 1,
+   "source_video_ids": [
+    "olTYTu0inlc"
+   ]
+  },
+  "Camille|TOP": {
+   "champion": "Camille",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画8本）",
+   "trading": "ヘイルオブブレードが戻るたびに小トレードを仕掛ける",
+   "danger": "カミールのEとUltはダイブ時の反撃手段。UltはQでミニオンへ抜けて外す",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "相手のHPが50%を切ったらウェーブを押し込んですぐダイブする。相手に対抗策はない",
+   "win_condition": "最後のタワーショットはWで受ける",
+   "videos": 8,
+   "source_video_ids": [
+    "7o2Mtr70CAo",
+    "BC5HFcubnLQ",
+    "FwZyl2jvVyQ",
+    "G6LTBMlJ76A",
+    "MNDUAiXPcnc",
+    "OObeLqvq3ME",
+    "aDRuD5X_6pM",
+    "ykH4CokRvKU"
+   ]
+  },
+  "Cassiopeia|TOP": {
+   "champion": "Cassiopeia",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画1本）",
+   "trading": "タワー下の小トレードで70%前後削ってから引く型を繰り返す",
+   "danger": "序盤にリードを取れずカシオペアがLv6になると一気に難しくなる。Lv6前に有利を確定させるのが絶対条件",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "小トレードが入ったら即ウェーブを押し込んで最初のダイブを狙う",
+   "win_condition": "序盤のダイブ連打で作ったリードを元に、タワーを割り続けて相手をTier2・Tier3下に追い込む",
+   "videos": 1,
+   "source_video_ids": [
+    "6-0dBmJD4GU"
+   ]
+  },
+  "Cho'Gath|TOP": {
+   "champion": "Cho'Gath",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画11本）",
+   "trading": "ダブルストライクを溜めてから小トレードに入る",
+   "danger": "チョガスは0/3でも同レベルなら非常に強い。キル差で油断しない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んでからローテーションし、ミッド周辺でプレーを作る",
+   "win_condition": "王剣完成直後に即ダイブする流れを繰り返す",
+   "videos": 11,
+   "source_video_ids": [
+    "3TroL7e_nLA",
+    "5w2M9PwR3xc",
+    "HszsnRLcbW0",
+    "XTbNw7Bqz_o",
+    "ayPov33rVMw",
+    "ffxVk2fWFuw",
+    "itp2WYDN5yc",
+    "kDZSRc2ZJhE",
+    "r-tfOE0YapQ",
+    "uEbuogiNAs8",
+    "uYv6aFIEdFA"
+   ]
+  },
+  "Darius|TOP": {
+   "champion": "Darius",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画16本）",
+   "trading": "小トレード→Qでミニオンへ抜ける型を繰り返す",
+   "danger": "Lv3ガンク（ヘカリム）を想定しておく",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "タワー2まで押し込んでからローテーションし、人数差のファイトを探す",
+   "win_condition": "リードは安定させる。シャットダウンを渡さない",
+   "videos": 16,
+   "source_video_ids": [
+    "-0ezAw_p-IY",
+    "-n8FvCSbiSo",
+    "4YBcs6I_W0o",
+    "9s5O7uV0bGU",
+    "B7TiY9BY58Q",
+    "Ih0VIJiznI4",
+    "J3vhNSw3s6I",
+    "MIAkWhiX7O8",
+    "O5Kdsk2UnaM",
+    "_SgB_r1mxA0",
+    "aniuH5LYnss",
+    "hrR9ZqIOZFU",
+    "o7o9HFfgmIk",
+    "opWObnPeQI4",
+    "qJsQt7Oep1c",
+    "toJf48Vp7so"
+   ]
+  },
+  "Diana|TOP": {
+   "champion": "Diana",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "1アイテム目（ルーインドキングブレード）が完成すれば、ダイアナが先行していても倒せる",
+   "danger": "ダイアナは序盤に3キル取ると、レベル6時点でも真っ向から勝ってくる",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "フランクを狙って敵の後衛からワンショットしていく",
+   "videos": 1,
+   "source_video_ids": [
+    "Bb7tYIHP7-Y"
+   ]
+  },
+  "Dr. Mundo|TOP": {
+   "champion": "Dr. Mundo",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画14本）",
+   "trading": "ムンドが不用意に歩いてきた時だけ小トレードでHPの半分を削る",
+   "danger": "ムンドがUltを持っていない時は即ダイブを狙う",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを素早く押してダイブを狙い続ける",
+   "win_condition": "グラブ3体を取るとタワーが溶ける速度が上がる",
+   "videos": 14,
+   "source_video_ids": [
+    "H9PoQD-K184",
+    "Ml6lbPMtNnI",
+    "TjVp9hHsCTs",
+    "_3WUAPhSPOs",
+    "a5QVLHNiseY",
+    "hyev-SRJGEo",
+    "kDQ1BB2jEOc",
+    "mDhzOrWIci8",
+    "qTA9k2jTq4k",
+    "s7W7p98DNXo",
+    "xwLEMhQ9TZ8",
+    "zMGqL0YzVNM",
+    "zg4nuBbDIRk",
+    "zyAAUN-ookA"
+   ]
+  },
+  "Draven|TOP": {
+   "champion": "Draven",
+   "lane": "TOP",
+   "difficulty": "本人の評価あり（動画参照）（動画1本）",
+   "trading": "タワーショットを受けてでも小トレードを入れる価値がある",
+   "danger": "カイ＝サはサイドレーンで自分を殺せる唯一の存在。ミッドに姿を見せるまでは不用意に前に出ない",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "ダイブを繰り返してドレイヴンをタワー間でゾーニングし、ウェーブに触らせない",
+   "videos": 1,
+   "source_video_ids": [
+    "avgDnfhM9dg"
+   ]
+  },
+  "Ekko|TOP": {
+   "champion": "Ekko",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "エコーのW（シールド）がある間はダイブできない。Wが落ちるタイミングまで待つ",
+   "danger": "ラカンのUltのCCが厄介で、対策としてマーキュリーブーツも検討する",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ダイブの前に小トレードでHPを6割程度まで削り、ウェーブを溜めて押し込んでからダイブする",
+   "win_condition": "対エコーは対ナーサスと同様で、延々とダイブし続けて相手にセーフプレイを許さないのが勝ち筋",
+   "videos": 1,
+   "source_video_ids": [
+    "daX5xf74ujs"
+   ]
+  },
+  "Fiora|TOP": {
+   "champion": "Fiora",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画17本）",
+   "trading": "オート→W→オート＋イグナイトの小トレード",
+   "danger": "セナのUltでダイブ先のフィオラを救われる場面があった",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "Tier2まで押し切ってからローテーションかヘラルドに移る",
+   "win_condition": "ダイブを繰り返し、タワーを折らずにウェーブを失わせ続ける",
+   "videos": 17,
+   "source_video_ids": [
+    "7K-r0Hjgc5A",
+    "9RznhvPh0Pc",
+    "C7w6KI3_wAE",
+    "CUcQguw56M0",
+    "H2Y5T9q7jDA",
+    "I03ffyFDUqg",
+    "L0PJ3LZHtTs",
+    "N5HAz8R1hjg",
+    "PMxYcVYU2dU",
+    "QHY7zYy8P4I",
+    "W25JmG1Z_M4",
+    "Z0iSQpS-rxg",
+    "jc-t3netCxg",
+    "nW8vXZW8FJs",
+    "ogwwTgjflig",
+    "p4xAr7pW5zM",
+    "peJ3ob2WsdI"
+   ]
+  },
+  "Gangplank|TOP": {
+   "champion": "Gangplank",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画10本）",
+   "trading": "小トレード→ミニオンへQアウトを繰り返す",
+   "danger": "トランドルのLv3ガンクと、その後も繰り返されるTOPガンク",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "序盤は全部ラストヒットを優先し、ウェーブをすぐにはプッシュしない",
+   "win_condition": "敵全員がトップに寄れば、味方に反対サイドのタワーを取らせる",
+   "videos": 10,
+   "source_video_ids": [
+    "15aBgbHi6xw",
+    "4RXmbRz8TYA",
+    "A6VLxB70d2g",
+    "OKAAObZRX64",
+    "P1E4AoeSbGY",
+    "b-U1She-SrQ",
+    "e-pGA_prpZ0",
+    "jZMzvn9627M",
+    "qMh3kw9PCCw",
+    "ySki_rhoblo"
+   ]
+  },
+  "Garen|TOP": {
+   "champion": "Garen",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画15本）",
+   "trading": "Qで入ってAA・W・AAの小トレードを繰り返す",
+   "danger": "ガレンLv6以降はUlt（確定ダメージ）があるのでダイブは慎重に",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "スロープッシュでガレンにできるだけ多くのファームを落とさせる",
+   "win_condition": "ダイブを繰り返し、タワー間でゾーニングしてガレンにレーンをさせない",
+   "videos": 15,
+   "source_video_ids": [
+    "0ljQus1xURs",
+    "F52lwHCsplw",
+    "PupLIyol__c",
+    "T7glE5o9w9s",
+    "U9FtuBk8KJQ",
+    "W3iInspdRTc",
+    "ZehXiy4JV7M",
+    "dKrVdhqHnFw",
+    "dT_EvRnJPsY",
+    "f6b9F0paSik",
+    "gLBO5fqgFzw",
+    "hhnFW2vC7UY",
+    "kCNV-YGB2Jk",
+    "qfCTlwoZz0I",
+    "tHNRn-W1svg"
+   ]
+  },
+  "Gnar|TOP": {
+   "champion": "Gnar",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画7本）",
+   "trading": "フルオールインダイブができない相手には「2ローテーション方式」：1回目は小トレードをしてQでミニオンへ抜け、2ローテーション目でキルする。タワ…",
+   "danger": "マルザハールのUlt（本人が言うアウトプレイボタン）がある間は近づかず、下がる判断をする",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ローテーション前に必ずウェーブを押し込む",
+   "win_condition": "ダイブを繰り返してナーをレーンから締め出し続ける",
+   "videos": 7,
+   "source_video_ids": [
+    "0prfzgcH1dk",
+    "Nc-nI9qhx1g",
+    "VASQzYX4-2Q",
+    "YbuYeRrbQ3I",
+    "tnEQtMudENs",
+    "wB00m4S6VZY",
+    "xaKgBD_6SRc"
+   ]
+  },
+  "Gragas|TOP": {
+   "champion": "Gragas",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画3本）",
+   "trading": "小トレードではグラガスのQのダメージをWで受ける",
+   "danger": "グラガスのE（ボディスラム）はダイブに合わせて使われる。Eとウルトが両方あるグラガスへの100→0ダイブは難しい",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "序盤はウェーブを押し続け、Lv1で強くトレードする",
+   "win_condition": "序盤にリードを作って繰り返しダイブするのが基本の勝ち筋",
+   "videos": 3,
+   "source_video_ids": [
+    "87XtJEhjp_k",
+    "TueJCk25syo",
+    "yJM-OfLaLvw"
+   ]
+  },
+  "Gwen|TOP": {
+   "champion": "Gwen",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画6本）",
+   "trading": "ダブルストライクを溜めて小トレード→ミニオンへQで抜ける",
+   "danger": "グウェンはLv3でWを覚えると一気に硬くなるので、それ以降のダイブは慎重に",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "有利が大きい段階ではフリーズは不要。ウェーブを押し続けてダイブを繰り返す方が良い",
+   "win_condition": "序盤にダイブを何度も繰り返してグウェンを機能停止させる",
+   "videos": 6,
+   "source_video_ids": [
+    "GegOfVk_BEY",
+    "WD7wLoEYJ4E",
+    "ZGlbRqmzsbM",
+    "ZKCmhd-rj30",
+    "ew6ByGbuA0U",
+    "rz3Wa76ToOs"
+   ]
+  },
+  "Heimerdinger|TOP": {
+   "champion": "Heimerdinger",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "彼のEをかわせば彼は死に、かわせなければ自分が死ぬ。EへのQの使い方がこの対面の全て",
+   "danger": "彼はEを最後まで温存することがある。Eが来ると決め打ちでQを使うと読み違えて死ぬ",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "最初のアイテムを境に立場が逆転する。チームがアウトスケールする構成でもあり、後半はフランクからのワンショット連鎖でキャリーする",
+   "videos": 1,
+   "source_video_ids": [
+    "SN-ijERXyAA"
+   ]
+  },
+  "Illaoi|TOP": {
+   "champion": "Illaoi",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画3本）",
+   "trading": "触手を倒しながら小トレードを繰り返し、ダイブできる状態を作る",
+   "danger": "Lv6でこのマッチアップは一段と難しくなる",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んでから動くため、CSを落とさずに他レーンへ圧をかけられる",
+   "win_condition": "3コアが完成すればタワーショットをほぼ無視してダイブを繰り返せる",
+   "videos": 3,
+   "source_video_ids": [
+    "3TcqYnpzpjs",
+    "EkNpdm3Oebc",
+    "_42BB0iV2nA"
+   ]
+  },
+  "Irelia|TOP": {
+   "champion": "Irelia",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画8本）",
+   "trading": "小トレード1回でイレリアのHPを約70%削れる",
+   "danger": "ヴァイのUltなど、Qで止めるべきスキルが多い試合ではタイミング管理が重要",
+   "wave_policy": "プロキシ切替",
+   "wave_policy_text": "ダイブを繰り返しながらプロキシ気味にウェーブ処理し、ミニオンを一切落とさず完璧なファームを保つ",
+   "win_condition": "タワーを折らず、イレリアにファームを落とさせ続ける",
+   "videos": 8,
+   "source_video_ids": [
+    "0pGESQ81pnM",
+    "8HT2nUSWi7Y",
+    "A7CHUN3zPe4",
+    "Wosxu1AWhfg",
+    "YcmfM1sDWGw",
+    "fXzMkQveAVA",
+    "ir1HvqQFvJ0",
+    "xrnh2fUkDkw"
+   ]
+  },
+  "Jax|TOP": {
+   "champion": "Jax",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画12本）",
+   "trading": "小トレードでHPを半分削る",
+   "danger": "レベル6以降で互角だと、ジャックスの方がダメージも耐久も上回る",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "フラッシュを小トレードに使って削り、ウェーブを押し切って即ダイブするのが序盤の型",
+   "win_condition": "敵ジャングルのキャンプも奪ってジャングラーもゾーニングする",
+   "videos": 12,
+   "source_video_ids": [
+    "7eByGOjAOKs",
+    "PglBMnH7SKQ",
+    "SN_tJZHUIxU",
+    "e-_-XnvIdfk",
+    "ephbLdlRUZ4",
+    "esccXlxabIg",
+    "ixztwOF8CuY",
+    "rT75n5t5Nvo",
+    "sRK8U5tppHs",
+    "x4E_gR2VCDA",
+    "x63IbdlUP5w",
+    "xuGSrK9soCc"
+   ]
+  },
+  "Jayce|TOP": {
+   "champion": "Jayce",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画7本）",
+   "trading": "自分のQでジェイスの近接フォームQをかわしながら小トレードを入れる",
+   "danger": "自分のUltが約50秒落ちている間は1v2を避ける",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "Tier2まで押し切ったら、ミッドへローテーションするか、ダイブを続けるかの二択",
+   "win_condition": "リード後はダイブ反復で相手TOPをマップから消し、数的有利を作る",
+   "videos": 7,
+   "source_video_ids": [
+    "-aKeblIQKNc",
+    "2JXVw9XuxOU",
+    "A0_yploxIQc",
+    "ML5zbJD5_3w",
+    "Z-njd2-Auv0",
+    "i8yujWTGty0",
+    "xT5Uw2v7UIA"
+   ]
+  },
+  "Jinx|BOT": {
+   "champion": "Jinx",
+   "lane": "BOT",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "Qの跳弾でJinxに触って削ってからダイブの判断をする",
+   "danger": "GravesがBOTレーンに長く居座り、2v3や2v4の形を強いられる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "最後は連続キルの集団戦からそのままネクサスを割って押し切る",
+   "win_condition": "Flashが落ちているJinxを繰り返しダイブし、賭け対象だった15キルを越えて21キルまで伸ばして試合を壊す",
+   "videos": 1,
+   "source_video_ids": [
+    "hkfwhPv2GPs"
+   ]
+  },
+  "K'Sante|TOP": {
+   "champion": "K'Sante",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画6本）",
+   "trading": "Qで入って小トレードし、カサンテのQをかわしながら下がる",
+   "danger": "カサンテがレベル6になる前にダイブするのは、彼のキットのせいでほぼ不可能",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "Ultを使って小トレードし、HPを70%まで削ってからウェーブを押してダイブを狙う",
+   "win_condition": "ダイブを延々と繰り返してカサンテにゲームをさせない",
+   "videos": 6,
+   "source_video_ids": [
+    "7xmq6Dfrj2A",
+    "PNqwAFioOgg",
+    "R2s0bLq5gXI",
+    "cKwHKvzgt0k",
+    "cshl1yJ6PA4",
+    "huAhxUo5a_Y"
+   ]
+  },
+  "Kai'Sa|TOP": {
+   "champion": "Kai'Sa",
+   "lane": "TOP",
+   "difficulty": "本人の評価あり（動画参照）（動画3本）",
+   "trading": "最初のAAリセットで相手のHPを半分削ってから下がる、が小トレードの型",
+   "danger": "カイサにUltがあるとシールド分だけダイブが難しくなる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "サイドレーンでは誰にも止められない状態を作り、Tier3まで押し込んで来た相手をダイブする",
+   "win_condition": "タワーを取るのは12分頃からで十分",
+   "videos": 3,
+   "source_video_ids": [
+    "-Ruvs0kxLGs",
+    "iUX3CXtsItY",
+    "ls-GK4tWzW8"
+   ]
+  },
+  "Karma|TOP": {
+   "champion": "Karma",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "小トレードでHPを削り、次のスキルのローテーションでダイブする",
+   "danger": "グウェンJGが序盤から勝っていると終盤が辛くなる",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "自分がリードを取れば敵のどのチャンピオンでも止められない状態になる",
+   "videos": 1,
+   "source_video_ids": [
+    "FqwCmBQ06RU"
+   ]
+  },
+  "Karthus|JG": {
+   "champion": "Karthus",
+   "lane": "JG",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "カーサスのようなフルクリア型ジャングラーに対しても、フルガンク型で同じファーム量を保ちつつレベルでは上回れる",
+   "danger": "カーサスがゾーニャを持つとQを合わせられない。彼のRのダメージはWで受ける",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "サイオンのようなタンクがエンゲージしてくれる構成では、彼にタンクさせて自分が後入りで掃除する形が強い",
+   "videos": 1,
+   "source_video_ids": [
+    "r7ziaaJVz_I"
+   ]
+  },
+  "Kassadin|MID": {
+   "champion": "Kassadin",
+   "lane": "MID",
+   "difficulty": "簡単寄り（本人の評価）（動画6本）",
+   "trading": "タワー下でも小トレードを繰り返し、体力を削ってからダイブに繋げる",
+   "danger": "カサディンはレベル11以降かなり強くなる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "最初のリコール前に2回ダイブが可能（約2分時点）。ダイブ後もウェーブを押し続ける",
+   "win_condition": "リード後はフランクから入ってリセットを回し、集団戦を連鎖させる",
+   "videos": 6,
+   "source_video_ids": [
+    "Mgjp4_L3m-U",
+    "N_Voq7cwxEA",
+    "cZfm3izWTLY",
+    "lr7iughxYj0",
+    "sctIDFMhgLo",
+    "vPAZZMAgCgQ"
+   ]
+  },
+  "Kassadin|TOP": {
+   "champion": "Kassadin",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "タワー下で小トレード→ミニオンへQアウトし、Qのクールダウンを待って繰り返す。タワー間でのゾーニングも有効",
+   "danger": "敵編成（ジンクス等）のスケーリングが異常に強く、終盤は集団戦をゆっくり戦わないと、レーンの大勝でも負け得る試合になる",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "タワーを早く取りすぎない。プレッシャーで3〜5人を引きつければ反対側で味方が勝つ",
+   "videos": 1,
+   "source_video_ids": [
+    "BbgMyhJBaaw"
+   ]
+  },
+  "Kayle|MID": {
+   "champion": "Kayle",
+   "lane": "MID",
+   "difficulty": "本人の難易度評価なし（動画2本）",
+   "trading": "ウルトを使って小トレードだけでも行い、約70%のHPを削る",
+   "danger": "Lv6以降のケイルはレーンでこちらをいじめられる側になる。素の状態ではもう殺せない",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "ケイルはタワーの下で経験値だけを拾うのが正解の対処で、CSは7程度までゾーニングできる。フリーズを始めて前に出させない手もある",
+   "win_condition": "ケイルのUltのCD窓（160秒）に合わせてダイブを繰り返し、彼女を育てさせない",
+   "videos": 2,
+   "source_video_ids": [
+    "I-igXHmx3Gs",
+    "_2yhhyv12Mk"
+   ]
+  },
+  "Kayle|TOP": {
+   "champion": "Kayle",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画8本）",
+   "trading": "トレード→即ダイブの型。小トレードで約50%削ってからウェーブを押してダイブする",
+   "danger": "ケイルがレベル16に到達する前に試合を畳まないといけない",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "Kayleのウルトが無い時間帯はウェーブを非常に速く押してダイブに繋げる",
+   "win_condition": "ケイルUltの160秒タイマーの間に2回ダイブするのが目標",
+   "videos": 8,
+   "source_video_ids": [
+    "5h4_ugERi4s",
+    "S7FH1onCUqI",
+    "TKIdSx7il3g",
+    "VVgV66h9mmQ",
+    "XA7hG36-alY",
+    "rJsOFBxQZg8",
+    "tnelhvKoxYs",
+    "u00MSwTmLqY"
+   ]
+  },
+  "Kennen|TOP": {
+   "champion": "Kennen",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画2本）",
+   "trading": "ダブルストライクを溜めてから仕掛ける。タワー下でもAA→W→AA→Qの小トレードが可能",
+   "danger": "ケネンのUltはクールダウンが長いので、落ちた後は同じダイブを繰り返せる",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "サイドを押し続けて敵に「アタカンを譲るか、自分を止めに来るか」の二択を迫る",
+   "win_condition": "トップを壊したらボット側へローテートし、同じダイブを繰り返す",
+   "videos": 2,
+   "source_video_ids": [
+    "3E9CgjbIfe8",
+    "VyqhHv0qoR0"
+   ]
+  },
+  "Kindred|JG": {
+   "champion": "Kindred",
+   "lane": "JG",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "パンテオンと戦う時はQが戻るまで待つ。彼のWに近接でQを合わせると殺せる",
+   "danger": "キンドレッドのUlt圏内とヴァルスの高ダメージには注意し、Qが戻るまでカイトして引く場面を作る",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "レッドバフ等のキャンプやオブジェクトは、キル・敵キャンプ・個人的リードと交換してよい。『自分がオブジェクトだ』とまで言う",
+   "videos": 1,
+   "source_video_ids": [
+    "cVVuzooxY7s"
+   ]
+  },
+  "Kled|TOP": {
+   "champion": "Kled",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画9本）",
+   "trading": "ダブルストライクを溜めてから小トレードやダイブに入る",
+   "danger": "クレッドがLv6になったらUltでレーンに戻ってこられるので、ダイブ後は即リコールする",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "Tier2まで押し切ってからローテーションする",
+   "win_condition": "ダブルストライクの対タワークリットでスプリットプッシュも非常に速い",
+   "videos": 9,
+   "source_video_ids": [
+    "9LC2lhGh4SQ",
+    "CkeLptdRN_g",
+    "D9wIDhSB1ls",
+    "IttDfK3PzaU",
+    "VTlgsY9DBis",
+    "Y9WHuVitbeg",
+    "YAcBqMBvX_M",
+    "iaTLoElu0QY",
+    "sUS6hxuj4Wk"
+   ]
+  },
+  "Lee Sin|TOP": {
+   "champion": "Lee Sin",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画3本）",
+   "trading": "「フラッシュで小トレードを買う」戦術：フラッシュで接近してHPの半分を削る小トレードを成立させ、ウェーブを押してダイブに繋げる。フラッシュを使…",
+   "danger": "ダイブの判断には相手ウルトのクールダウン把握が必要。不明な時は無理をしない",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "「フラッシュで小トレードを買う」戦術：フラッシュで接近してHPの半分を削る小トレードを成立させ、ウェーブを押してダイブに繋げる…",
+   "win_condition": "サイドレーンに居座って圧をかけ続け、止めに来た相手をダイブして倒す",
+   "videos": 3,
+   "source_video_ids": [
+    "-rp8VEKEg6M",
+    "OikHjmW9Ehc",
+    "s2g7Creemrg"
+   ]
+  },
+  "Lissandra|TOP": {
+   "champion": "Lissandra",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "Auto→W→Autoの小トレードでHPの半分を削り、ダイブ圏内に入れる",
+   "danger": "Lv6前に最低でもあと1回はダイブしないとマッチアップが成立しなくなる",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "フリーズは自分のスタイルではない。ウェーブを溜めてダイブし、相手にミニオン（キャノン含む）を大量に落とさせる",
+   "win_condition": "リサンドラがTOPを守っている間はMIDのタワーを味方と取るなど、彼女を1レーンに縛り続ける",
+   "videos": 1,
+   "source_video_ids": [
+    "qUyG2oRszUM"
+   ]
+  },
+  "Locke|TOP": {
+   "champion": "Locke",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "小トレードで約60%削ったら、リコールを許さずイグナイトやトレードで圧をかけ続け、ダイブに繋げる",
+   "danger": "ロックはレーンで負けても集団戦でUltの処刑とダッシュでキルを拾いまくって復帰する。序盤に潰しても試合全体では警戒を解かない",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "リード後はTOPに残って敵に2〜3人を自分へ寄せ続け、味方にマップを空けるのが勝ち筋",
+   "videos": 1,
+   "source_video_ids": [
+    "Uf2FXta3ytE"
+   ]
+  },
+  "Malphite|TOP": {
+   "champion": "Malphite",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画15本）",
+   "trading": "タワー下での小トレードはAA→W→AA",
+   "danger": "マルファイトUltのクールダウンは130秒",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "常にウェーブを押し込んでマルファイトにミニオンを落とさせる",
+   "win_condition": "序盤に作ったリードは無理に広げず安定させる",
+   "videos": 15,
+   "source_video_ids": [
+    "15LO-ObShOk",
+    "2pUemJw3AfU",
+    "8T38nLt_9bY",
+    "J6moVGR03uM",
+    "N_TdvvRMELc",
+    "OCRU8wD_XDs",
+    "PzkAaFMux-Q",
+    "TA7Qx3qdn6k",
+    "U1VFqb9ZOfY",
+    "chWN5EoRr7Y",
+    "iOqXVxP0u1E",
+    "oEN4if9edS8",
+    "q1gJxrYVmfg",
+    "uzIdc99pugg",
+    "yngh_f1sbLA"
+   ]
+  },
+  "Malzahar|TOP": {
+   "champion": "Malzahar",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "タワーショットはWで受け、Qで次のタワーショットをかわしながらダイブする",
+   "danger": "マルザハールのUltが最大の脅威。加えてブラームも厄介で、この2つのUltとアビリティを捌けるかどうかが全て",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "オブジェクトの反対サイドに居て、敵に自分への対応を強制する",
+   "videos": 1,
+   "source_video_ids": [
+    "Pja-XlOHcbI"
+   ]
+  },
+  "Mel + Alistar|BOT": {
+   "champion": "Mel + Alistar",
+   "lane": "BOT",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "ウェーブを速く押してダイブに繋げるのが基本の形",
+   "danger": "敵ジャングラーBel'Vethの序盤チーズ（ガンク）に注意する",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを速く押してダイブに繋げるのが基本の形",
+   "win_condition": "相手ボットへのダイブを繰り返して機能停止させ、他レーンへもロームしてダイブを続ける",
+   "videos": 1,
+   "source_video_ids": [
+    "_FFBqF57kSs"
+   ]
+  },
+  "Mel + Nami|BOT": {
+   "champion": "Mel + Nami",
+   "lane": "BOT",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "ナミへQ＋イグナイトの小トレードでHPの約80%を削れる",
+   "danger": "相方のラカンがUltを持つまでは大きな仕掛けはできない",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "フリーズと小トレードで削り続け、ナミのフラッシュ落ちを起点に仕掛ける",
+   "win_condition": "フリーズと小トレードで削り続け、ナミのフラッシュ落ちを起点に仕掛ける",
+   "videos": 1,
+   "source_video_ids": [
+    "pqQ-tYFFGUU"
+   ]
+  },
+  "Miss Fortune|BOT": {
+   "champion": "Miss Fortune",
+   "lane": "BOT",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "Rengarがカウンターで来てもWでダメージを受け止めながら反転して倒しにいく",
+   "danger": "ZileanがLv6になるとダイブが格段に難しくなる。まずZileanのRを吐かせる必要がある",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "ウェーブを溜めず、速く押してそのままダイブする繰り返しでレーンを崩壊させる",
+   "videos": 1,
+   "source_video_ids": [
+    "GWABTOhgAdY"
+   ]
+  },
+  "Mordekaiser|TOP": {
+   "champion": "Mordekaiser",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画7本）",
+   "trading": "小トレードが入ったらフリーズではなく速く押してダイブの形を作る",
+   "danger": "クラーケンスレイヤーが無い間は、Lv6以降の100→0ダイブは成立しない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "小トレードが入ったらフリーズではなく速く押してダイブの形を作る",
+   "win_condition": "大きくリードしたらレベル差（3〜4レベル差）で誰も止められない状態を作る",
+   "videos": 7,
+   "source_video_ids": [
+    "6iBtXhJIxko",
+    "F1cehxdZZ5M",
+    "Jo7axX-gdfM",
+    "KRbrz0SV6AQ",
+    "MBxCoUXdHuY",
+    "MJzDu-qwwm0",
+    "j42tqQx1QKM"
+   ]
+  },
+  "Nasus|TOP": {
+   "champion": "Nasus",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画17本）",
+   "trading": "タワー下で小トレードをしてからミニオンにQで抜ける",
+   "danger": "Ultがない状態では、育ったオリアナのような相手とは戦わない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "小トレードを1回入れたら、あとはウェーブを最速で押し込んで即ダイブする",
+   "win_condition": "リードが大きいうちに試合を畳む。長引かせない",
+   "videos": 17,
+   "source_video_ids": [
+    "-Albq-rXvMU",
+    "1FZ-M401Amc",
+    "3BCxx36Ld5w",
+    "5AAsHUUJSPY",
+    "5fftfvrVs3A",
+    "5vZhLD4OJ-8",
+    "9Ffp5X0J5nY",
+    "9cJCHIpfOx4",
+    "F0cGjwrZonA",
+    "Fi2JlRdndBs",
+    "FjS1wvUxIg4",
+    "JCpOnPonfsg",
+    "V-1d48Vex5M",
+    "Vn0LcAKkSBM",
+    "ZzrXH28_0xw",
+    "jGLr39rIP-M",
+    "sAm2a9mFoLg"
+   ]
+  },
+  "Neeko|TOP": {
+   "champion": "Neeko",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "レーンでのトレードはほぼ成立しない。タイタニックハイドラ完成後にようやくニーコより強くなる",
+   "danger": "ニーコのWとの相互作用が一方的に不利で、レーンではほとんど何もできないと本人が明言している",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "レーンは耐える前提で、集団戦のフランクとリセット連鎖で勝つ。エンゲージ役の開始を待ってから入る",
+   "videos": 1,
+   "source_video_ids": [
+    "wFOGHQzG_zE"
+   ]
+  },
+  "Nocturne|TOP": {
+   "champion": "Nocturne",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "小トレードで約20%削れていない状態ではタワー下のノクターンは倒し切れない。先に小トレードを入れるのが前提",
+   "danger": "ノクターンはLv6からUltでローテーションし始めるので、その時間帯は警戒",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "このマッチアップは小トレード主体で戦う。ウェーブを素早く押してダイブの形を作る",
+   "win_condition": "バロンはスポーンと同時にフォースしてファイトを誘う。自分が大きく育っている時間帯に勝負する",
+   "videos": 1,
+   "source_video_ids": [
+    "jToiEI3WVrk"
+   ]
+  },
+  "Olaf|TOP": {
+   "champion": "Olaf",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画8本）",
+   "trading": "基本は小トレード→ミニオンへQで抜ける形",
+   "danger": "オラフのレベル1のゴースト＋Q連打。茂みに潜んで狙ってくる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ダイブの前に小トレードやQの跳弾で約5%でもHPを削っておくとダイブが成功する。キャノンウェーブでスロープッシュしてウェーブを…",
+   "win_condition": "有利時はオラフはタワー下でも守れず、サイドで圧をかけ続けられる",
+   "videos": 8,
+   "source_video_ids": [
+    "5JdMRbaYF7c",
+    "T0F0UQcZmKI",
+    "UqCXnkhGVlY",
+    "_VpNMFJT-wo",
+    "cEjBWzjNTUk",
+    "exj-u9J3UWI",
+    "s_lDsY2IqyI",
+    "vgnEpKghG6w"
+   ]
+  },
+  "Orianna|TOP": {
+   "champion": "Orianna",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "フラッシュ＋イグナイトのオールインで序盤に一気に仕留めるのがレンジド相手に刺さる",
+   "danger": "Oriannaはレーンに立てなくなるとミッドへロームして立て直してくる。レベルで追いつかれることもあるのでレーン圧力を維持する",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "リードしたYiはタワー下でもワンショットできるため、敵は5人で寄るしかなくなり、マップ全体の主導権を握れる",
+   "videos": 1,
+   "source_video_ids": [
+    "dbdzJQjmIQI"
+   ]
+  },
+  "Ornn|TOP": {
+   "champion": "Ornn",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画3本）",
+   "trading": "小トレードでオーンのHPを半分まで削れる",
+   "danger": "グレイブスとリサンドラに何度もトップへ来られる。リサンドラのUltはQでかわす対象",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "全キルが自分と味方ジャングルに集まっている試合では、死ぬと一気に試合が戻るので、ウェーブを押し込んでローテーションする動きに切…",
+   "win_condition": "ダイブとローテーションでマップ全体に影響を広げ、フランクからグレイブスらをワンショットし続ける",
+   "videos": 3,
+   "source_video_ids": [
+    "1F31oc_MqW4",
+    "q40XFVulCWM",
+    "vuYcU8lFGyA"
+   ]
+  },
+  "Pantheon|TOP": {
+   "champion": "Pantheon",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画6本）",
+   "trading": "彼のQは自分のQでかわすのが基本。小トレードで彼のHPの30%を削る",
+   "danger": "序盤にレベル3ガンクが実際に来た。トップ側の警戒が要る",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "サイドレーンに居続け、2本目のタワーまで押し切ってからでないとローテーションしない",
+   "win_condition": "相手のEが落ちているタイミングを狙って何度もダイブし、サイドレーンを崩壊させる",
+   "videos": 6,
+   "source_video_ids": [
+    "4BOc5yexqYM",
+    "FQiBIesu3jA",
+    "VsjxWYleJvI",
+    "YEYDGJ3XvXY",
+    "albA0ZSoCp0",
+    "l4hBBmdd7rY"
+   ]
+  },
+  "Poppy|TOP": {
+   "champion": "Poppy",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "タワー下で小トレードしてQでミニオンに抜ける。Qをミニオンに使うと、ポピーが「自分にQした」と誤認してUltを空撃ちすることもある",
+   "danger": "相手のUltが戻っている可能性を常に想定する（この試合ではCDRブーツのゼドのUltが想定より早く戻っていて殺された）",
+   "wave_policy": "プロキシ切替",
+   "wave_policy_text": "ポッピーがプロキシしてファームしようとしたら、次のウェーブのプロキシを止めに行く",
+   "win_condition": "ダイブ中にレベルアップしたら、UltではなくWにポイントを振るとタワーショットを耐えて生き残れることがある",
+   "videos": 1,
+   "source_video_ids": [
+    "AjR2xQUrB8w"
+   ]
+  },
+  "Qiyana|TOP": {
+   "champion": "Qiyana",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "キアナのダメージはWで軽減しながら受け、回復して立て直す",
+   "danger": "Lv6以降はインビジブル＋Ultで一気に別次元の難しさになる（本人曰くThanos級）。ダイブは非常に困難",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "ダイブしにくい相手に無理にダイブを強要する必要はない。ウェーブを押してレーン間を数秒で移動し、他レーンを奇襲ダイブしてマップ全体に影響する「ス…",
+   "videos": 1,
+   "source_video_ids": [
+    "trklo0AwBxE"
+   ]
+  },
+  "Quinn|TOP": {
+   "champion": "Quinn",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "クインのEを使わせるまでQを温存する（Eが無いタイミングで仕掛ける）",
+   "danger": "クインのQ（ブラインド）を食らったら下がるしかない",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ダイブの前はウェーブをスロープッシュして、クインが失うファームを最大化する",
+   "win_condition": "ジャングラーが来ていない時間帯のクインはタワー下でも基本的に死ぬ、という圧力をかけ続ける",
+   "videos": 1,
+   "source_video_ids": [
+    "ZBnHUzW78ls"
+   ]
+  },
+  "Renekton|TOP": {
+   "champion": "Renekton",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画9本）",
+   "trading": "Qで入って小トレードし、ミニオン側へカイトして離脱する型を繰り返す",
+   "danger": "レクサイのLv3ガンクに注意。TOPサイドにいる間は無理に踏み込まない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "Lv2を相手より先に取る意識で攻め、フラッシュを吐かせたらウェーブを押してダイブを狙う",
+   "win_condition": "10分でTOPの1stタワーを破壊するほどのリードを作る",
+   "videos": 9,
+   "source_video_ids": [
+    "BiJ2ipHNePI",
+    "JOT-x7lXKpg",
+    "N4MybgXMw08",
+    "Pfw28Xr_6Uc",
+    "cvs8o9NRb5Y",
+    "ngb_OwS9yew",
+    "onh7JGENVuw",
+    "oqhpNIf501s",
+    "xQsJ2b9HH20"
+   ]
+  },
+  "Riven|TOP": {
+   "champion": "Riven",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画7本）",
+   "trading": "小トレードで相手HPの約20%を削るのを繰り返す",
+   "danger": "Lv6で100→0されるバーストがある",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを一番近いタワーまで押し切ってからローテーションすると、相手はタワー防衛を強いられ、数的有利で戦える。これがTOPから…",
+   "win_condition": "ダイブを繰り返し、相手TOPにカウンタープレイを無くさせる",
+   "videos": 7,
+   "source_video_ids": [
+    "DpQNl4942y8",
+    "LtWgvT3Y7Hk",
+    "R58Fc0B_H_M",
+    "TJV_fKfohwo",
+    "jwpZefCR0dE",
+    "xGNtQqTtAlY",
+    "zoMOHSbcwSg"
+   ]
+  },
+  "Rumble|TOP": {
+   "champion": "Rumble",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画9本）",
+   "trading": "オート→W→オートの小トレードでランブルのHPを60%削れる",
+   "danger": "ランブルがウルトでウェーブを処理するとダイブできない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "小トレード後は相手がダイブ可能な体力になるので、ウェーブを押し込んでダイブする",
+   "win_condition": "イヴリンと合わせてランブルへダイブを繰り返す",
+   "videos": 9,
+   "source_video_ids": [
+    "3_bq_k-hutc",
+    "6DRioxfJIM0",
+    "NY5hE8BPuDE",
+    "Sr4m6YJryEU",
+    "YrOXLqh6ax8",
+    "ZCBNVg0_Ktg",
+    "fEuCSdphTPQ",
+    "jI23oAdzjfg",
+    "oGFu1O1OJkI"
+   ]
+  },
+  "Ryze|TOP": {
+   "champion": "Ryze",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画2本）",
+   "trading": "小トレードでHPの半分を無料で削る",
+   "danger": "ジリアンのUltはリセットを止めるため厄介",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "サイドレーンでタワーを取り続ける（ヘラルドで2本）",
+   "videos": 2,
+   "source_video_ids": [
+    "IKHwR4HKT7E",
+    "MMQb4vg0PfM"
+   ]
+  },
+  "Sejuani|TOP": {
+   "champion": "Sejuani",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "タワー下で小トレードをし、ミニオンへQで抜ける型を繰り返す",
+   "danger": "セジュアニはパッシブでアーマーが非常に高く、アイテムが少なくても異常に硬い",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "サイドレーンをTier2まで押し切ってからMIDへローテーションし、集団戦を5v4にするのが基本の型",
+   "win_condition": "1v1でダイブできる相手ならTier2でダイブする判断も取る",
+   "videos": 1,
+   "source_video_ids": [
+    "ioNMT6sRpUw"
+   ]
+  },
+  "Sett|TOP": {
+   "champion": "Sett",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画12本）",
+   "trading": "ダイブに入る前には必ず小トレードで先に削っておく",
+   "danger": "敵のジリアンのUltはリセットを止めてくる。この試合最大の集団戦の障害",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "スロープッシュでセトをレーンに縛り、歩み寄ったところをトレードで削る",
+   "win_condition": "タリクがいない側でダイブし、タワーとインヒビターを取り切る",
+   "videos": 12,
+   "source_video_ids": [
+    "4h_tAWAV_oU",
+    "HsGmH8NjcjY",
+    "KjNlmuc8Gkk",
+    "PL7wEyEoNqU",
+    "S0Q3hceSU5I",
+    "VMEL1gRUqU8",
+    "V_0oJN4Y5Qk",
+    "WUwIOhXf6qU",
+    "XTzIce48BHw",
+    "dQPnuxIVDkk",
+    "idxzVBa8QuY",
+    "kc99vIvJz4s"
+   ]
+  },
+  "Shaco|TOP": {
+   "champion": "Shaco",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "タイタニックハイドラ完成後はシャコへの圧が格段に強くなる",
+   "danger": "ビエゴはリセットを1つ取るとそのまま試合をキャリーできるので警戒が必要",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "Tier2まで押し切ってからマップをローテーションする",
+   "win_condition": "Tier2まで押し切ってからマップをローテーションする",
+   "videos": 1,
+   "source_video_ids": [
+    "jil1_y6u_gc"
+   ]
+  },
+  "Shen|TOP": {
+   "champion": "Shen",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画10本）",
+   "trading": "小トレードでも大きなHP交換になる",
+   "danger": "シェンにUltがあり自分にUltが無い状態で入ると死ぬ可能性が高い",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んでシェンへのダイブを試みる",
+   "win_condition": "ウェーブを押し込んでシェンへのダイブを試みる",
+   "videos": 10,
+   "source_video_ids": [
+    "17YqheYfpRk",
+    "8MRbIbkQ2LY",
+    "AO6lPrOjJEo",
+    "GfREKS09mzI",
+    "JAKX6w9PKq0",
+    "KMCEO16Tyq0",
+    "gu0_wBrsjCQ",
+    "oyiCQ2YyuGs",
+    "xSHDUjb4TlM",
+    "yjlAxzJxzdk"
+   ]
+  },
+  "Shyvana|TOP": {
+   "champion": "Shyvana",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画1本）",
+   "trading": "Qの跳弾でシヴァーナを巻き込む小トレードで少しずつ削る",
+   "danger": "Lv6でUlt（フィア＋耐久アップ）を得るとダイブが格段に難しくなるため、Ult取得の直前でも先にダイブを決める",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "相手がイグナイト持ちでTPで戻れないなら、もう1ウェーブも貪欲に押し込んでキャノンごと落とさせる",
+   "win_condition": "シヴァーナがTOPに戻ってくるたびにダイブを繰り返してゲームから消す（これがイーTOP対策として相手が他レーンへローテーションする理由）",
+   "videos": 1,
+   "source_video_ids": [
+    "bkLzgejjM60"
+   ]
+  },
+  "Singed|TOP": {
+   "champion": "Singed",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画3本）",
+   "trading": "小トレード→ミニオンへQアウトを繰り返し、タワーに触れられずに削り続ける",
+   "danger": "シンドラのUltダメージはQで回避できるが、タイミングを誤ると死ぬ",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押してローテーション（プッシュ→ローテーション）を繰り返すと、敵チームはゲームができなくなる",
+   "win_condition": "タワーをタンクし続けられるので、タワー下の敵にもカウンタープレイがない",
+   "videos": 3,
+   "source_video_ids": [
+    "35X0SiGoISY",
+    "m4l_aI0ze_k",
+    "qoFRm6-wLTw"
+   ]
+  },
+  "Sion|TOP": {
+   "champion": "Sion",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画13本）",
+   "trading": "ダブルストライクを溜めてから小トレード",
+   "danger": "レベル6以降のサイオンはダイブが非常に難しい",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "序盤はウェーブを押し込んで優先権（プライオ）を取る",
+   "win_condition": "タワーを折らずに残し、ダイブを繰り返せる状態を維持する",
+   "videos": 13,
+   "source_video_ids": [
+    "3QrX3g9gvWs",
+    "8_YEMESnKXw",
+    "ANHwksYatso",
+    "I-w7L6HNbhI",
+    "Q5yocBK_Aek",
+    "TU6gnxdDAUM",
+    "TdeXkjS05bk",
+    "WSwofs4JWsI",
+    "_5OUBaWp32Q",
+    "aIj96xM75QA",
+    "l5tajYbiqOs",
+    "ok0Jsc8k5A0",
+    "sX3uodGXj04"
+   ]
+  },
+  "Smolder|TOP": {
+   "champion": "Smolder",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画2本）",
+   "trading": "小トレード（Q＋AA＋W＋AA）だけで大ダメージが出る",
+   "danger": "スモルダーのUltはW（瞑想）で大幅に軽減できる（50ダメージ程度まで落ちる）",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを素早く押してダイブの形を作る",
+   "win_condition": "誰もマッチできない状況になったら、全てのタワーを強引に取りに行く",
+   "videos": 2,
+   "source_video_ids": [
+    "JFj-nLKsmzw",
+    "rQbKJggcFxI"
+   ]
+  },
+  "Swain|TOP": {
+   "champion": "Swain",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画3本）",
+   "trading": "小トレード→ダイブの繰り返し",
+   "danger": "スウェインがレベル6になるとダイブは少し難しくなる。ただしイグナイトがあればまだ可能",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ビハインドしたらレーンに居座らず、ウェーブを押し込んでローテーションに切り替える",
+   "win_condition": "全タワーにプレートがあるため、タワーを折るたびに大量のゴールドが入る",
+   "videos": 3,
+   "source_video_ids": [
+    "8oN2qO3yDFU",
+    "ITcuI2MCSf4",
+    "ZAXFqDl-XPU"
+   ]
+  },
+  "Sylas|TOP": {
+   "champion": "Sylas",
+   "lane": "TOP",
+   "difficulty": "本人の評価あり（動画参照）（動画1本）",
+   "trading": "Q＋AA数発の小トレードだけでサイラスのHPを60%前後削れる。ミニオンのダメージも重なるので、ウェーブ側で交換する",
+   "danger": "サイラスはUltを奪う：マルファイトUltを奪われるとガンク合わせが崩れ、イーのUltを奪われると逃走・反撃される",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "マルファイトUltが無い時は無理をせず、サイドでTier2まで圧をかけて敵（サイラスかシンドラ）を戻らせる",
+   "videos": 1,
+   "source_video_ids": [
+    "uF4hGvc522w"
+   ]
+  },
+  "Tahm Kench|TOP": {
+   "champion": "Tahm Kench",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画7本）",
+   "trading": "Ultを使ってでも小トレードを取り、次のローテーションでダイブに繋げる",
+   "danger": "Lv6以降タムはいつでもワンショット可能。常に意識する",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "リードしたらウェーブを押し込んで敵JGキャンプを奪い、敵ジャングラーを遅らせる",
+   "win_condition": "TOPの1塔・2塔を取ったらBOTサイドへ移り、BOTのタワーも順に折る",
+   "videos": 7,
+   "source_video_ids": [
+    "0pwYHy8wqls",
+    "2ka7hb3cIvo",
+    "KVDiI4vIDtE",
+    "KqheTMplGXo",
+    "a74WWzyCZvQ",
+    "faKsvLrEX-k",
+    "jaqjs3cQQeA"
+   ]
+  },
+  "Teemo|TOP": {
+   "champion": "Teemo",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画8本）",
+   "trading": "小トレードで相手のHPを7割前後削ったら、次のQでダイブして仕留める",
+   "danger": "リサンドラのUltは視界がない状態で歩くと即死する。姿を確認する前に前へ出ない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを少しプッシュしてダブルストライクを溜め、小さなトレードを狙う",
+   "win_condition": "有利を安定させて小トレードを反復し、ダイブで殺し続ける",
+   "videos": 8,
+   "source_video_ids": [
+    "1B1UzgFd2Bs",
+    "JptzsHFlny0",
+    "K71UyDLRZ0E",
+    "LZn4_Bdf6JQ",
+    "N5JwfmTj5sA",
+    "Pryv0K_kN3M",
+    "ZVLmW5gTfYA",
+    "xfcCmrfg4kM"
+   ]
+  },
+  "Tristana|TOP": {
+   "champion": "Tristana",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "タワー下で小トレード→Qでミニオンへ抜ける型を繰り返し、2ローテーション目でダイブする",
+   "danger": "大きく勝っている相手でも終盤のAP系敵（アフィリオス等）の火力を侮らない",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "ハルブレイカーがあるので、10秒放置されるだけでタワーが落ちる圧を常にかける",
+   "videos": 1,
+   "source_video_ids": [
+    "SyOAdrgDmP0"
+   ]
+  },
+  "Trundle|TOP": {
+   "champion": "Trundle",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画7本）",
+   "trading": "ダブルストライクを溜めてから仕掛け、Qの跳ね返りでも削る。小トレード→Qでミニオンへ離脱が基本形",
+   "danger": "Lv6のトランドルは本当に強い。0-5や0-10でもワンショットされる",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んでテンポを取り、レーンに張り付かずローテーションに移る",
+   "win_condition": "マップを見て、守備のいないタワーを無料で取る",
+   "videos": 7,
+   "source_video_ids": [
+    "24n0hJv8dZA",
+    "33yFMcHn9h4",
+    "50jZxgwYWdU",
+    "9dTQVdat3fk",
+    "SWpJPvdcwF4",
+    "YDqSMmcZBN4",
+    "hunYnBSXFyE"
+   ]
+  },
+  "Tryndamere|TOP": {
+   "champion": "Tryndamere",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画6本）",
+   "trading": "小トレードを繰り返してダイブ圏内まで削る",
+   "danger": "相手がUltを使った瞬間から約2分がダイブ・プレーの窓。その間に必ず仕掛ける",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "自軍ジャングルがトップサイドにいるときはウェーブをフリーズさせる。ガンクの脅威がなく、相手は前に出ざるを得ない",
+   "win_condition": "Rのクールダウン差がある間は繰り返しダイブする",
+   "videos": 6,
+   "source_video_ids": [
+    "AGBGVEwBcwM",
+    "ELoFNnNO-pI",
+    "FFV0Z8Bo8pY",
+    "KhWJVGDFyHM",
+    "kohBVLa8p0c",
+    "stZQcJHjqmA"
+   ]
+  },
+  "Twitch|BOT": {
+   "champion": "Twitch",
+   "lane": "BOT",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "小トレードでトゥイッチのHPを50%削ってから仕掛けるのが基本",
+   "danger": "Ultがない場面でシェンとトゥイッチに捕まると死ぬ。本人も「Ultが必要だった」と認めている",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "クエストのゴールド加速で先に3〜4アイテムに到達し、タワーと集団戦を力で押し切る",
+   "win_condition": "クエストのゴールド加速で先に3〜4アイテムに到達し、タワーと集団戦を力で押し切る",
+   "videos": 1,
+   "source_video_ids": [
+    "ImavTpEHbac"
+   ]
+  },
+  "Udyr|TOP": {
+   "champion": "Udyr",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画2本）",
+   "trading": "タワーショットの最後はWで受ける",
+   "danger": "トゥイッチ＋ルルのコンボ、ルルのRは待ってから入る必要がある",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "ウェーブを薄くしてフリーズし、ウディアにミニオンを落とさせる。セーフにプレイされる分には自分がアウトスケールするので構わない",
+   "win_condition": "フルビルド＋ハルブレイカーでタワーを溶かして試合を終わらせる",
+   "videos": 2,
+   "source_video_ids": [
+    "3R35rjKNPwc",
+    "jkjkNIl5vM4"
+   ]
+  },
+  "Urgot|TOP": {
+   "champion": "Urgot",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画6本）",
+   "trading": "Eを躱すようにカイトしながら小トレードを重ねる",
+   "danger": "ニダリーのLv3ガンクに警戒する",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "小トレードを繰り返し、ウェーブを押し込んで味方JGヴィエゴと合わせたダイブを狙う",
+   "win_condition": "アンベッサが別のサイドに現れた瞬間にアーゴットへダイブする",
+   "videos": 6,
+   "source_video_ids": [
+    "OxfFqJuG1B0",
+    "ZFIFWBrVlwU",
+    "hDbOZzh-ujg",
+    "hUEnELfU5UU",
+    "n937Y1qEVVM",
+    "onM8XRnunwc"
+   ]
+  },
+  "Varus|TOP": {
+   "champion": "Varus",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画2本）",
+   "trading": "タイタニックハイドラ完成後はほぼワンショット可能。ウルトを即打ちして小トレードするだけでHPの70%を削れる",
+   "danger": "ヴァルスのウルトが戻っているタイミングでのダイブは危険",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "序盤を耐えて1stアイテムを完成させ、そこからレーンを押し切ってサイドの圧力で試合を動かす",
+   "win_condition": "集団戦ではこのビルドの受けの硬さで敵のスキルを全て受け切る",
+   "videos": 2,
+   "source_video_ids": [
+    "Agd7wxAOQVg",
+    "dgt-sNG2FLU"
+   ]
+  },
+  "Vayne|TOP": {
+   "champion": "Vayne",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画11本）",
+   "trading": "小トレードでヴェインに「リコールしないと死ぬ」状態を押し付け続ける",
+   "danger": "ヴェインがレベル6でRを覚えると一気に倒しにくくなる",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "Tier3まで押し込んでからフランクを狙う",
+   "win_condition": "Tier2タワーはキル2回分のゴールド価値がある",
+   "videos": 11,
+   "source_video_ids": [
+    "8MeJEWd2CdY",
+    "9EC1sg86e9g",
+    "J_lDy7CK2xw",
+    "R9JsNH6BqaU",
+    "VBsskKmB-KQ",
+    "Y55HB-wYis0",
+    "bUZWDK71_o0",
+    "h_jNIUZ--1M",
+    "iYcRN6T7B6Q",
+    "s2msqcaOQGI",
+    "sJ5P9hHDXkA"
+   ]
+  },
+  "Viego|JG": {
+   "champion": "Viego",
+   "lane": "JG",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "ヴィエゴのWはカイトして避け、逆に彼のWに自分のQを合わせてキルを取る",
+   "danger": "トゥイッチのローテーションは視界外から現れるので警戒。実際に不意を突かれて死にかけた",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "例外はクラウドドレイクだけ（移動速度が上がるので欲しい）",
+   "videos": 1,
+   "source_video_ids": [
+    "8KToqvRYl_E"
+   ]
+  },
+  "Vladimir|TOP": {
+   "champion": "Vladimir",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画3本）",
+   "trading": "タワー下小トレードでWを吐かせ、ウェーブを押してそのままダイブするのが鉄板パターン",
+   "danger": "レベルが上がるほどマッチアップはきつくなる（回復でこちらのダメージを戻され続ける）",
+   "wave_policy": "プル／フリーズ",
+   "wave_policy_text": "チーム全体が負けているときはフリーズせず、できる限りアグレッシブにプレイする",
+   "win_condition": "Tier1だけでなくTier2下でもダイブを繰り返し、6レベル差を付ける",
+   "videos": 3,
+   "source_video_ids": [
+    "3DmNnSNB5-I",
+    "hhqtedYvrlw",
+    "j3cL6d7ltSs"
+   ]
+  },
+  "Volibear|TOP": {
+   "champion": "Volibear",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画3本）",
+   "trading": "小トレードで約70%削ってから押し込んでダイブする流れを繰り返す",
+   "danger": "パッシブを溜めたボリベアと、Lv2先行を許したボリベアは序盤の最大の脅威",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "相手のHPが50%を切ったら即ウェーブを押し込んでダイブする",
+   "win_condition": "レーンで勝ったらボットへローテーションしてダイブし、圧をマップ全体に広げる",
+   "videos": 3,
+   "source_video_ids": [
+    "C0NnhhYqkDw",
+    "ph6CP1GJFu4",
+    "r8Sf6ecLOhI"
+   ]
+  },
+  "Warwick|TOP": {
+   "champion": "Warwick",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画5本）",
+   "trading": "序盤は小トレードの繰り返しで削り、ダイブのタイミングをうかがう",
+   "danger": "ワーウィックのUltが無いタイミングは味方全員の狙い目になるので、チームに知らせる",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "基本は短いトレードだけ。長期戦にするとワーウィックの回復と火力で押し切られる",
+   "win_condition": "デスダンス完成後は目についた相手を次々にダイブしていく",
+   "videos": 5,
+   "source_video_ids": [
+    "3878W-4SMJw",
+    "GA60Fo5Etko",
+    "MXnsL151q_0",
+    "R0tH8Fw66VE",
+    "n8ivWlFH4tA"
+   ]
+  },
+  "Wukong|TOP": {
+   "champion": "Wukong",
+   "lane": "TOP",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "ウーコンにWを使わせた瞬間がキルのタイミング。Wが無い間は有効な反撃手段がない",
+   "danger": "本人自身もウーコンのUlt火力を過小評価して1回死んだと反省している",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "常に数的有利を作る。マップの片側に人数を寄せ（オーバーロード）、味方が敵の時間を稼いでいる間にサイドのタワーを取り切る",
+   "videos": 1,
+   "source_video_ids": [
+    "859FWNG8N38"
+   ]
+  },
+  "Xerath|MID": {
+   "champion": "Xerath",
+   "lane": "MID",
+   "difficulty": "難しい寄り（本人の評価）（動画1本）",
+   "trading": "ダブルストライクを溜めて近づき、AA→W→AAの小トレードで体力の半分を削れる",
+   "danger": "低体力のままゼラスのウルト圏内に残らない",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを押し続けて、ゼラスにタワー下でファームを落とさせる",
+   "win_condition": "王剣完成後はゼラスをクールダウン毎にダイブできる（この試合では5〜6回ダイブした）",
+   "videos": 1,
+   "source_video_ids": [
+    "ACjiQ0UiBio"
+   ]
+  },
+  "Xin Zhao|TOP": {
+   "champion": "Xin Zhao",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画4本）",
+   "trading": "相手のWを吐かせ、切れたタイミングでQを合わせて小トレードする",
+   "danger": "シン・ジャオのUltと味方のカサスのUltを合わせられると、ダイブ後でも死ぬことがある",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ローテーションする前にサイドレーンをTier2手前のブッシュまで押し切っておき、ミニオンを取りこぼさない",
+   "win_condition": "タワー間でゾーニングして相手にレーンをさせない",
+   "videos": 4,
+   "source_video_ids": [
+    "CBG1YcMDE5s",
+    "XpyxTweHWi0",
+    "bgc3-0yfBYQ",
+    "j88kgbcpBUk"
+   ]
+  },
+  "Yasuo|MID": {
+   "champion": "Yasuo",
+   "lane": "MID",
+   "difficulty": "簡単寄り（本人の評価）（動画2本）",
+   "trading": "Qで飛び込みAA→W（オートリセット）→AAの小トレードを繰り返し、ヤスオのQをカイトして当たらないように離れる",
+   "danger": "LeonaやDianaのCCチェーンに捕まると死ぬ。実際に複数人のウルトとフラッシュを使わせた上で死んだ場面がある",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "Kai'Saなどボットレーンへのダイブを繰り返し、味方を育てながらマップを制圧する",
+   "videos": 2,
+   "source_video_ids": [
+    "2qPTeK0295w",
+    "LbpEKhaBefI"
+   ]
+  },
+  "Yasuo|TOP": {
+   "champion": "Yasuo",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画9本）",
+   "trading": "小トレード（Q→オート）で相手のHPを半分削ってからダイブのタイミングを計る",
+   "danger": "ライズのUltダメージはWで受けないと死ぬ場面がある",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブをすぐ押し切らず、大きく溜めてから押し込んで相手のロスを最大化する",
+   "win_condition": "ダイブ可能ラインは相手のHPが約95%以下",
+   "videos": 9,
+   "source_video_ids": [
+    "0D8UDZTTHOY",
+    "5Z_WTX0c-D0",
+    "8TgQUSA-T8s",
+    "BmFedY6tyIc",
+    "EbwhSxcUJFQ",
+    "JWW7vbo_DgI",
+    "TH0unFrpbbc",
+    "YNftHfV_XlA",
+    "b4joqAz0V-8"
+   ]
+  },
+  "Yone|TOP": {
+   "champion": "Yone",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画8本）",
+   "trading": "小トレード1回でヨネのHPの約60%を削れる",
+   "danger": "レベル1のヨネだけは本当に負けるので無理をしない",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んでLv6になったら即ダイブを狙う（エリスとのダイブコンボが強力）",
+   "win_condition": "タワーの間での1v2も可能になるほど有利が広がる",
+   "videos": 8,
+   "source_video_ids": [
+    "6--Q_qxN9aI",
+    "6vneeimhcOI",
+    "QrF7cr8sAns",
+    "V6Gd0iaY5mg",
+    "ci9eRgXUWCQ",
+    "jE7Gh6aR9xs",
+    "mFMoF-1vhHM",
+    "xlRru1QjS6U"
+   ]
+  },
+  "Yorick|TOP": {
+   "champion": "Yorick",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画9本）",
+   "trading": "基本型は小トレード（AA2発）→ミニオンへQで抜ける",
+   "danger": "Lv6以降のヨリックは大幅に難化する。序盤で潰し切るのが前提",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "サイドレーンを押し込んでから、ダイブするかローテーションするかを状況で選ぶ",
+   "win_condition": "T2タワーは700ゴールド＝キル2個分以上の価値がある",
+   "videos": 9,
+   "source_video_ids": [
+    "1M6d-dr16ys",
+    "8cPnEK0VVeE",
+    "GAm5fOoGItA",
+    "LNgI1bt4m1o",
+    "SzxeDzqTqwU",
+    "TBgd1nILZ7g",
+    "_XEY7lZmXoU",
+    "lkEh2QDkEG4",
+    "xwqSQnJi_h0"
+   ]
+  },
+  "Zaahen|TOP": {
+   "champion": "Zaahen",
+   "lane": "TOP",
+   "difficulty": "評価が分かれる（動画20本）",
+   "trading": "小トレードで70%近いHPを削る動きを繰り返す",
+   "danger": "敵JGエコーのLv2ギャンクに注意する",
+   "wave_policy": "プッシュ（プロキシ切替あり）",
+   "wave_policy_text": "ウェーブを押し込んで他レーンへのローテーションを繰り返す",
+   "win_condition": "サイドで圧をかけ続け、タワーとインヒビターを取る",
+   "videos": 20,
+   "source_video_ids": [
+    "4zi67F-7dmI",
+    "8vxCyULrH_I",
+    "CQnTtF8Fxhc",
+    "E8NnGfJ151o",
+    "FBletGDRIZk",
+    "PlYAvs6YfTA",
+    "R0BPd3Pwjos",
+    "S9U3fO2UG9M",
+    "VpOpTgy_aj4",
+    "W9_JjeOpKQM",
+    "ZEcG8kLdYII",
+    "_6q_pOR8WjI",
+    "_txxKtnNUPY",
+    "fA3bcKlEM2I",
+    "i0cYaofq3eE",
+    "iMD_Z7vFhOM",
+    "kzMMi7QQxHA",
+    "ms4vG5nN9ks",
+    "oxlt2FzhJHM",
+    "uWMrryHr1zI"
+   ]
+  },
+  "Zac|TOP": {
+   "champion": "Zac",
+   "lane": "TOP",
+   "difficulty": "本人の難易度評価なし（動画1本）",
+   "trading": "小トレードで相手のHPの半分を取ることを狙う",
+   "danger": "ジリアンが誰かにウルトを使った瞬間、ジリアン自身が無防備になるので、フラッシュで即座に落としに行く",
+   "wave_policy": "プッシュ",
+   "wave_policy_text": "ウェーブを速く押し切らず、もう1ウェーブ重ねてからダイブを狙う",
+   "win_condition": "ウェーブを重ねて何度もダイブし、ザックにゲームをさせない",
+   "videos": 1,
+   "source_video_ids": [
+    "JAvMdmneOsA"
+   ]
+  },
+  "Zed|TOP": {
+   "champion": "Zed",
+   "lane": "TOP",
+   "difficulty": "簡単寄り（本人の評価）（動画2本）",
+   "trading": "ダイブ時にゼドのUltを誘うため、小トレードを入れてミニオンへQアウトする動きを見せる",
+   "danger": "ゼドのUltのクールダウンを読み違えると相討ちになる。ゼドがイオニアブーツを買うとUltの回転が速くなる",
+   "wave_policy": "KBに明記なし",
+   "wave_policy_text": null,
+   "win_condition": "Ultのクールダウン差のタイマーでダイブを繰り返す",
+   "videos": 2,
+   "source_video_ids": [
+    "YIjYDKxsm0o",
+    "uSQY9s07-ew"
+   ]
+  }
+ }
+}

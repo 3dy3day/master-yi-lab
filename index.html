@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Yi Matchup Lab — 試合前に、対面の答えを10秒で</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Master Yi Matchup Lab</h1>
+  <p class="tagline">相手を選ぶだけ。トレードの仕方・警戒点・勝ち筋が、カード1枚で分かります。</p>
+  <p class="scope">これは<strong>試合前専用</strong>のツールです。試合中のオーバーレイ、タイマー、リアルタイム補助は入れていません。</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="相手を探す">
+    <input id="search" type="search" placeholder="相手チャンピオン名で検索（例: Darius）" autocomplete="off">
+    <div class="lanes" role="group" aria-label="レーン">
+      <button data-lane="ALL" class="lane active">全部</button>
+      <button data-lane="TOP" class="lane">TOP</button>
+      <button data-lane="MID" class="lane">MID</button>
+      <button data-lane="JG" class="lane">JG</button>
+      <button data-lane="BOT" class="lane">BOT</button>
+    </div>
+    <p id="count" class="count"></p>
+  </section>
+
+  <section class="layout">
+    <div id="grid" class="grid" aria-label="対面一覧"></div>
+    <article id="detail" class="detail" aria-live="polite"></article>
+  </section>
+</main>
+
+<footer>
+  <p>データ出典: Master Yi KB v1.7 — MonsterSSSLab の動画505本分のノート（9,916ポイント）から生成。対面データは試合開始前に分かる静的情報のみで構成しています。</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

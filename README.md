@@ -30,6 +30,11 @@ Choose a lane and an opponent champion, and the app shows one card with:
   knowledge base: Alpha Strike aggro drops and repositioning, Meditate
   resets and damage reduction, Hydra reset combos, Double Strike trading,
   and more.
+- **Bilingual** — an EN / 日本語 switch in the header localises the whole
+  app: card text, bullet points, official ability names and descriptions,
+  techniques and UI. The Japanese card text is the knowledge base's
+  original wording, cleaned under the same editorial rules as the
+  English edition.
 
 Champion portraits and ability icons are shown in the pickers and cards.
 Search and lane filters keep it to three interactions: type, tap a lane, tap a card.

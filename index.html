@@ -14,6 +14,12 @@
 </header>
 
 <main>
+  <div class="modes" role="group" aria-label="表示モード">
+    <button id="mode-single" class="mode active">1対面</button>
+    <button id="mode-draft" class="mode">ドラフト</button>
+  </div>
+
+  <div id="single-view">
   <section class="controls" aria-label="相手を探す">
     <input id="search" type="search" placeholder="相手チャンピオン名で検索（例: Darius）" autocomplete="off">
     <div class="lanes" role="group" aria-label="レーン">
@@ -29,6 +35,14 @@
   <section class="layout">
     <div id="grid" class="grid" aria-label="対面一覧"></div>
     <article id="detail" class="detail" aria-live="polite"></article>
+  </section>
+  </div>
+
+  <section id="draft-view" hidden aria-label="ドラフト表示">
+    <p class="draft-intro">敵チームの5人をレーンごとに選ぶと、対面の要点が一画面にまとまります。データがない組み合わせは「データなし」と正直に出ます。</p>
+    <div id="draft-summary" class="draft-summary" aria-live="polite"></div>
+    <div id="draft-slots" class="draft-slots"></div>
+    <div id="draft-results" class="draft-results"></div>
   </section>
 </main>
 

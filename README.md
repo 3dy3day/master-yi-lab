@@ -18,6 +18,13 @@ Choose a lane and an opponent champion, and the app shows one card with:
 
 Search and lane filters keep it to three interactions: type, tap a lane, tap a card.
 
+A **Draft view** (the 「ドラフト」 toggle at the top) covers the whole enemy
+team: pick the five enemy champions by lane (TOP / JG / MID / BOT / SUP) and
+get a one-screen summary — the hardest matchup among your picks, how many of
+the five have data, and a compact card per pick with the trade pattern and
+win condition in one line each. Picks with no matchup data say so plainly
+(データなし) instead of guessing.
+
 ## Scope: pre-game only, by design
 
 This is **not** an in-game overlay. It contains only static information that is
@@ -68,7 +75,6 @@ the repository is public under the MIT License as required by the hackathon.
 ## Roadmap
 
 - English translation of matchup text
-- Draft view: enter both team compositions, get all five matchup cards at once
 - Source-video links per matchup (IDs are already in the data)
 
 ## Acknowledgements

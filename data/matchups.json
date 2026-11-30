@@ -31,7 +31,8 @@
     "v2ccUBlmKF8",
     "vp-Mg-PhZTI",
     "xyO_2eCBoLc"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Akali|TOP": {
    "champion": "Akali",
@@ -49,7 +50,8 @@
     "jV_i3YlcZLs",
     "vL7tNdD1x4U",
     "xD1pEH-2Ct0"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Ambessa|TOP": {
    "champion": "Ambessa",
@@ -67,7 +69,8 @@
     "U2PmiwjinlM",
     "yqONqMU0CDE",
     "zEBEYSu2Wy8"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Ashe|BOT": {
    "champion": "Ashe",
@@ -81,7 +84,8 @@
    "videos": 1,
    "source_video_ids": [
     "R0JmJthkK1g"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Blitzcrank|TOP": {
    "champion": "Blitzcrank",
@@ -95,7 +99,8 @@
    "videos": 1,
    "source_video_ids": [
     "iw04azBM928"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Brand|BOT": {
    "champion": "Brand",
@@ -109,7 +114,8 @@
    "videos": 1,
    "source_video_ids": [
     "wVp9_bwkBVA"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Briar|TOP": {
    "champion": "Briar",
@@ -123,7 +129,8 @@
    "videos": 1,
    "source_video_ids": [
     "13PxJWf_qKM"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Caitlyn|TOP": {
    "champion": "Caitlyn",
@@ -137,7 +144,8 @@
    "videos": 1,
    "source_video_ids": [
     "olTYTu0inlc"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Camille|TOP": {
    "champion": "Camille",
@@ -158,7 +166,8 @@
     "OObeLqvq3ME",
     "aDRuD5X_6pM",
     "ykH4CokRvKU"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Cassiopeia|TOP": {
    "champion": "Cassiopeia",
@@ -172,7 +181,8 @@
    "videos": 1,
    "source_video_ids": [
     "6-0dBmJD4GU"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Cho'Gath|TOP": {
    "champion": "Cho'Gath",
@@ -196,7 +206,8 @@
     "r-tfOE0YapQ",
     "uEbuogiNAs8",
     "uYv6aFIEdFA"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Darius|TOP": {
    "champion": "Darius",
@@ -225,7 +236,8 @@
     "opWObnPeQI4",
     "qJsQt7Oep1c",
     "toJf48Vp7so"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Diana|TOP": {
    "champion": "Diana",
@@ -239,7 +251,8 @@
    "videos": 1,
    "source_video_ids": [
     "Bb7tYIHP7-Y"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Dr. Mundo|TOP": {
    "champion": "Dr. Mundo",
@@ -266,7 +279,8 @@
     "zMGqL0YzVNM",
     "zg4nuBbDIRk",
     "zyAAUN-ookA"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Draven|TOP": {
    "champion": "Draven",
@@ -280,7 +294,8 @@
    "videos": 1,
    "source_video_ids": [
     "avgDnfhM9dg"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Ekko|TOP": {
    "champion": "Ekko",
@@ -294,7 +309,8 @@
    "videos": 1,
    "source_video_ids": [
     "daX5xf74ujs"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Fiora|TOP": {
    "champion": "Fiora",
@@ -324,7 +340,8 @@
     "ogwwTgjflig",
     "p4xAr7pW5zM",
     "peJ3ob2WsdI"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Gangplank|TOP": {
    "champion": "Gangplank",
@@ -347,7 +364,8 @@
     "jZMzvn9627M",
     "qMh3kw9PCCw",
     "ySki_rhoblo"
-   ]
+   ],
+   "rating": "Easy"
   },
   "Garen|TOP": {
    "champion": "Garen",
@@ -375,7 +393,8 @@
     "kCNV-YGB2Jk",
     "qfCTlwoZz0I",
     "tHNRn-W1svg"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Gnar|TOP": {
    "champion": "Gnar",
@@ -395,7 +414,8 @@
     "tnEQtMudENs",
     "wB00m4S6VZY",
     "xaKgBD_6SRc"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Gragas|TOP": {
    "champion": "Gragas",
@@ -411,7 +431,8 @@
     "87XtJEhjp_k",
     "TueJCk25syo",
     "yJM-OfLaLvw"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Gwen|TOP": {
    "champion": "Gwen",
@@ -430,7 +451,8 @@
     "ZKCmhd-rj30",
     "ew6ByGbuA0U",
     "rz3Wa76ToOs"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Heimerdinger|TOP": {
    "champion": "Heimerdinger",
@@ -444,7 +466,8 @@
    "videos": 1,
    "source_video_ids": [
     "SN-ijERXyAA"
-   ]
+   ],
+   "rating": "Easy"
   },
   "Illaoi|TOP": {
    "champion": "Illaoi",
@@ -460,7 +483,8 @@
     "3TcqYnpzpjs",
     "EkNpdm3Oebc",
     "_42BB0iV2nA"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Irelia|TOP": {
    "champion": "Irelia",
@@ -481,7 +505,8 @@
     "fXzMkQveAVA",
     "ir1HvqQFvJ0",
     "xrnh2fUkDkw"
-   ]
+   ],
+   "rating": "Easy"
   },
   "Jax|TOP": {
    "champion": "Jax",
@@ -506,7 +531,8 @@
     "x4E_gR2VCDA",
     "x63IbdlUP5w",
     "xuGSrK9soCc"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Jayce|TOP": {
    "champion": "Jayce",
@@ -526,7 +552,8 @@
     "Z-njd2-Auv0",
     "i8yujWTGty0",
     "xT5Uw2v7UIA"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Jinx|BOT": {
    "champion": "Jinx",
@@ -540,7 +567,8 @@
    "videos": 1,
    "source_video_ids": [
     "hkfwhPv2GPs"
-   ]
+   ],
+   "rating": "N/A"
   },
   "K'Sante|TOP": {
    "champion": "K'Sante",
@@ -559,7 +587,8 @@
     "cKwHKvzgt0k",
     "cshl1yJ6PA4",
     "huAhxUo5a_Y"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Kai'Sa|TOP": {
    "champion": "Kai'Sa",
@@ -575,7 +604,8 @@
     "-Ruvs0kxLGs",
     "iUX3CXtsItY",
     "ls-GK4tWzW8"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Karma|TOP": {
    "champion": "Karma",
@@ -589,7 +619,8 @@
    "videos": 1,
    "source_video_ids": [
     "FqwCmBQ06RU"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Karthus|JG": {
    "champion": "Karthus",
@@ -603,7 +634,8 @@
    "videos": 1,
    "source_video_ids": [
     "r7ziaaJVz_I"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Kassadin|MID": {
    "champion": "Kassadin",
@@ -622,7 +654,8 @@
     "lr7iughxYj0",
     "sctIDFMhgLo",
     "vPAZZMAgCgQ"
-   ]
+   ],
+   "rating": "Easy"
   },
   "Kassadin|TOP": {
    "champion": "Kassadin",
@@ -636,7 +669,8 @@
    "videos": 1,
    "source_video_ids": [
     "BbgMyhJBaaw"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Kayle|MID": {
    "champion": "Kayle",
@@ -651,7 +685,8 @@
    "source_video_ids": [
     "I-igXHmx3Gs",
     "_2yhhyv12Mk"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Kayle|TOP": {
    "champion": "Kayle",
@@ -672,7 +707,8 @@
     "rJsOFBxQZg8",
     "tnelhvKoxYs",
     "u00MSwTmLqY"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Kennen|TOP": {
    "champion": "Kennen",
@@ -687,7 +723,8 @@
    "source_video_ids": [
     "3E9CgjbIfe8",
     "VyqhHv0qoR0"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Kindred|JG": {
    "champion": "Kindred",
@@ -701,7 +738,8 @@
    "videos": 1,
    "source_video_ids": [
     "cVVuzooxY7s"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Kled|TOP": {
    "champion": "Kled",
@@ -723,7 +761,8 @@
     "YAcBqMBvX_M",
     "iaTLoElu0QY",
     "sUS6hxuj4Wk"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Lee Sin|TOP": {
    "champion": "Lee Sin",
@@ -739,7 +778,8 @@
     "-rp8VEKEg6M",
     "OikHjmW9Ehc",
     "s2g7Creemrg"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Lissandra|TOP": {
    "champion": "Lissandra",
@@ -753,7 +793,8 @@
    "videos": 1,
    "source_video_ids": [
     "qUyG2oRszUM"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Locke|TOP": {
    "champion": "Locke",
@@ -767,7 +808,8 @@
    "videos": 1,
    "source_video_ids": [
     "Uf2FXta3ytE"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Malphite|TOP": {
    "champion": "Malphite",
@@ -795,7 +837,8 @@
     "q1gJxrYVmfg",
     "uzIdc99pugg",
     "yngh_f1sbLA"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Malzahar|TOP": {
    "champion": "Malzahar",
@@ -809,7 +852,8 @@
    "videos": 1,
    "source_video_ids": [
     "Pja-XlOHcbI"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Mel + Alistar|BOT": {
    "champion": "Mel + Alistar",
@@ -823,7 +867,8 @@
    "videos": 1,
    "source_video_ids": [
     "_FFBqF57kSs"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Mel + Nami|BOT": {
    "champion": "Mel + Nami",
@@ -837,7 +882,8 @@
    "videos": 1,
    "source_video_ids": [
     "pqQ-tYFFGUU"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Miss Fortune|BOT": {
    "champion": "Miss Fortune",
@@ -851,7 +897,8 @@
    "videos": 1,
    "source_video_ids": [
     "GWABTOhgAdY"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Mordekaiser|TOP": {
    "champion": "Mordekaiser",
@@ -871,7 +918,8 @@
     "MBxCoUXdHuY",
     "MJzDu-qwwm0",
     "j42tqQx1QKM"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Nasus|TOP": {
    "champion": "Nasus",
@@ -901,7 +949,8 @@
     "ZzrXH28_0xw",
     "jGLr39rIP-M",
     "sAm2a9mFoLg"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Neeko|TOP": {
    "champion": "Neeko",
@@ -915,7 +964,8 @@
    "videos": 1,
    "source_video_ids": [
     "wFOGHQzG_zE"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Nocturne|TOP": {
    "champion": "Nocturne",
@@ -929,7 +979,8 @@
    "videos": 1,
    "source_video_ids": [
     "jToiEI3WVrk"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Olaf|TOP": {
    "champion": "Olaf",
@@ -950,7 +1001,8 @@
     "exj-u9J3UWI",
     "s_lDsY2IqyI",
     "vgnEpKghG6w"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Orianna|TOP": {
    "champion": "Orianna",
@@ -964,7 +1016,8 @@
    "videos": 1,
    "source_video_ids": [
     "dbdzJQjmIQI"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Ornn|TOP": {
    "champion": "Ornn",
@@ -980,7 +1033,8 @@
     "1F31oc_MqW4",
     "q40XFVulCWM",
     "vuYcU8lFGyA"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Pantheon|TOP": {
    "champion": "Pantheon",
@@ -999,7 +1053,8 @@
     "YEYDGJ3XvXY",
     "albA0ZSoCp0",
     "l4hBBmdd7rY"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Poppy|TOP": {
    "champion": "Poppy",
@@ -1013,7 +1068,8 @@
    "videos": 1,
    "source_video_ids": [
     "AjR2xQUrB8w"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Qiyana|TOP": {
    "champion": "Qiyana",
@@ -1027,7 +1083,8 @@
    "videos": 1,
    "source_video_ids": [
     "trklo0AwBxE"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Quinn|TOP": {
    "champion": "Quinn",
@@ -1041,7 +1098,8 @@
    "videos": 1,
    "source_video_ids": [
     "ZBnHUzW78ls"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Renekton|TOP": {
    "champion": "Renekton",
@@ -1063,7 +1121,8 @@
     "onh7JGENVuw",
     "oqhpNIf501s",
     "xQsJ2b9HH20"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Riven|TOP": {
    "champion": "Riven",
@@ -1083,7 +1142,8 @@
     "jwpZefCR0dE",
     "xGNtQqTtAlY",
     "zoMOHSbcwSg"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Rumble|TOP": {
    "champion": "Rumble",
@@ -1105,7 +1165,8 @@
     "fEuCSdphTPQ",
     "jI23oAdzjfg",
     "oGFu1O1OJkI"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Ryze|TOP": {
    "champion": "Ryze",
@@ -1120,7 +1181,8 @@
    "source_video_ids": [
     "IKHwR4HKT7E",
     "MMQb4vg0PfM"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Sejuani|TOP": {
    "champion": "Sejuani",
@@ -1134,7 +1196,8 @@
    "videos": 1,
    "source_video_ids": [
     "ioNMT6sRpUw"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Sett|TOP": {
    "champion": "Sett",
@@ -1159,7 +1222,8 @@
     "dQPnuxIVDkk",
     "idxzVBa8QuY",
     "kc99vIvJz4s"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Shaco|TOP": {
    "champion": "Shaco",
@@ -1173,7 +1237,8 @@
    "videos": 1,
    "source_video_ids": [
     "jil1_y6u_gc"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Shen|TOP": {
    "champion": "Shen",
@@ -1196,7 +1261,8 @@
     "oyiCQ2YyuGs",
     "xSHDUjb4TlM",
     "yjlAxzJxzdk"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Shyvana|TOP": {
    "champion": "Shyvana",
@@ -1210,7 +1276,8 @@
    "videos": 1,
    "source_video_ids": [
     "bkLzgejjM60"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Singed|TOP": {
    "champion": "Singed",
@@ -1226,7 +1293,8 @@
     "35X0SiGoISY",
     "m4l_aI0ze_k",
     "qoFRm6-wLTw"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Sion|TOP": {
    "champion": "Sion",
@@ -1252,7 +1320,8 @@
     "l5tajYbiqOs",
     "ok0Jsc8k5A0",
     "sX3uodGXj04"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Smolder|TOP": {
    "champion": "Smolder",
@@ -1267,7 +1336,8 @@
    "source_video_ids": [
     "JFj-nLKsmzw",
     "rQbKJggcFxI"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Swain|TOP": {
    "champion": "Swain",
@@ -1283,7 +1353,8 @@
     "8oN2qO3yDFU",
     "ITcuI2MCSf4",
     "ZAXFqDl-XPU"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Sylas|TOP": {
    "champion": "Sylas",
@@ -1297,7 +1368,8 @@
    "videos": 1,
    "source_video_ids": [
     "uF4hGvc522w"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Tahm Kench|TOP": {
    "champion": "Tahm Kench",
@@ -1317,7 +1389,8 @@
     "a74WWzyCZvQ",
     "faKsvLrEX-k",
     "jaqjs3cQQeA"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Teemo|TOP": {
    "champion": "Teemo",
@@ -1338,7 +1411,8 @@
     "Pryv0K_kN3M",
     "ZVLmW5gTfYA",
     "xfcCmrfg4kM"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Tristana|TOP": {
    "champion": "Tristana",
@@ -1352,7 +1426,8 @@
    "videos": 1,
    "source_video_ids": [
     "SyOAdrgDmP0"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Trundle|TOP": {
    "champion": "Trundle",
@@ -1372,7 +1447,8 @@
     "SWpJPvdcwF4",
     "YDqSMmcZBN4",
     "hunYnBSXFyE"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Tryndamere|TOP": {
    "champion": "Tryndamere",
@@ -1391,7 +1467,8 @@
     "KhWJVGDFyHM",
     "kohBVLa8p0c",
     "stZQcJHjqmA"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Twitch|BOT": {
    "champion": "Twitch",
@@ -1405,7 +1482,8 @@
    "videos": 1,
    "source_video_ids": [
     "ImavTpEHbac"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Udyr|TOP": {
    "champion": "Udyr",
@@ -1420,7 +1498,8 @@
    "source_video_ids": [
     "3R35rjKNPwc",
     "jkjkNIl5vM4"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Urgot|TOP": {
    "champion": "Urgot",
@@ -1439,7 +1518,8 @@
     "hUEnELfU5UU",
     "n937Y1qEVVM",
     "onM8XRnunwc"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Varus|TOP": {
    "champion": "Varus",
@@ -1454,7 +1534,8 @@
    "source_video_ids": [
     "Agd7wxAOQVg",
     "dgt-sNG2FLU"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Vayne|TOP": {
    "champion": "Vayne",
@@ -1478,7 +1559,8 @@
     "iYcRN6T7B6Q",
     "s2msqcaOQGI",
     "sJ5P9hHDXkA"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Viego|JG": {
    "champion": "Viego",
@@ -1492,7 +1574,8 @@
    "videos": 1,
    "source_video_ids": [
     "8KToqvRYl_E"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Vladimir|TOP": {
    "champion": "Vladimir",
@@ -1508,7 +1591,8 @@
     "3DmNnSNB5-I",
     "hhqtedYvrlw",
     "j3cL6d7ltSs"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Volibear|TOP": {
    "champion": "Volibear",
@@ -1524,7 +1608,8 @@
     "C0NnhhYqkDw",
     "ph6CP1GJFu4",
     "r8Sf6ecLOhI"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Warwick|TOP": {
    "champion": "Warwick",
@@ -1542,7 +1627,8 @@
     "MXnsL151q_0",
     "R0tH8Fw66VE",
     "n8ivWlFH4tA"
-   ]
+   ],
+   "rating": "Hard"
   },
   "Wukong|TOP": {
    "champion": "Wukong",
@@ -1556,7 +1642,8 @@
    "videos": 1,
    "source_video_ids": [
     "859FWNG8N38"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Xerath|MID": {
    "champion": "Xerath",
@@ -1570,7 +1657,8 @@
    "videos": 1,
    "source_video_ids": [
     "ACjiQ0UiBio"
-   ]
+   ],
+   "rating": "Very Hard"
   },
   "Xin Zhao|TOP": {
    "champion": "Xin Zhao",
@@ -1587,7 +1675,8 @@
     "XpyxTweHWi0",
     "bgc3-0yfBYQ",
     "j88kgbcpBUk"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Yasuo|MID": {
    "champion": "Yasuo",
@@ -1602,7 +1691,8 @@
    "source_video_ids": [
     "2qPTeK0295w",
     "LbpEKhaBefI"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Yasuo|TOP": {
    "champion": "Yasuo",
@@ -1624,7 +1714,8 @@
     "TH0unFrpbbc",
     "YNftHfV_XlA",
     "b4joqAz0V-8"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Yone|TOP": {
    "champion": "Yone",
@@ -1645,7 +1736,8 @@
     "jE7Gh6aR9xs",
     "mFMoF-1vhHM",
     "xlRru1QjS6U"
-   ]
+   ],
+   "rating": "Very Easy"
   },
   "Yorick|TOP": {
    "champion": "Yorick",
@@ -1667,7 +1759,8 @@
     "_XEY7lZmXoU",
     "lkEh2QDkEG4",
     "xwqSQnJi_h0"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Zaahen|TOP": {
    "champion": "Zaahen",
@@ -1700,7 +1793,8 @@
     "ms4vG5nN9ks",
     "oxlt2FzhJHM",
     "uWMrryHr1zI"
-   ]
+   ],
+   "rating": "Mid"
   },
   "Zac|TOP": {
    "champion": "Zac",
@@ -1714,7 +1808,8 @@
    "videos": 1,
    "source_video_ids": [
     "JAvMdmneOsA"
-   ]
+   ],
+   "rating": "N/A"
   },
   "Zed|TOP": {
    "champion": "Zed",
@@ -1729,7 +1824,16 @@
    "source_video_ids": [
     "YIjYDKxsm0o",
     "uSQY9s07-ew"
-   ]
+   ],
+   "rating": "Easy"
   }
- }
+ },
+ "rating_scale": [
+  "Very Easy",
+  "Easy",
+  "Mid",
+  "Hard",
+  "Very Hard",
+  "N/A"
+ ]
 }

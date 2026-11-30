@@ -14,9 +14,16 @@ Choose a lane and an opponent champion, and the app shows one card with:
 - **What to watch out for** — the one danger that kills you in this matchup
 - **Wave plan** — push / pull / freeze, and why
 - **How you win** — the win condition, in one line
-- **Difficulty** — the creator's own rating, with the number of source videos
+- **Difficulty** — a 5-step rating (Very Easy / Easy / Mid / Hard / Very Hard,
+  or N/A when he never rated it), derived from the creator's own difficulty
+  comments across his videos (method: `tools/derive_rating.py`)
+- **The opponent's kit** — passive and Q/W/E/R with icons, cooldowns and plain
+  descriptions, so you can see what each enemy ability actually does
 
+Champion portraits and ability icons are shown in the pickers and cards.
 Search and lane filters keep it to three interactions: type, tap a lane, tap a card.
+Video counts are intentionally not displayed — they say nothing about how a
+matchup plays.
 
 A **Draft view** (the 「ドラフト」 toggle at the top) covers the whole enemy
 team: pick the five enemy champions by lane (TOP / JG / MID / BOT / SUP) and
@@ -53,6 +60,12 @@ python3 -m http.server 8000
   96 matchups across 93 champions (TOP 82, BOT 7, MID 4, JG 3).
 - `tools/build_data.py` regenerates `data/matchups.json` from the overlay's
   bundled data, keeping only pre-game fields.
+- `data/abilities.json` (opponent kits, portraits, icons) comes from Riot's
+  official Data Dragon static data, ja_JP locale, version recorded in the file.
+  Champion portraits use Data Dragon's sprite sheets, bundled locally under
+  `assets/sprites/` (6 files, ~830 KB total) so the app works offline and never
+  fires off a burst of image requests; ability icons load from the Data Dragon
+  CDN (only the five of the champion you are viewing).
 - Matchup text is currently in Japanese (the KB's working language);
   an English translation pass is on the roadmap.
 

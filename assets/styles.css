@@ -24,9 +24,19 @@ main{max-width:1100px;margin:0 auto;padding:12px 20px}
 .card.selected{outline:2px solid var(--accent)}
 .card .name{font-size:16px;font-weight:700;display:block}
 .card .meta{color:var(--muted);font-size:12px;display:block;margin-top:4px}
-.badge{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;color:#141414}
-.badge.hard{background:var(--hard)} .badge.easy{background:var(--easy)}
-.badge.mixed{background:var(--mixed)} .badge.unknown{background:var(--unknown)}
+.badge{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;color:#141414;white-space:nowrap}
+.badge.veasy{background:#3fae5a;color:#fff} .badge.easy{background:var(--easy)}
+.badge.mid{background:var(--mixed)} .badge.hard{background:#ff9a5c}
+.badge.vhard{background:#ff6b5c;color:#fff} .badge.na{background:var(--unknown)}
+.champ-icon{border-radius:8px;display:block;margin-bottom:6px;background-repeat:no-repeat;flex:none}
+.detail h2 .champ-icon{display:inline-block;vertical-align:-12px;margin:0 6px 0 0}
+.skills{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.skill{display:flex;gap:10px;align-items:flex-start}
+.skill img{width:36px;height:36px;border-radius:6px;flex:none}
+.skill-head{font-weight:700}
+.skill-head .slot{display:inline-block;background:var(--panel2);border:1px solid #2c3a5c;border-radius:6px;padding:0 6px;margin-right:4px;font-size:12px}
+.skill-head .cd{color:var(--muted);font-weight:400;font-size:12px}
+.skill-desc{color:var(--muted);font-size:13px}
 .detail{background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:18px;align-self:start;position:sticky;top:12px}
 @media (max-width:820px){.detail{position:static}}
 .detail h2{margin:0 0 4px;font-size:24px}
@@ -44,7 +54,18 @@ main{max-width:1100px;margin:0 auto;padding:12px 20px}
 .draft-slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:14px}
 .slot{background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:10px 12px;display:block}
 .slot-lane{display:block;font-size:13px;font-weight:700;color:var(--accent);margin-bottom:6px;letter-spacing:.04em}
-.slot select{width:100%;padding:10px;border-radius:8px;border:1px solid #2c3a5c;background:var(--panel2);color:var(--text);font-size:15px}
+.slot-btn{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2c3a5c;background:var(--panel2);color:var(--text);font-size:15px;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:52px}
+.slot-btn.open{outline:2px solid var(--accent)}
+.slot-icon{width:34px;height:34px;border-radius:6px}
+.slot-empty{color:var(--muted)}
+.draft-picker{background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:12px;margin-bottom:14px}
+.picker-title{margin:0 0 10px;font-weight:700}
+.picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px;max-height:320px;overflow:auto}
+.pick{background:var(--panel2);border:1px solid #2c3a5c;border-radius:10px;padding:6px;cursor:pointer;color:var(--text);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.pick:hover{outline:1px solid var(--accent)}
+.pick.selected{outline:2px solid var(--accent)}
+.pick-icon{width:40px;height:40px;border-radius:8px}
+.pick.none{justify-content:center;min-height:58px;color:var(--muted)}
 .draft-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .draft-card{background:var(--panel);border:1px solid #2c3a5c;border-radius:var(--radius);padding:12px}
 .draft-card .name{font-size:16px;font-weight:700;display:block}
@@ -56,3 +77,6 @@ main{max-width:1100px;margin:0 auto;padding:12px 20px}
 .nodata-text{color:var(--muted);font-weight:700;margin-top:10px}
 .draft-results .empty{color:var(--muted)}
 footer{max-width:1100px;margin:0 auto;padding:10px 20px 28px;color:var(--muted);font-size:13px;line-height:1.6}
+
+.slot-btn .champ-icon{display:inline-block;margin:0}
+.draft-card .champ-icon{margin-bottom:6px}

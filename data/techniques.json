@@ -6,7 +6,12 @@
    "input": "Q",
    "name": "Drop Tower Aggro with Q",
    "summary": "Finish dives without eating tower shots by leaving on Alpha Strike.",
-   "when": "Every tower dive, especially the repeated dive pattern after stacking a wave. This is what makes diving on a loop survivable."
+   "when": "Every tower dive, especially the repeated dive pattern after stacking a wave. This is what makes diving on a loop survivable.",
+   "clip": {
+    "path": "assets/tech-clips/q-drop-tower-aggro.mp4",
+    "video_id": "0gbmTCwXK9Q",
+    "start": 592
+   }
   },
   {
    "how": "Auto attack, immediately tap W, then cancel the channel at once with another attack order. The W tap resets your auto-attack timer, so the next auto lands almost instantly instead of waiting out the full swing cooldown. Drill the rhythm in the practice tool until it is muscle memory.",
@@ -14,7 +19,12 @@
    "input": "W",
    "name": "Meditate Auto-Attack Reset",
    "summary": "Tap W between autos to reset your attack timer and compress your burst.",
-   "when": "As the core of every all-in and short trade combo, ideally with Double Strike already stacked and Hail of Blades running."
+   "when": "As the core of every all-in and short trade combo, ideally with Double Strike already stacked and Hail of Blades running.",
+   "clip": {
+    "path": "assets/tech-clips/w-auto-attack-reset.mp4",
+    "video_id": "0WqJBME47og",
+    "start": 899
+   }
   },
   {
    "how": "Hold W until the opponent commits their main damage spell or ultimate, then channel into it. Meditate's damage reduction is strongest in the first half-second, so press it as the spell lands rather than early. His rule is explicit: you never use W to heal, you use it as a damage reduction tool.",
@@ -22,7 +32,12 @@
    "input": "W",
    "name": "Meditate to Tank the Key Spell",
    "summary": "Use W as damage reduction timed into the enemy's biggest hit, never as a heal.",
-   "when": "Against telegraphed burst such as Garen Q, Veigar R or Nidalee spear. The same tap often doubles as your auto-attack reset in the same motion."
+   "when": "Against telegraphed burst such as Garen Q, Veigar R or Nidalee spear. The same tap often doubles as your auto-attack reset in the same motion.",
+   "clip": {
+    "path": "assets/tech-clips/w-damage-reduction.mp4",
+    "video_id": "bUZWDK71_o0",
+    "start": 1660
+   }
   },
   {
    "how": "While Alpha Strike is running, right-click toward the position you want. Yi reappears on that side of the target, so you can come out behind them to keep chasing, or on the far side to dodge a skillshot aimed at where you entered, like Ahri's Charm. Most players never learn this is controllable.",
@@ -30,7 +45,12 @@
    "input": "Q",
    "name": "Choose Where Q Drops You",
    "summary": "Right-click during Alpha Strike to pick the side you reappear on.",
-   "when": "When the exit side decides the play: dodging a charm or root waiting at your entry point, cutting off a fleeing target, or spacing away from a melee threat."
+   "when": "When the exit side decides the play: dodging a charm or root waiting at your entry point, cutting off a fleeing target, or spacing away from a melee threat.",
+   "clip": {
+    "path": "assets/tech-clips/q-reappear-positioning.mp4",
+    "video_id": "58x5S80SeK4",
+    "start": 1531
+   }
   },
   {
    "how": "With Double Strike stacked, go in and chain your resets back to back: auto, W tap, auto, Hydra active, auto. Each reset restarts the attack timer, which stretches a three-hit Hail of Blades window into four or five attacks and is why the combo can take 50 to 70 percent of a health bar in one trade. In his builds the reset item is Titanic Hydra; Ravenous Hydra's active works the same way, though he picks Ravenous for sustain matchups instead.",
@@ -38,7 +58,12 @@
    "input": "Item — Hydra active",
    "name": "Hydra Active Reset Combo",
    "summary": "Chain the Hydra active as a second reset so Hail of Blades fires four to five autos.",
-   "when": "For the standard short trade and dive combos once your Hydra is finished. It is the benchmark burst pattern of the whole playstyle."
+   "when": "For the standard short trade and dive combos once your Hydra is finished. It is the benchmark burst pattern of the whole playstyle.",
+   "clip": {
+    "path": "assets/tech-clips/hydra-active-reset.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 390
+   }
   },
   {
    "how": "Hit minions first until Double Strike is one auto away, then engage. Open so the stacked Double Strike lands immediately, fit roughly four autos into the trade, and Q out to a minion before it turns into a long trade. In dives he stacks it the same way, because kills under tower are far less reliable without it ready.",
@@ -46,7 +71,12 @@
    "input": "Passive",
    "name": "Trade on a Stacked Double Strike",
    "summary": "Never start a trade cold: pre-stack the passive on minions, then unload it.",
-   "when": "This is the default shape of every short trade, in 239 of the analysed videos. Long trades without the stack are how lanes get thrown."
+   "when": "This is the default shape of every short trade, in 239 of the analysed videos. Long trades without the stack are how lanes get thrown.",
+   "clip": {
+    "path": "assets/tech-clips/double-strike-stacked-trade.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 611
+   }
   },
   {
    "how": "Identify the one enemy spell that loses you the fight if it lands, a stun, a pull, a knockup, and refuse to Q before it comes out. The moment it is cast, Alpha Strike's untargetability deletes it, and you reappear already on top of them with their best tool gone. His own summary: what separates a good Yi from a bad Yi is W and Q timing.",
@@ -54,7 +84,12 @@
    "input": "Q",
    "name": "Q-Dodge the One Spell That Matters",
    "summary": "Hold Alpha Strike to erase the single skillshot the matchup revolves around.",
-   "when": "In almost every lane matchup; dodging the key spell with Q appears in 47 analysed videos and usually flips the trade on the spot."
+   "when": "In almost every lane matchup; dodging the key spell with Q appears in 47 analysed videos and usually flips the trade on the spot.",
+   "clip": {
+    "path": "assets/tech-clips/q-dodge-key-skill.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 1017
+   }
   },
   {
    "how": "Save Q while the target still has Flash or a dash up. Cast it the moment they commit to fighting or just as they try to escape: a Q that connects before the blink tracks the target through it, so their escape tool only drags you along. If you Q too early, a good player simply dashes out of your follow-up.",
@@ -62,7 +97,12 @@
    "input": "Q",
    "name": "Follow Flashes and Dashes with Q",
    "summary": "If Alpha Strike starts before they blink, it follows them to the other side.",
-   "when": "When finishing a kill on a target with Flash or a dash still available, and in dives where the target will try to blink under their tower."
+   "when": "When finishing a kill on a target with Flash or a dash still available, and in dives where the target will try to blink under their tower.",
+   "clip": {
+    "path": "assets/tech-clips/q-follow-flash-dash.mp4",
+    "video_id": "1Qedk0bARWs",
+    "start": 1471
+   }
   },
   {
    "how": "Target a minion near the enemy so a bounce tags the champion. That single bounce removes Bone Plating and chips health without putting you in range or starting a real trade. Repeat until their defensive layer is down, then take the actual trade or dive. A bounce that looks like it targeted them can even bait out a panic Flash.",
@@ -70,7 +110,12 @@
    "input": "Q",
    "name": "Strip Bone Plating with Q Bounces",
    "summary": "Bounce Alpha Strike off minions to strip Bone Plating before you ever commit.",
-   "when": "In the first levels of almost every lane, and before any planned dive. Preparing the dive this way appears in 91 analysed videos."
+   "when": "In the first levels of almost every lane, and before any planned dive. Preparing the dive this way appears in 91 analysed videos.",
+   "clip": {
+    "path": "assets/tech-clips/q-bounce-bone-plating.mp4",
+    "video_id": "0pwYHy8wqls",
+    "start": 7
+   }
   },
   {
    "how": "While Meditate channels, your Double Strike stacks keep building over time. A short W used to tank a spell or stall a cooldown therefore also leaves you with the passive ready the moment you come out. Come out of the channel and spend the stacked Double Strike immediately instead of restacking on autos.",
@@ -78,7 +123,12 @@
    "input": "W / Passive",
    "name": "Charge Double Strike While Channeling W",
    "summary": "Meditate's channel builds Double Strike stacks, so a defensive W also reloads your burst.",
-   "when": "When you are forced to W defensively before a re-engage, or while waiting out an enemy cooldown window before going back in."
+   "when": "When you are forced to W defensively before a re-engage, or while waiting out an enemy cooldown window before going back in.",
+   "clip": {
+    "path": "assets/tech-clips/w-builds-double-strike.mp4",
+    "video_id": "V4HE1NPSUE0",
+    "start": 1212
+   }
   },
   {
    "how": "Walk up or take a deliberately small trade to bait the spell the matchup hinges on, a shroud, a shield, an ultimate, then disengage cleanly. The moment it is down, the window is yours: dive or trade freely until it returns. He even types the enemy ultimate's cooldown into chat (for example, 162) so the whole team plays around the same timer.",
@@ -86,7 +136,12 @@
    "input": "Q / W",
    "name": "Bait the Key Skill, Play Its Cooldown",
    "summary": "Spend a cheap short trade to pull their key skill out, then own the next 20 seconds.",
-   "when": "Against champions defined by one long cooldown: Akali's shroud (about a 22 second window), Kayle's ultimate (about 160 seconds versus his roughly 85), Mordekaiser's ultimate."
+   "when": "Against champions defined by one long cooldown: Akali's shroud (about a 22 second window), Kayle's ultimate (about 160 seconds versus his roughly 85), Mordekaiser's ultimate.",
+   "clip": {
+    "path": "assets/tech-clips/bait-key-skill-window.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 892
+   }
   },
   {
    "how": "Cast Alpha Strike toward safety and Flash immediately as you reappear. The blink lands before opponents can target you out of the Q, creating a window of about a tenth of a second that makes the escape effectively unreactable. It costs your Flash, so it is a get-out tool, not an engage pattern.",
@@ -94,7 +149,12 @@
    "input": "Q + Flash",
    "name": "Q into Instant Flash",
    "summary": "Flashing the instant Q ends opens a roughly 0.1 second gap nobody can react to.",
-   "when": "To escape a dive gone wrong or a collapse where reappearing normally means certain death."
+   "when": "To escape a dive gone wrong or a collapse where reappearing normally means certain death.",
+   "clip": {
+    "path": "assets/tech-clips/q-flash-escape.mp4",
+    "video_id": "1Qedk0bARWs",
+    "start": 424
+   }
   },
   {
    "how": "Once Highlander is running, pick the kill order so a takedown lands before the duration runs out: each takedown extends Highlander and refunds most of your basic ability cooldowns, which is what lets one dive turn into two or three kills. He sets this up deliberately, stacking Double Strike first and opening with what he calls the ultimate reset combo on the lowest-health target.",
@@ -102,7 +162,12 @@
    "input": "R",
    "name": "Chain Resets in Highlander",
    "summary": "Sequence your kills in R so takedowns keep Highlander and your cooldowns rolling.",
-   "when": "In dives and skirmishes where a second target is in reach. Champions who can deny the first reset, like Renata, are notably harder for exactly this reason."
+   "when": "In dives and skirmishes where a second target is in reach. Champions who can deny the first reset, like Renata, are notably harder for exactly this reason.",
+   "clip": {
+    "path": "assets/tech-clips/highlander-reset-chaining.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 2006
+   }
   },
   {
    "how": "Alpha Strike's cooldown ticks down faster with every auto you land. Between trades, keep autoing the wave or a jungle camp instead of standing still, so Q comes back seconds earlier than the base cooldown suggests. The matchup is then played on the timer where your Q is up and their key skill is not.",
@@ -110,7 +175,12 @@
    "input": "Q / Passive",
    "name": "Auto Everything to Refund Q",
    "summary": "Every auto attack cuts Alpha Strike's remaining cooldown, so downtime is for hitting things.",
-   "when": "Constantly, but it matters most in lane when racing the enemy's key cooldown, and after using Q to dodge when you need it back for the dive."
+   "when": "Constantly, but it matters most in lane when racing the enemy's key cooldown, and after using Q to dodge when you need it back for the dive.",
+   "clip": {
+    "path": "assets/tech-clips/autos-refund-q.mp4",
+    "video_id": "--ovCpIXkhA",
+    "start": 1630
+   }
   }
  ]
 }

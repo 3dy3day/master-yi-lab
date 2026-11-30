@@ -50,6 +50,13 @@ function fieldHtml(label, text) {
   return `<h3 class="sec-label">${label}</h3>` +
     (text ? `<p>${esc(text)}</p>` : `<p class="notkb">Not in the deck.</p>`);
 }
+function richFieldHtml(label, headline, points) {
+  const pts = (points || []).filter(Boolean);
+  if (!headline && !pts.length) return "";
+  return `<h3 class="sec-label">${label}</h3>` +
+    (headline ? `<p>${esc(headline)}</p>` : "") +
+    (pts.length ? `<ul class="points">${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : "");
+}
 function tradeExamplesHtml(m) {
   const clips = (m.trade_clips || []).slice(0, 3);
   if (!clips.length) return "";
@@ -105,10 +112,13 @@ function render() {
   detail.innerHTML = `
     <h2>${champIcon(sel.champion, 44)} vs ${esc(sel.champion)}</h2>
     <div class="detail-meta"><span>${esc(sel.lane)} lane</span>${ratingHtml(sel.rating)}</div>
-    ${fieldHtml("How to trade", sel.trading)}
-    ${fieldHtml("What to respect", sel.danger)}
+    ${richFieldHtml("How to trade", sel.trading, sel.trading_points)}
+    ${richFieldHtml("What to respect", sel.danger, sel.danger_points)}
+    ${richFieldHtml("Early lane", "", sel.early_lane)}
     ${fieldHtml("The wave", waveText)}
-    ${fieldHtml("Win condition", sel.win_condition)}
+    ${richFieldHtml("Items & runes", "", sel.items_runes)}
+    ${richFieldHtml("Win condition", sel.win_condition, sel.win_points)}
+    ${richFieldHtml("Mistakes to avoid", "", sel.mistakes)}
     ${tradeExamplesHtml(sel)}
     ${sourcesHtml(sel)}
     ${skillsHtml(sel.champion)}`;

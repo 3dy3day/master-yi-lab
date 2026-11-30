@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -81,6 +82,21 @@ class TestAbilitiesData(unittest.TestCase):
                     self.assertTrue(
                         v.startswith("https://d28xe8vt774jo5.cloudfront.net/champion-abilities/"),
                         f"{champ} {s['slot']} video")
+
+class TestEnrichment(unittest.TestCase):
+    CAPS = {"trading_points": 6, "danger_points": 5, "early_lane": 4,
+            "items_runes": 4, "mistakes": 3, "win_points": 2}
+
+    def test_points_english_and_capped(self):
+        data = json.loads((ROOT / "data" / "matchups.json").read_text())
+        kana = re.compile(r"[\u3040-\u30ff]")
+        for key, m in data["matchups"].items():
+            for field, cap in self.CAPS.items():
+                pts = m.get(field) or []
+                self.assertLessEqual(len(pts), cap, f"{key} {field} over cap")
+                for p in pts:
+                    self.assertFalse(kana.search(p), f"{key} {field} has Japanese: {p}")
+
 
 class TestTechniques(unittest.TestCase):
     def test_techniques_present_and_shaped(self):

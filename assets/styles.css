@@ -26,7 +26,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 14.5px;
+  font-size: 15.5px;
   line-height: 1.5;
 }
 button { font: inherit; cursor: pointer; }
@@ -66,7 +66,7 @@ a { color: var(--accent); }
 /* ---- layout: two independently scrolling panes ---- */
 main { flex: 1; min-height: 0; display: flex; }
 .view { flex: 1; min-height: 0; }
-#single-view { display: grid; grid-template-columns: 360px 1fr; }
+#single-view { display: grid; grid-template-columns: 400px 1fr; }
 .col-list {
   overflow-y: auto;
   border-right: 1px solid var(--line-dark);
@@ -118,13 +118,13 @@ main { flex: 1; min-height: 0; display: flex; }
 .card {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   width: 100%;
   text-align: left;
   background: none;
   border: none;
   border-bottom: 1px solid var(--line);
-  padding: 6px 12px;
+  padding: 8px 12px;
   color: var(--ink);
 }
 .card:hover { background: var(--row); }
@@ -161,7 +161,7 @@ main { flex: 1; min-height: 0; display: flex; }
 /* ---- detail ---- */
 .col-detail h2 {
   margin: 0 0 2px;
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 800;
   letter-spacing: -0.01em;
   display: flex;
@@ -190,15 +190,15 @@ main { flex: 1; min-height: 0; display: flex; }
   padding-top: 8px;
   margin: 12px 0 3px;
 }
-.col-detail p { margin: 0 0 3px; max-width: 92ch; }
+.col-detail p { margin: 0 0 3px; max-width: 118ch; }
 .notkb { color: var(--muted); font-style: italic; }
 .sources { font-size: 13px; }
 .sources a { margin-right: 10px; }
 
 /* trade examples: up to three, large */
 .trade-examples { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
-.trade-ex { margin: 0; width: 300px; }
-.trade-ex video { width: 300px; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; display: block; }
+.trade-ex { margin: 0; width: 400px; }
+.trade-ex video { width: 400px; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; display: block; }
 .trade-ex figcaption { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
 
 /* opponent kit: open by default, collapsible */
@@ -224,14 +224,14 @@ main { flex: 1; min-height: 0; display: flex; }
 .kit:not([open]) summary .chev::after { content: "+"; }
 .skill {
   display: grid;
-  grid-template-columns: 40px 1fr 340px;
+  grid-template-columns: 44px 1fr 430px;
   gap: 12px;
   padding: 9px 12px;
   border-bottom: 1px solid var(--line);
   align-items: start;
 }
 .skill:last-child { border-bottom: none; }
-.skill img { width: 40px; height: 40px; border-radius: 2px; grid-column: 1; }
+.skill img { width: 44px; height: 44px; border-radius: 2px; grid-column: 1; }
 .skill-body { grid-column: 2; min-width: 0; }
 .skill video, .skill .no-clip { grid-column: 3; }
 .skill-head { margin: 0 0 2px; font-weight: 700; }
@@ -246,8 +246,8 @@ main { flex: 1; min-height: 0; display: flex; }
   font-weight: 700;
 }
 .skill-head .cd { font-family: var(--mono); font-size: 11px; color: var(--muted); font-weight: 400; margin-left: 8px; }
-.skill-desc { margin: 0; font-size: 13px; color: #c6cfe0; }
-.skill video { width: 340px; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; }
+.skill-desc { margin: 0; font-size: 14px; color: #c6cfe0; }
+.skill video { width: 430px; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border: 1px solid var(--line-dark); border-radius: 2px; }
 .skill .no-clip {
   font-family: var(--mono);
   font-size: 11px;
@@ -263,7 +263,7 @@ main { flex: 1; min-height: 0; display: flex; }
   border: 1px solid var(--line-dark);
   background: var(--panel);
   padding: 9px 12px;
-  font-size: 14.5px;
+  font-size: 15.5px;
   margin-bottom: 12px;
   display: flex;
   justify-content: space-between;
@@ -319,7 +319,7 @@ main { flex: 1; min-height: 0; display: flex; }
 .nodata-text { font-style: italic; }
 
 /* ---- techniques ---- */
-.tech-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.tech-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
 .tech {
   border: 1px solid var(--line-dark);
   background: var(--panel);
@@ -373,4 +373,19 @@ footer p { margin: 0; }
   .skill { grid-template-columns: 40px 1fr; }
   .skill video, .skill .no-clip { grid-column: 1 / -1; width: 100%; }
   .trade-ex, .trade-ex video { width: 100%; }
+}
+
+/* bullet detail under the headline lines */
+ul.points { margin: 3px 0 2px; padding-left: 19px; max-width: 118ch; }
+ul.points li { margin: 2.5px 0; }
+ul.points li::marker { color: var(--gold); }
+
+/* very wide screens: scale up instead of leaving the pane empty */
+@media (min-width: 1900px) {
+  body { font-size: 16.5px; }
+  #single-view { grid-template-columns: 440px 1fr; }
+  .col-detail h2 { font-size: 30px; }
+  .skill { grid-template-columns: 44px 1fr 500px; }
+  .skill video { width: 500px; }
+  .trade-ex, .trade-ex video { width: 470px; }
 }

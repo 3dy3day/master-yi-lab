@@ -132,6 +132,7 @@ function renderTech() {
       <span class="input">${esc(t.input)}</span>
       <h3>${esc(t.name)}</h3>
       <p class="summary">${esc(t.summary)}</p>
+      ${t.clip ? `<video src="${esc(t.clip.path)}" autoplay muted loop playsinline preload="metadata"></video><p class="clip-cap">From a source game — <a href="https://www.youtube.com/watch?v=${esc(t.clip.video_id)}" target="_blank" rel="noopener">YouTube</a></p>` : ""}
       <p><span class="lbl">How</span>${esc(t.how)}</p>
       <p><span class="lbl">When</span>${esc(t.when)}</p>
     </div>`).join("");

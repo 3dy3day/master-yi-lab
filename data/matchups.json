@@ -362,6 +362,16 @@
      "path": "assets/clips/ashe-braum-bot.mp4",
      "video_id": "AGeH2kE3plg",
      "start": 32
+    },
+    {
+     "path": "assets/clips/ashe-braum-bot-2.mp4",
+     "video_id": "AGeH2kE3plg",
+     "start": 205
+    },
+    {
+     "path": "assets/clips/ashe-braum-bot-3.mp4",
+     "video_id": "AGeH2kE3plg",
+     "start": 311
     }
    ]
   },
@@ -384,6 +394,16 @@
      "path": "assets/clips/ashe-milio-sup.mp4",
      "video_id": "uG4s0Uf7GXs",
      "start": 13
+    },
+    {
+     "path": "assets/clips/ashe-milio-sup-2.mp4",
+     "video_id": "vWFDq6I_654",
+     "start": 12
+    },
+    {
+     "path": "assets/clips/ashe-milio-sup-3.mp4",
+     "video_id": "vWFDq6I_654",
+     "start": 146
     }
    ]
   },
@@ -419,6 +439,16 @@
      "path": "assets/clips/aurelion-sol-mid.mp4",
      "video_id": "PePEpT4qMXo",
      "start": 13
+    },
+    {
+     "path": "assets/clips/aurelion-sol-mid-2.mp4",
+     "video_id": "PePEpT4qMXo",
+     "start": 137
+    },
+    {
+     "path": "assets/clips/aurelion-sol-mid-3.mp4",
+     "video_id": "PePEpT4qMXo",
+     "start": 259
     }
    ]
   },
@@ -440,6 +470,16 @@
      "path": "assets/clips/bel-veth-jg.mp4",
      "video_id": "B0kz_RmzrNY",
      "start": 263
+    },
+    {
+     "path": "assets/clips/bel-veth-jg-2.mp4",
+     "video_id": "B0kz_RmzrNY",
+     "start": 1
+    },
+    {
+     "path": "assets/clips/bel-veth-jg-3.mp4",
+     "video_id": "B0kz_RmzrNY",
+     "start": 422
     }
    ]
   },
@@ -461,6 +501,16 @@
      "path": "assets/clips/blitzcrank-top.mp4",
      "video_id": "iw04azBM928",
      "start": 29
+    },
+    {
+     "path": "assets/clips/blitzcrank-top-2.mp4",
+     "video_id": "iw04azBM928",
+     "start": 127
+    },
+    {
+     "path": "assets/clips/blitzcrank-top-3.mp4",
+     "video_id": "iw04azBM928",
+     "start": 267
     }
    ]
   },
@@ -482,6 +532,16 @@
      "path": "assets/clips/brand-bot.mp4",
      "video_id": "wVp9_bwkBVA",
      "start": 74
+    },
+    {
+     "path": "assets/clips/brand-bot-2.mp4",
+     "video_id": "wVp9_bwkBVA",
+     "start": 205
+    },
+    {
+     "path": "assets/clips/brand-bot-3.mp4",
+     "video_id": "wVp9_bwkBVA",
+     "start": 333
     }
    ]
   },
@@ -503,6 +563,16 @@
      "path": "assets/clips/brand-mid.mp4",
      "video_id": "kVbcAGujwH0",
      "start": 23
+    },
+    {
+     "path": "assets/clips/brand-mid-2.mp4",
+     "video_id": "kVbcAGujwH0",
+     "start": 110
+    },
+    {
+     "path": "assets/clips/brand-mid-3.mp4",
+     "video_id": "kVbcAGujwH0",
+     "start": 257
     }
    ]
   },
@@ -526,6 +596,16 @@
      "path": "assets/clips/briar-jg.mp4",
      "video_id": "oNttm58r1Fc",
      "start": 101
+    },
+    {
+     "path": "assets/clips/briar-jg-2.mp4",
+     "video_id": "hvRMVApocAQ",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/briar-jg-3.mp4",
+     "video_id": "sOPG2s7o4Z0",
+     "start": 0
     }
    ]
   },
@@ -561,6 +641,16 @@
      "path": "assets/clips/caitlyn-brand-sup.mp4",
      "video_id": "0WqJBME47og",
      "start": 354
+    },
+    {
+     "path": "assets/clips/caitlyn-brand-sup-2.mp4",
+     "video_id": "0WqJBME47og",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/caitlyn-brand-sup-3.mp4",
+     "video_id": "0WqJBME47og",
+     "start": 208
     }
    ]
   },
@@ -582,6 +672,16 @@
      "path": "assets/clips/caitlyn-braum-bot.mp4",
      "video_id": "iR4ymCjMoEU",
      "start": 463
+    },
+    {
+     "path": "assets/clips/caitlyn-braum-bot-2.mp4",
+     "video_id": "iR4ymCjMoEU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/caitlyn-braum-bot-3.mp4",
+     "video_id": "iR4ymCjMoEU",
+     "start": 121
     }
    ]
   },
@@ -603,6 +703,16 @@
      "path": "assets/clips/caitlyn-rakan-sup.mp4",
      "video_id": "qM2O0xuJFMk",
      "start": 16
+    },
+    {
+     "path": "assets/clips/caitlyn-rakan-sup-2.mp4",
+     "video_id": "qM2O0xuJFMk",
+     "start": 116
+    },
+    {
+     "path": "assets/clips/caitlyn-rakan-sup-3.mp4",
+     "video_id": "qM2O0xuJFMk",
+     "start": 256
     }
    ]
   },
@@ -624,6 +734,16 @@
      "path": "assets/clips/caitlyn-zoe-sup.mp4",
      "video_id": "jcBXo5sqQOI",
      "start": 1526
+    },
+    {
+     "path": "assets/clips/caitlyn-zoe-sup-2.mp4",
+     "video_id": "jcBXo5sqQOI",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/caitlyn-zoe-sup-3.mp4",
+     "video_id": "jcBXo5sqQOI",
+     "start": 157
     }
    ]
   },
@@ -645,6 +765,16 @@
      "path": "assets/clips/caitlyn-top.mp4",
      "video_id": "olTYTu0inlc",
      "start": 19
+    },
+    {
+     "path": "assets/clips/caitlyn-top-2.mp4",
+     "video_id": "olTYTu0inlc",
+     "start": 139
+    },
+    {
+     "path": "assets/clips/caitlyn-top-3.mp4",
+     "video_id": "olTYTu0inlc",
+     "start": 230
     }
    ]
   },
@@ -674,6 +804,16 @@
      "path": "assets/clips/camille-top.mp4",
      "video_id": "FwZyl2jvVyQ",
      "start": 110
+    },
+    {
+     "path": "assets/clips/camille-top-2.mp4",
+     "video_id": "BC5HFcubnLQ",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/camille-top-3.mp4",
+     "video_id": "MNDUAiXPcnc",
+     "start": 0
     }
    ]
   },

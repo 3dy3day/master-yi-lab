@@ -2162,6 +2162,16 @@
      "path": "assets/clips/ekko-mid.mp4",
      "video_id": "JRymrjqZwjw",
      "start": 36
+    },
+    {
+     "path": "assets/clips/ekko-mid-2.mp4",
+     "video_id": "JRymrjqZwjw",
+     "start": 168
+    },
+    {
+     "path": "assets/clips/ekko-mid-3.mp4",
+     "video_id": "JRymrjqZwjw",
+     "start": 307
     }
    ],
    "trading_points": [
@@ -2214,6 +2224,16 @@
      "path": "assets/clips/ekko-top.mp4",
      "video_id": "daX5xf74ujs",
      "start": 175
+    },
+    {
+     "path": "assets/clips/ekko-top-2.mp4",
+     "video_id": "V4HE1NPSUE0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/ekko-top-3.mp4",
+     "video_id": "V4HE1NPSUE0",
+     "start": 90
     }
    ],
    "trading_points": [
@@ -2269,6 +2289,16 @@
      "path": "assets/clips/evelynn-jg.mp4",
      "video_id": "aZOBy8bQ3-4",
      "start": 1202
+    },
+    {
+     "path": "assets/clips/evelynn-jg-2.mp4",
+     "video_id": "aZOBy8bQ3-4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/evelynn-jg-3.mp4",
+     "video_id": "aZOBy8bQ3-4",
+     "start": 260
     }
    ],
    "trading_points": [
@@ -2320,6 +2350,16 @@
      "path": "assets/clips/fiddlesticks-jg.mp4",
      "video_id": "30lwrqEavB4",
      "start": 857
+    },
+    {
+     "path": "assets/clips/fiddlesticks-jg-2.mp4",
+     "video_id": "30lwrqEavB4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/fiddlesticks-jg-3.mp4",
+     "video_id": "30lwrqEavB4",
+     "start": 116
     }
    ],
    "trading_points": [
@@ -2388,6 +2428,16 @@
      "path": "assets/clips/fiora-top.mp4",
      "video_id": "I03ffyFDUqg",
      "start": 15
+    },
+    {
+     "path": "assets/clips/fiora-top-2.mp4",
+     "video_id": "p4xAr7pW5zM",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/fiora-top-3.mp4",
+     "video_id": "N5HAz8R1hjg",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -2456,6 +2506,16 @@
      "path": "assets/clips/gangplank-top.mp4",
      "video_id": "jZMzvn9627M",
      "start": 3
+    },
+    {
+     "path": "assets/clips/gangplank-top-2.mp4",
+     "video_id": "DeK89lGmcFw",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gangplank-top-3.mp4",
+     "video_id": "P1E4AoeSbGY",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -2536,6 +2596,16 @@
      "path": "assets/clips/garen-top.mp4",
      "video_id": "0ljQus1xURs",
      "start": 11
+    },
+    {
+     "path": "assets/clips/garen-top-2.mp4",
+     "video_id": "3lQWEDBsq2E",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/garen-top-3.mp4",
+     "video_id": "A6ptZtAslpo",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -2601,6 +2671,16 @@
      "path": "assets/clips/gnar-top.mp4",
      "video_id": "xaKgBD_6SRc",
      "start": 22
+    },
+    {
+     "path": "assets/clips/gnar-top-2.mp4",
+     "video_id": "6vdFq7kBUBQ",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gnar-top-3.mp4",
+     "video_id": "KM0mYD57j08",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -2654,6 +2734,16 @@
      "path": "assets/clips/gragas-jg.mp4",
      "video_id": "7bESCSky2vc",
      "start": 219
+    },
+    {
+     "path": "assets/clips/gragas-jg-2.mp4",
+     "video_id": "7bESCSky2vc",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gragas-jg-3.mp4",
+     "video_id": "7bESCSky2vc",
+     "start": 111
     }
    ],
    "trading_points": [
@@ -2706,6 +2796,16 @@
      "path": "assets/clips/gragas-top.mp4",
      "video_id": "87XtJEhjp_k",
      "start": 25
+    },
+    {
+     "path": "assets/clips/gragas-top-2.mp4",
+     "video_id": "TueJCk25syo",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gragas-top-3.mp4",
+     "video_id": "UsuBS1ckTY8",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -2761,6 +2861,16 @@
      "path": "assets/clips/graves-jg.mp4",
      "video_id": "JIogmPajUq4",
      "start": 860
+    },
+    {
+     "path": "assets/clips/graves-jg-2.mp4",
+     "video_id": "JIogmPajUq4",
+     "start": 23
+    },
+    {
+     "path": "assets/clips/graves-jg-3.mp4",
+     "video_id": "JIogmPajUq4",
+     "start": 188
     }
    ],
    "trading_points": [
@@ -2814,6 +2924,16 @@
      "path": "assets/clips/gwen-jg.mp4",
      "video_id": "CGYFFnF6mvg",
      "start": 470
+    },
+    {
+     "path": "assets/clips/gwen-jg-2.mp4",
+     "video_id": "CGYFFnF6mvg",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gwen-jg-3.mp4",
+     "video_id": "CGYFFnF6mvg",
+     "start": 130
     }
    ],
    "trading_points": [
@@ -2865,6 +2985,16 @@
      "path": "assets/clips/gwen-mid.mp4",
      "video_id": "8SvzV6Cm0iA",
      "start": 96
+    },
+    {
+     "path": "assets/clips/gwen-mid-2.mp4",
+     "video_id": "8SvzV6Cm0iA",
+     "start": 273
+    },
+    {
+     "path": "assets/clips/gwen-mid-3.mp4",
+     "video_id": "8SvzV6Cm0iA",
+     "start": 365
     }
    ],
    "trading_points": [
@@ -2917,6 +3047,16 @@
      "path": "assets/clips/gwen-top.mp4",
      "video_id": "WD7wLoEYJ4E",
      "start": 27
+    },
+    {
+     "path": "assets/clips/gwen-top-2.mp4",
+     "video_id": "HcRzQdeWS1A",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/gwen-top-3.mp4",
+     "video_id": "ZKCmhd-rj30",
+     "start": 12
     }
    ],
    "trading_points": [
@@ -2973,6 +3113,16 @@
      "path": "assets/clips/hecarim-jg.mp4",
      "video_id": "yzggDuhvip8",
      "start": 1073
+    },
+    {
+     "path": "assets/clips/hecarim-jg-2.mp4",
+     "video_id": "yzggDuhvip8",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/hecarim-jg-3.mp4",
+     "video_id": "yzggDuhvip8",
+     "start": 115
     }
    ],
    "trading_points": [
@@ -3060,6 +3210,16 @@
      "path": "assets/clips/hwei-nautilus-bot.mp4",
      "video_id": "VVezL3YXbfo",
      "start": 1096
+    },
+    {
+     "path": "assets/clips/hwei-nautilus-bot-2.mp4",
+     "video_id": "VVezL3YXbfo",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/hwei-nautilus-bot-3.mp4",
+     "video_id": "VVezL3YXbfo",
+     "start": 90
     }
    ],
    "trading_points": [
@@ -3107,6 +3267,16 @@
      "path": "assets/clips/hwei-mid.mp4",
      "video_id": "hX_-Vzv6v4E",
      "start": 15
+    },
+    {
+     "path": "assets/clips/hwei-mid-2.mp4",
+     "video_id": "gTd2VCNp4cc",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/hwei-mid-3.mp4",
+     "video_id": "gTd2VCNp4cc",
+     "start": 282
     }
    ],
    "trading_points": [
@@ -3166,6 +3336,16 @@
      "path": "assets/clips/illaoi-top.mp4",
      "video_id": "EkNpdm3Oebc",
      "start": 295
+    },
+    {
+     "path": "assets/clips/illaoi-top-2.mp4",
+     "video_id": "Uu71YSkOo9c",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/illaoi-top-3.mp4",
+     "video_id": "6FtWhlEPjog",
+     "start": 11
     }
    ],
    "trading_points": [
@@ -3233,6 +3413,16 @@
      "path": "assets/clips/irelia-top.mp4",
      "video_id": "xrnh2fUkDkw",
      "start": 6
+    },
+    {
+     "path": "assets/clips/irelia-top-2.mp4",
+     "video_id": "0pGESQ81pnM",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/irelia-top-3.mp4",
+     "video_id": "TFgu-xBqaAg",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -3289,6 +3479,16 @@
      "path": "assets/clips/jarvan-iv-jg.mp4",
      "video_id": "FX3gRxS7C9s",
      "start": 789
+    },
+    {
+     "path": "assets/clips/jarvan-iv-jg-2.mp4",
+     "video_id": "Ub7jqOslAJw",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jarvan-iv-jg-3.mp4",
+     "video_id": "Ub7jqOslAJw",
+     "start": 96
     }
    ],
    "trading_points": [
@@ -3341,6 +3541,16 @@
      "path": "assets/clips/jax-jg.mp4",
      "video_id": "kNaTD5e8DlI",
      "start": 475
+    },
+    {
+     "path": "assets/clips/jax-jg-2.mp4",
+     "video_id": "BcUKiUQpRu0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jax-jg-3.mp4",
+     "video_id": "qRDntHK9qcA",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -3407,6 +3617,16 @@
      "path": "assets/clips/jax-top.mp4",
      "video_id": "rT75n5t5Nvo",
      "start": 0
+    },
+    {
+     "path": "assets/clips/jax-top-2.mp4",
+     "video_id": "ephbLdlRUZ4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jax-top-3.mp4",
+     "video_id": "ixztwOF8CuY",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -3463,6 +3683,16 @@
      "path": "assets/clips/jayce-mid.mp4",
      "video_id": "0gbmTCwXK9Q",
      "start": 288
+    },
+    {
+     "path": "assets/clips/jayce-mid-2.mp4",
+     "video_id": "0gbmTCwXK9Q",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jayce-mid-3.mp4",
+     "video_id": "0gbmTCwXK9Q",
+     "start": 108
     }
    ],
    "trading_points": [
@@ -3523,6 +3753,16 @@
      "path": "assets/clips/jayce-top.mp4",
      "video_id": "-aKeblIQKNc",
      "start": 8
+    },
+    {
+     "path": "assets/clips/jayce-top-2.mp4",
+     "video_id": "2JXVw9XuxOU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jayce-top-3.mp4",
+     "video_id": "e1NMgLam_Fc",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -3578,6 +3818,16 @@
      "path": "assets/clips/jhin-ashe-sup.mp4",
      "video_id": "ttwR5PVIDs8",
      "start": 576
+    },
+    {
+     "path": "assets/clips/jhin-ashe-sup-2.mp4",
+     "video_id": "ttwR5PVIDs8",
+     "start": 58
+    },
+    {
+     "path": "assets/clips/jhin-ashe-sup-3.mp4",
+     "video_id": "ttwR5PVIDs8",
+     "start": 250
     }
    ],
    "trading_points": [
@@ -3648,6 +3898,23 @@
    "win_points": [
     "Invade the enemy jungle and keep stealing camps until their jungler stops functioning.",
     "Take the lead built in bot, lane-swap to top, and extend pressure to the Tier 2 tower to control the whole map."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/jhin-rakan-bot-1.mp4",
+     "video_id": "V3ssvq00_nY",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jhin-rakan-bot-2.mp4",
+     "video_id": "V3ssvq00_nY",
+     "start": 159
+    },
+    {
+     "path": "assets/clips/jhin-rakan-bot-3.mp4",
+     "video_id": "V3ssvq00_nY",
+     "start": 278
+    }
    ]
   },
   "Jinx + Braum|BOT": {
@@ -3668,6 +3935,16 @@
      "path": "assets/clips/jinx-braum-bot.mp4",
      "video_id": "Sx2Wt6kDZgQ",
      "start": 1607
+    },
+    {
+     "path": "assets/clips/jinx-braum-bot-2.mp4",
+     "video_id": "Sx2Wt6kDZgQ",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jinx-braum-bot-3.mp4",
+     "video_id": "Sx2Wt6kDZgQ",
+     "start": 122
     }
    ],
    "trading_points": [
@@ -3715,6 +3992,16 @@
      "path": "assets/clips/jinx-karma-sup.mp4",
      "video_id": "ACqTSBmUYSE",
      "start": 164
+    },
+    {
+     "path": "assets/clips/jinx-karma-sup-2.mp4",
+     "video_id": "ACqTSBmUYSE",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jinx-karma-sup-3.mp4",
+     "video_id": "ACqTSBmUYSE",
+     "start": 277
     }
    ],
    "trading_points": [
@@ -3762,6 +4049,16 @@
      "path": "assets/clips/jinx-nami-sup.mp4",
      "video_id": "yMBKBaZard0",
      "start": 150
+    },
+    {
+     "path": "assets/clips/jinx-nami-sup-2.mp4",
+     "video_id": "yMBKBaZard0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jinx-nami-sup-3.mp4",
+     "video_id": "yMBKBaZard0",
+     "start": 245
     }
    ],
    "trading_points": [
@@ -3808,6 +4105,16 @@
      "path": "assets/clips/jinx-renata-glasc-bot.mp4",
      "video_id": "skjtnOrg5D4",
      "start": 403
+    },
+    {
+     "path": "assets/clips/jinx-renata-glasc-bot-2.mp4",
+     "video_id": "skjtnOrg5D4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/jinx-renata-glasc-bot-3.mp4",
+     "video_id": "skjtnOrg5D4",
+     "start": 97
     }
    ],
    "trading_points": [
@@ -3855,6 +4162,16 @@
      "path": "assets/clips/jinx-bot.mp4",
      "video_id": "hkfwhPv2GPs",
      "start": 187
+    },
+    {
+     "path": "assets/clips/jinx-bot-2.mp4",
+     "video_id": "hkfwhPv2GPs",
+     "start": 22
+    },
+    {
+     "path": "assets/clips/jinx-bot-3.mp4",
+     "video_id": "hkfwhPv2GPs",
+     "start": 276
     }
    ],
    "trading_points": [
@@ -3916,6 +4233,16 @@
      "path": "assets/clips/k-sante-top.mp4",
      "video_id": "R2s0bLq5gXI",
      "start": 15
+    },
+    {
+     "path": "assets/clips/k-sante-top-2.mp4",
+     "video_id": "7xmq6Dfrj2A",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/k-sante-top-3.mp4",
+     "video_id": "nTEIU5xYqZM",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -3973,6 +4300,16 @@
      "path": "assets/clips/kai-sa-lulu-sup.mp4",
      "video_id": "R4HaKMqYnGU",
      "start": 476
+    },
+    {
+     "path": "assets/clips/kai-sa-lulu-sup-2.mp4",
+     "video_id": "R4HaKMqYnGU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kai-sa-lulu-sup-3.mp4",
+     "video_id": "R4HaKMqYnGU",
+     "start": 90
     }
    ],
    "trading_points": [
@@ -4024,6 +4361,16 @@
      "path": "assets/clips/kai-sa-nami-sup.mp4",
      "video_id": "bnkt39A13vI",
      "start": 84
+    },
+    {
+     "path": "assets/clips/kai-sa-nami-sup-2.mp4",
+     "video_id": "bnkt39A13vI",
+     "start": 285
+    },
+    {
+     "path": "assets/clips/kai-sa-nami-sup-3.mp4",
+     "video_id": "bnkt39A13vI",
+     "start": 482
     }
    ],
    "trading_points": [
@@ -4071,6 +4418,16 @@
      "path": "assets/clips/kai-sa-nautilus-sup.mp4",
      "video_id": "Oi3VfP-uXXI",
      "start": 33
+    },
+    {
+     "path": "assets/clips/kai-sa-nautilus-sup-2.mp4",
+     "video_id": "Oi3VfP-uXXI",
+     "start": 223
+    },
+    {
+     "path": "assets/clips/kai-sa-nautilus-sup-3.mp4",
+     "video_id": "Oi3VfP-uXXI",
+     "start": 325
     }
    ],
    "trading_points": [
@@ -4121,6 +4478,16 @@
      "path": "assets/clips/kai-sa-pyke-bot.mp4",
      "video_id": "bouSVgPAcjs",
      "start": 18
+    },
+    {
+     "path": "assets/clips/kai-sa-pyke-bot-2.mp4",
+     "video_id": "bouSVgPAcjs",
+     "start": 119
+    },
+    {
+     "path": "assets/clips/kai-sa-pyke-bot-3.mp4",
+     "video_id": "bouSVgPAcjs",
+     "start": 277
     }
    ],
    "trading_points": [
@@ -4166,6 +4533,16 @@
      "path": "assets/clips/kai-sa-thresh-sup.mp4",
      "video_id": "NrjR5Nt6SOU",
      "start": 14
+    },
+    {
+     "path": "assets/clips/kai-sa-thresh-sup-2.mp4",
+     "video_id": "NrjR5Nt6SOU",
+     "start": 156
+    },
+    {
+     "path": "assets/clips/kai-sa-thresh-sup-3.mp4",
+     "video_id": "NrjR5Nt6SOU",
+     "start": 263
     }
    ],
    "trading_points": [
@@ -4212,6 +4589,16 @@
      "path": "assets/clips/kai-sa-vel-koz-sup.mp4",
      "video_id": "OE21mm2wyHY",
      "start": 119
+    },
+    {
+     "path": "assets/clips/kai-sa-vel-koz-sup-2.mp4",
+     "video_id": "OE21mm2wyHY",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kai-sa-vel-koz-sup-3.mp4",
+     "video_id": "OE21mm2wyHY",
+     "start": 254
     }
    ],
    "trading_points": [
@@ -4263,6 +4650,16 @@
      "path": "assets/clips/kai-sa-top.mp4",
      "video_id": "ls-GK4tWzW8",
      "start": 15
+    },
+    {
+     "path": "assets/clips/kai-sa-top-2.mp4",
+     "video_id": "ls-GK4tWzW8",
+     "start": 130
+    },
+    {
+     "path": "assets/clips/kai-sa-top-3.mp4",
+     "video_id": "ls-GK4tWzW8",
+     "start": 220
     }
    ],
    "trading_points": [
@@ -4320,6 +4717,16 @@
      "path": "assets/clips/kalista-shen-bot.mp4",
      "video_id": "TSyjBnraAq0",
      "start": 642
+    },
+    {
+     "path": "assets/clips/kalista-shen-bot-2.mp4",
+     "video_id": "TSyjBnraAq0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kalista-shen-bot-3.mp4",
+     "video_id": "TSyjBnraAq0",
+     "start": 230
     }
    ],
    "trading_points": [
@@ -4403,6 +4810,16 @@
      "path": "assets/clips/karthus-jg.mp4",
      "video_id": "VL-sGDmfZRs",
      "start": 323
+    },
+    {
+     "path": "assets/clips/karthus-jg-2.mp4",
+     "video_id": "VL-sGDmfZRs",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/karthus-jg-3.mp4",
+     "video_id": "VL-sGDmfZRs",
+     "start": 102
     }
    ],
    "trading_points": [
@@ -4465,6 +4882,16 @@
      "path": "assets/clips/kassadin-mid.mp4",
      "video_id": "sctIDFMhgLo",
      "start": 36
+    },
+    {
+     "path": "assets/clips/kassadin-mid-2.mp4",
+     "video_id": "BqSAB2JW95o",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kassadin-mid-3.mp4",
+     "video_id": "Ku4JVDIv-Qk",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -4560,6 +4987,16 @@
      "path": "assets/clips/katarina-mid.mp4",
      "video_id": "ZUYL2pef5c4",
      "start": 19
+    },
+    {
+     "path": "assets/clips/katarina-mid-2.mp4",
+     "video_id": "ym8KafhMurw",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/katarina-mid-3.mp4",
+     "video_id": "ym8KafhMurw",
+     "start": 111
     }
    ],
    "trading_points": [
@@ -4614,6 +5051,11 @@
      "path": "assets/clips/kayle-mid.mp4",
      "video_id": "_2yhhyv12Mk",
      "start": 23
+    },
+    {
+     "path": "assets/clips/kayle-mid-2.mp4",
+     "video_id": "_2yhhyv12Mk",
+     "start": 113
     }
    ],
    "trading_points": [
@@ -4678,6 +5120,16 @@
      "path": "assets/clips/kayle-top.mp4",
      "video_id": "VVgV66h9mmQ",
      "start": 20
+    },
+    {
+     "path": "assets/clips/kayle-top-2.mp4",
+     "video_id": "ZQBZ4G0SGXc",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kayle-top-3.mp4",
+     "video_id": "trNl7twZFgo",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -4735,6 +5187,16 @@
      "path": "assets/clips/kayn-jg.mp4",
      "video_id": "vMzWTsMXHmE",
      "start": 402
+    },
+    {
+     "path": "assets/clips/kayn-jg-2.mp4",
+     "video_id": "qG8xy3O5Rgs",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kayn-jg-3.mp4",
+     "video_id": "qG8xy3O5Rgs",
+     "start": 121
     }
    ],
    "trading_points": [
@@ -4791,6 +5253,16 @@
      "path": "assets/clips/kennen-top.mp4",
      "video_id": "VyqhHv0qoR0",
      "start": 10
+    },
+    {
+     "path": "assets/clips/kennen-top-2.mp4",
+     "video_id": "ssqpjgLUgDI",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/kennen-top-3.mp4",
+     "video_id": "ssqpjgLUgDI",
+     "start": 107
     }
    ],
    "trading_points": [
@@ -4849,6 +5321,11 @@
      "path": "assets/clips/kindred-jg.mp4",
      "video_id": "cVVuzooxY7s",
      "start": 481
+    },
+    {
+     "path": "assets/clips/kindred-jg-2.mp4",
+     "video_id": "Ossb6uiTAsc",
+     "start": 0
     }
    ],
    "trading_points": [

@@ -5390,6 +5390,20 @@
      "path": "assets/clips/kled-top.mp4",
      "video_id": "9LC2lhGh4SQ",
      "start": 156
+    },
+    {
+     "path": "assets/clips/kled-top-2.mp4",
+     "video_id": "Y9WHuVitbeg",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Kid in the top lane. One of the"
+    },
+    {
+     "path": "assets/clips/kled-top-3.mp4",
+     "video_id": "VTlgsY9DBis",
+     "start": 14,
+     "method": "engage",
+     "quote": "to go for small thread like this, then back off. You can fight him here a"
     }
    ],
    "trading_points": [
@@ -5448,6 +5462,20 @@
      "path": "assets/clips/lee-sin-jg.mp4",
      "video_id": "-taO5cXIvQc",
      "start": 582
+    },
+    {
+     "path": "assets/clips/lee-sin-jg-2.mp4",
+     "video_id": "_ISfJzhVBvQ",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Le in the jungle. And today"
+    },
+    {
+     "path": "assets/clips/lee-sin-jg-3.mp4",
+     "video_id": "_ISfJzhVBvQ",
+     "start": 185,
+     "method": "allin",
+     "quote": "most likely not since Rexai is recalling now. One good thing is Looked for a gank"
     }
    ],
    "trading_points": [
@@ -5500,6 +5528,20 @@
      "path": "assets/clips/lee-sin-top.mp4",
      "video_id": "s2g7Creemrg",
      "start": 13
+    },
+    {
+     "path": "assets/clips/lee-sin-top-2.mp4",
+     "video_id": "OikHjmW9Ehc",
+     "start": 63,
+     "method": "dive",
+     "quote": "anyway, level two, with my uh dive. Now, it's going to be a bit harder. We don't"
+    },
+    {
+     "path": "assets/clips/lee-sin-top-3.mp4",
+     "video_id": "OikHjmW9Ehc",
+     "start": 156,
+     "method": "kite",
+     "quote": "fight here. I will one shot this silus. Auto W auto Q the le kite away from the"
     }
    ],
    "trading_points": [
@@ -5556,6 +5598,20 @@
      "path": "assets/clips/lissandra-top.mp4",
      "video_id": "qUyG2oRszUM",
      "start": 101
+    },
+    {
+     "path": "assets/clips/lissandra-top-2.mp4",
+     "video_id": "ijs8Vp3bRMA",
+     "start": 37,
+     "method": "trade",
+     "quote": "No, I'm kidding. I'm kidding. I think I can flash for a small trade."
+    },
+    {
+     "path": "assets/clips/lissandra-top-3.mp4",
+     "video_id": "ijs8Vp3bRMA",
+     "start": 147,
+     "method": "evidence",
+     "quote": "Range top laners plus bomb plating plus playing under tower from minute one."
     }
    ],
    "trading_points": [
@@ -5662,6 +5718,20 @@
      "path": "assets/clips/lucian-braum-bot.mp4",
      "video_id": "bGwgTvRMLus",
      "start": 79
+    },
+    {
+     "path": "assets/clips/lucian-braum-bot-2.mp4",
+     "video_id": "bGwgTvRMLus",
+     "start": 178,
+     "method": "dive",
+     "quote": "We're going to push this web and try to dive this uh Braum."
+    },
+    {
+     "path": "assets/clips/lucian-braum-bot-3.mp4",
+     "video_id": "bGwgTvRMLus",
+     "start": 313,
+     "method": "engage",
+     "quote": "reach here with the queue? Lilia is getting engaged on. No, no, no, no, no."
     }
    ],
    "trading_points": [

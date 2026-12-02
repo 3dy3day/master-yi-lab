@@ -5804,6 +5804,20 @@
      "path": "assets/clips/malphite-top.mp4",
      "video_id": "oEN4if9edS8",
      "start": 7
+    },
+    {
+     "path": "assets/clips/malphite-top-2.mp4",
+     "video_id": "2OA22oTfruU",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Malphite in the top lane, one of"
+    },
+    {
+     "path": "assets/clips/malphite-top-3.mp4",
+     "video_id": "60NI_AvZRlY",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Malifight in the top lane, which"
     }
    ],
    "trading_points": [
@@ -5860,6 +5874,13 @@
      "path": "assets/clips/malzahar-mid.mp4",
      "video_id": "VBYjCdMEe1o",
      "start": 28
+    },
+    {
+     "path": "assets/clips/malzahar-mid-2.mp4",
+     "video_id": "VBYjCdMEe1o",
+     "start": 258,
+     "method": "dive",
+     "quote": "try to look for the dive after if he walks up."
     }
    ],
    "trading_points": [
@@ -5907,6 +5928,20 @@
      "path": "assets/clips/malzahar-top.mp4",
      "video_id": "Pja-XlOHcbI",
      "start": 346
+    },
+    {
+     "path": "assets/clips/malzahar-top-2.mp4",
+     "video_id": "Pja-XlOHcbI",
+     "start": 6,
+     "method": "dive",
+     "quote": "explain step by step on how to beat him. You have to dive him at at least two or"
+    },
+    {
+     "path": "assets/clips/malzahar-top-3.mp4",
+     "video_id": "Pja-XlOHcbI",
+     "start": 125,
+     "method": "dive",
+     "quote": "Okay, try to look for another dive here. We just need one small thread. As I told"
     }
    ],
    "trading_points": [
@@ -5977,6 +6012,29 @@
    "win_points": [
     "Dive the enemy bot repeatedly until they stop functioning, then roam and dive other lanes.",
     "Win bot lane and stack dragons off the control."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/mel-alistar-bot-1.mp4",
+     "video_id": "_FFBqF57kSs",
+     "start": 100,
+     "method": "evidence",
+     "quote": "&gt;&gt; I think we just wait level three. We outscale very hard anyway. Yeah,"
+    },
+    {
+     "path": "assets/clips/mel-alistar-bot-2.mp4",
+     "video_id": "_FFBqF57kSs",
+     "start": 365,
+     "method": "engage",
+     "quote": "lane and I was going to go AP and then you would go in and I press R on you."
+    },
+    {
+     "path": "assets/clips/mel-alistar-bot-3.mp4",
+     "video_id": "_FFBqF57kSs",
+     "start": 459,
+     "method": "dive",
+     "quote": "&gt;&gt; Oh, let me go ward. &gt;&gt; Oh, Alistar is top. We dive. We die."
+    }
    ]
   },
   "Mel + Nami|BOT": {
@@ -6015,6 +6073,15 @@
    "win_points": [
     "Keep chipping with freezes and short trades, and play off Nami's Flash being down.",
     "Your lane is stronger, so keep stacking drakes."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/mel-nami-bot-1.mp4",
+     "video_id": "pqQ-tYFFGUU",
+     "start": 1271,
+     "method": "engage",
+     "quote": "&rlm;engages anyight"
+    }
    ]
   },
   "Miss Fortune|BOT": {
@@ -6035,6 +6102,20 @@
      "path": "assets/clips/miss-fortune-bot.mp4",
      "video_id": "GWABTOhgAdY",
      "start": 67
+    },
+    {
+     "path": "assets/clips/miss-fortune-bot-2.mp4",
+     "video_id": "GWABTOhgAdY",
+     "start": 213,
+     "method": "dive",
+     "quote": "to try to push the wave quickly. We will try to look for the dive right now."
+    },
+    {
+     "path": "assets/clips/miss-fortune-bot-3.mp4",
+     "video_id": "GWABTOhgAdY",
+     "start": 327,
+     "method": "dive",
+     "quote": "better know there is a dive coming. Let's go. I will get level six from"
     }
    ],
    "trading_points": [
@@ -6095,6 +6176,13 @@
      "path": "assets/clips/mordekaiser-top.mp4",
      "video_id": "KRbrz0SV6AQ",
      "start": 22
+    },
+    {
+     "path": "assets/clips/mordekaiser-top-2.mp4",
+     "video_id": "5lBLTWqZ0AU",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Moriciser on the top. One of the"
     }
    ],
    "trading_points": [
@@ -6152,6 +6240,20 @@
      "path": "assets/clips/naafiri-jg.mp4",
      "video_id": "guAHyff1SUM",
      "start": 216
+    },
+    {
+     "path": "assets/clips/naafiri-jg-2.mp4",
+     "video_id": "sXyeQOKx0NU",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Nefiri in the jungle. One of the"
+    },
+    {
+     "path": "assets/clips/naafiri-jg-3.mp4",
+     "video_id": "sXyeQOKx0NU",
+     "start": 92,
+     "method": "dive",
+     "quote": "us though cuz my champion can dive very very easily while she's playing against"
     }
    ],
    "trading_points": [
@@ -6226,6 +6328,20 @@
      "path": "assets/clips/nasus-top.mp4",
      "video_id": "FjS1wvUxIg4",
      "start": 0
+    },
+    {
+     "path": "assets/clips/nasus-top-2.mp4",
+     "video_id": "1FZ-M401Amc",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys. What is up? Today we're playing against Nasus in the top lane. One of"
+    },
+    {
+     "path": "assets/clips/nasus-top-3.mp4",
+     "video_id": "34e3xHkEaU4",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys. What is up to that play against Nasus in the top lane? One of the"
     }
    ],
    "trading_points": [
@@ -6322,6 +6438,20 @@
      "path": "assets/clips/nidalee-jg.mp4",
      "video_id": "jL0s5zucxWk",
      "start": 315
+    },
+    {
+     "path": "assets/clips/nidalee-jg-2.mp4",
+     "video_id": "jL0s5zucxWk",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Nelli in the jungle. One of the"
+    },
+    {
+     "path": "assets/clips/nidalee-jg-3.mp4",
+     "video_id": "jL0s5zucxWk",
+     "start": 140,
+     "method": "engage",
+     "quote": "fight this out. &gt;&gt; He is slowed. Yeah, I don't think we can"
     }
    ],
    "trading_points": [
@@ -6371,6 +6501,13 @@
      "path": "assets/clips/nocturne-top.mp4",
      "video_id": "jToiEI3WVrk",
      "start": 8
+    },
+    {
+     "path": "assets/clips/nocturne-top-2.mp4",
+     "video_id": "jToiEI3WVrk",
+     "start": 239,
+     "method": "dive",
+     "quote": "Dive that nocturn. Said freezing. Hey, what you what?"
     }
    ],
    "trading_points": [
@@ -6422,6 +6559,20 @@
      "path": "assets/clips/olaf-jg.mp4",
      "video_id": "9nyCCaFlOvI",
      "start": 842
+    },
+    {
+     "path": "assets/clips/olaf-jg-2.mp4",
+     "video_id": "9nyCCaFlOvI",
+     "start": 9,
+     "method": "evidence",
+     "quote": "right? But hey guys, what is up today? We're playing against all up in the"
+    },
+    {
+     "path": "assets/clips/olaf-jg-3.mp4",
+     "video_id": "9nyCCaFlOvI",
+     "start": 105,
+     "method": "dive",
+     "quote": "All right, let's go. Let's go. Oo, set actually looked for the dive in the top"
     }
    ],
    "trading_points": [
@@ -6481,6 +6632,13 @@
      "path": "assets/clips/olaf-top.mp4",
      "video_id": "s_lDsY2IqyI",
      "start": 43
+    },
+    {
+     "path": "assets/clips/olaf-top-2.mp4",
+     "video_id": "5JdMRbaYF7c",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Olive in the top lane. One of"
     }
    ],
    "trading_points": [
@@ -6537,6 +6695,20 @@
      "path": "assets/clips/orianna-top.mp4",
      "video_id": "dbdzJQjmIQI",
      "start": 394
+    },
+    {
+     "path": "assets/clips/orianna-top-2.mp4",
+     "video_id": "dbdzJQjmIQI",
+     "start": 15,
+     "method": "evidence",
+     "quote": "very aggressive. Mastery top is basically the destroyer of all range top"
+    },
+    {
+     "path": "assets/clips/orianna-top-3.mp4",
+     "video_id": "dbdzJQjmIQI",
+     "start": 179,
+     "method": "dive",
+     "quote": "going to dive her again. I'm stacking this wave with the next wave. And guess"
     }
    ],
    "trading_points": [
@@ -6590,6 +6762,20 @@
      "path": "assets/clips/ornn-top.mp4",
      "video_id": "q40XFVulCWM",
      "start": 92
+    },
+    {
+     "path": "assets/clips/ornn-top-2.mp4",
+     "video_id": "UiAXjyHCqYw",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against AR in the top lane. One of the"
+    },
+    {
+     "path": "assets/clips/ornn-top-3.mp4",
+     "video_id": "qsaoTVSQoLM",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys. What is up? Today we're playing against Ornn in the top lane. One of the"
     }
    ],
    "trading_points": [
@@ -6653,6 +6839,20 @@
      "path": "assets/clips/pantheon-top.mp4",
      "video_id": "FQiBIesu3jA",
      "start": 6
+    },
+    {
+     "path": "assets/clips/pantheon-top-2.mp4",
+     "video_id": "BJhtvEygrq4",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Bantheon in the top lane. One of"
+    },
+    {
+     "path": "assets/clips/pantheon-top-3.mp4",
+     "video_id": "l4hBBmdd7rY",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Ban the top lane. One of the"
     }
    ],
    "trading_points": [

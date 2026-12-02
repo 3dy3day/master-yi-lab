@@ -6910,6 +6910,20 @@
      "path": "assets/clips/poppy-top.mp4",
      "video_id": "AjR2xQUrB8w",
      "start": 446
+    },
+    {
+     "path": "assets/clips/poppy-top-2.mp4",
+     "video_id": "AjR2xQUrB8w",
+     "start": 25,
+     "method": "dive",
+     "quote": "going for that dive against her. Let's go. Just going to push this web right"
+    },
+    {
+     "path": "assets/clips/poppy-top-3.mp4",
+     "video_id": "AjR2xQUrB8w",
+     "start": 145,
+     "method": "dive",
+     "quote": "wave. I might be able to look for the dive. I just need a small thread right"
     }
    ],
    "trading_points": [
@@ -6961,6 +6975,20 @@
      "path": "assets/clips/qiyana-top.mp4",
      "video_id": "trklo0AwBxE",
      "start": 16
+    },
+    {
+     "path": "assets/clips/qiyana-top-2.mp4",
+     "video_id": "trklo0AwBxE",
+     "start": 119,
+     "method": "evidence",
+     "quote": "here. Auto W auto. One more. Beautiful. She used both of her invisibilities."
+    },
+    {
+     "path": "assets/clips/qiyana-top-3.mp4",
+     "video_id": "trklo0AwBxE",
+     "start": 288,
+     "method": "dive",
+     "quote": "I'm just going to go for the dive now. By the way, we do not care. I am diving"
     }
    ],
    "trading_points": [
@@ -7012,6 +7040,13 @@
      "path": "assets/clips/quinn-top.mp4",
      "video_id": "ZBnHUzW78ls",
      "start": 461
+    },
+    {
+     "path": "assets/clips/quinn-top-2.mp4",
+     "video_id": "ZBnHUzW78ls",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Quinn in the top lane. One of"
     }
    ],
    "trading_points": [
@@ -7062,6 +7097,20 @@
      "path": "assets/clips/rammus-jg.mp4",
      "video_id": "550xSl-5LY8",
      "start": 756
+    },
+    {
+     "path": "assets/clips/rammus-jg-2.mp4",
+     "video_id": "xzMQrWE94AE",
+     "start": 17,
+     "method": "evidence",
+     "quote": "But yeah, a lot of people think Ramos counters mastery very, very hard. But if"
+    },
+    {
+     "path": "assets/clips/rammus-jg-3.mp4",
+     "video_id": "xzMQrWE94AE",
+     "start": 133,
+     "method": "kite",
+     "quote": "serrated Derek, so I should be able to beat him. Just kite away from him when"
     }
    ],
    "trading_points": [
@@ -7116,6 +7165,20 @@
      "path": "assets/clips/rammus-top.mp4",
      "video_id": "PUp2n2jzDcw",
      "start": 237
+    },
+    {
+     "path": "assets/clips/rammus-top-2.mp4",
+     "video_id": "PUp2n2jzDcw",
+     "start": 0,
+     "method": "evidence",
+     "quote": "He has ghost plus TB. He thinks like Ramos is a big counter for mastery top,"
+    },
+    {
+     "path": "assets/clips/rammus-top-3.mp4",
+     "video_id": "PUp2n2jzDcw",
+     "start": 142,
+     "method": "evidence",
+     "quote": "&gt;&gt; I want to bait his W first before I go for the all out against him. One more."
     }
    ],
    "trading_points": [
@@ -7185,6 +7248,20 @@
      "path": "assets/clips/renekton-top.mp4",
      "video_id": "onh7JGENVuw",
      "start": 21
+    },
+    {
+     "path": "assets/clips/renekton-top-2.mp4",
+     "video_id": "1Qedk0bARWs",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Renekton in the top lane. He has"
+    },
+    {
+     "path": "assets/clips/renekton-top-3.mp4",
+     "video_id": "9bGV7AsIgtM",
+     "start": 0,
+     "method": "trade",
+     "quote": "Okay, I'm going to queue into this guy and go for a small trade and kite to the"
     }
    ],
    "trading_points": [
@@ -7242,6 +7319,20 @@
      "path": "assets/clips/rengar-jg.mp4",
      "video_id": "n9N2P1_Oxwk",
      "start": 33
+    },
+    {
+     "path": "assets/clips/rengar-jg-2.mp4",
+     "video_id": "n9N2P1_Oxwk",
+     "start": 160,
+     "method": "engage",
+     "quote": "in now. I'm just going to smite this and fight him. Let's go. Oh, he's mad. He's"
+    },
+    {
+     "path": "assets/clips/rengar-jg-3.mp4",
+     "video_id": "n9N2P1_Oxwk",
+     "start": 296,
+     "method": "evidence",
+     "quote": "for the Mahar after. I literally have seven kills at 6 minutes by the way."
     }
    ],
    "trading_points": [
@@ -7300,6 +7391,20 @@
      "path": "assets/clips/riven-top.mp4",
      "video_id": "zoMOHSbcwSg",
      "start": 0
+    },
+    {
+     "path": "assets/clips/riven-top-2.mp4",
+     "video_id": "OhyZmZUy2eU",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Riven in the top lane. One of"
+    },
+    {
+     "path": "assets/clips/riven-top-3.mp4",
+     "video_id": "R58Fc0B_H_M",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys. What is up? Today we're playing against Riven in the top lane, one of"
     }
    ],
    "trading_points": [
@@ -7365,6 +7470,20 @@
      "path": "assets/clips/rumble-top.mp4",
      "video_id": "ZCBNVg0_Ktg",
      "start": 21
+    },
+    {
+     "path": "assets/clips/rumble-top-2.mp4",
+     "video_id": "3_bq_k-hutc",
+     "start": 20,
+     "method": "dive",
+     "quote": "overall. So, I think at level two against Trumble, you can uh uh dive him"
+    },
+    {
+     "path": "assets/clips/rumble-top-3.mp4",
+     "video_id": "NY5hE8BPuDE",
+     "start": 25,
+     "method": "trade",
+     "quote": "the entire game. We're going to go for a small trade with him."
     }
    ],
    "trading_points": [
@@ -7423,6 +7542,20 @@
      "path": "assets/clips/ryze-mid.mp4",
      "video_id": "L1Ds2ZTzNUs",
      "start": 93
+    },
+    {
+     "path": "assets/clips/ryze-mid-2.mp4",
+     "video_id": "8flafP9iUbw",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hey guys, what is up? Today we're playing against Rise in the mid lane."
+    },
+    {
+     "path": "assets/clips/ryze-mid-3.mp4",
+     "video_id": "8flafP9iUbw",
+     "start": 126,
+     "method": "trade",
+     "quote": "might as well just go for the trade."
     }
    ],
    "trading_points": [
@@ -7481,6 +7614,20 @@
      "path": "assets/clips/ryze-top.mp4",
      "video_id": "IKHwR4HKT7E",
      "start": 6
+    },
+    {
+     "path": "assets/clips/ryze-top-2.mp4",
+     "video_id": "IKHwR4HKT7E",
+     "start": 162,
+     "method": "dive",
+     "quote": "be able to just dive him over and over."
+    },
+    {
+     "path": "assets/clips/ryze-top-3.mp4",
+     "video_id": "IKHwR4HKT7E",
+     "start": 323,
+     "method": "dive",
+     "quote": "much as possible. He knows I'll dive him if he comes back to top lane over and"
     }
    ],
    "trading_points": [
@@ -7534,6 +7681,20 @@
      "path": "assets/clips/sejuani-top.mp4",
      "video_id": "ioNMT6sRpUw",
      "start": 401
+    },
+    {
+     "path": "assets/clips/sejuani-top-2.mp4",
+     "video_id": "ioNMT6sRpUw",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Suani in the top lane. One of"
+    },
+    {
+     "path": "assets/clips/sejuani-top-3.mp4",
+     "video_id": "ioNMT6sRpUw",
+     "start": 148,
+     "method": "dive",
+     "quote": "don't think I can dive her. Don't really deal much damage to her. As you can see,"
     }
    ],
    "trading_points": [
@@ -7600,6 +7761,20 @@
      "path": "assets/clips/sett-top.mp4",
      "video_id": "S0Q3hceSU5I",
      "start": 13
+    },
+    {
+     "path": "assets/clips/sett-top-2.mp4",
+     "video_id": "RrJ6DICOdPc",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against certain the top lane. One of the"
+    },
+    {
+     "path": "assets/clips/sett-top-3.mp4",
+     "video_id": "rR57rLhK0so",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Sett in the top lane, one of the"
     }
    ],
    "trading_points": [
@@ -7655,6 +7830,20 @@
      "path": "assets/clips/shaco-jg.mp4",
      "video_id": "vYKBbe7EO9E",
      "start": 590
+    },
+    {
+     "path": "assets/clips/shaco-jg-2.mp4",
+     "video_id": "vYKBbe7EO9E",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Shako in the jungle. One of the"
+    },
+    {
+     "path": "assets/clips/shaco-jg-3.mp4",
+     "video_id": "vYKBbe7EO9E",
+     "start": 218,
+     "method": "dive",
+     "quote": "try to look for the dive. We are going to wait 14 seconds for my"
     }
    ],
    "trading_points": [
@@ -7707,6 +7896,20 @@
      "path": "assets/clips/shaco-top.mp4",
      "video_id": "jil1_y6u_gc",
      "start": 163
+    },
+    {
+     "path": "assets/clips/shaco-top-2.mp4",
+     "video_id": "jil1_y6u_gc",
+     "start": 291,
+     "method": "engage",
+     "quote": "We are going to go on him right now and try to fight him. He used his Q. I'm"
+    },
+    {
+     "path": "assets/clips/shaco-top-3.mp4",
+     "video_id": "jil1_y6u_gc",
+     "start": 394,
+     "method": "evidence",
+     "quote": "What is the hardest match up for mastery? I would say something like Sett"
     }
    ],
    "trading_points": [
@@ -7769,6 +7972,20 @@
      "path": "assets/clips/shen-top.mp4",
      "video_id": "gu0_wBrsjCQ",
      "start": 1
+    },
+    {
+     "path": "assets/clips/shen-top-2.mp4",
+     "video_id": "2iBM2HmBH3I",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up today with my again Shen in the top lane one of the hardest"
+    },
+    {
+     "path": "assets/clips/shen-top-3.mp4",
+     "video_id": "7izDIk3wqfQ",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Shen in the top lane which is"
     }
    ],
    "trading_points": [
@@ -7826,6 +8043,20 @@
      "path": "assets/clips/shyvana-top.mp4",
      "video_id": "bkLzgejjM60",
      "start": 375
+    },
+    {
+     "path": "assets/clips/shyvana-top-2.mp4",
+     "video_id": "bkLzgejjM60",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Shivana in the top lane. One of"
+    },
+    {
+     "path": "assets/clips/shyvana-top-3.mp4",
+     "video_id": "bkLzgejjM60",
+     "start": 149,
+     "method": "dive",
+     "quote": "Avalanche is on. So, you better know I'm making that dive right now. Let's go."
     }
    ],
    "trading_points": [
@@ -7882,6 +8113,20 @@
      "path": "assets/clips/singed-top.mp4",
      "video_id": "35X0SiGoISY",
      "start": 6
+    },
+    {
+     "path": "assets/clips/singed-top-2.mp4",
+     "video_id": "F7qAjMglV80",
+     "start": 0,
+     "method": "trade",
+     "quote": "Hello. Hello, Mr. Sans. We're going to offer a small trade. Q my Q is going to"
+    },
+    {
+     "path": "assets/clips/singed-top-3.mp4",
+     "video_id": "m4l_aI0ze_k",
+     "start": 42,
+     "method": "kite",
+     "quote": "a small thread kite away. He's trying to level up from this minion and uh bull me"
     }
    ],
    "trading_points": [
@@ -7954,6 +8199,20 @@
      "path": "assets/clips/sion-top.mp4",
      "video_id": "8_YEMESnKXw",
      "start": 12
+    },
+    {
+     "path": "assets/clips/sion-top-2.mp4",
+     "video_id": "TdeXkjS05bk",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up today we're playing against Sion in the top lane, one of the"
+    },
+    {
+     "path": "assets/clips/sion-top-3.mp4",
+     "video_id": "qLUcP21Pqyo",
+     "start": 0,
+     "method": "evidence",
+     "quote": "I mean, you don't have to when you fion, you don't have to kill him a lot. You"
     }
    ],
    "trading_points": [
@@ -8011,6 +8270,20 @@
      "path": "assets/clips/smolder-milio-sup.mp4",
      "video_id": "V6TXspSTdIk",
      "start": 329
+    },
+    {
+     "path": "assets/clips/smolder-milio-sup-2.mp4",
+     "video_id": "V6TXspSTdIk",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing support mastery with Kaisa, one of the"
+    },
+    {
+     "path": "assets/clips/smolder-milio-sup-3.mp4",
+     "video_id": "V6TXspSTdIk",
+     "start": 138,
+     "method": "dive",
+     "quote": "just insta flash on the mele. By the way, we should dive. We should dive for"
     }
    ],
    "trading_points": [
@@ -8058,6 +8331,20 @@
      "path": "assets/clips/smolder-pyke-sup.mp4",
      "video_id": "fpIBpTjiVY0",
      "start": 16
+    },
+    {
+     "path": "assets/clips/smolder-pyke-sup-2.mp4",
+     "video_id": "fpIBpTjiVY0",
+     "start": 218,
+     "method": "dive",
+     "quote": "the dive here by the way. Cue the stun from the bike. Beautiful."
+    },
+    {
+     "path": "assets/clips/smolder-pyke-sup-3.mp4",
+     "video_id": "fpIBpTjiVY0",
+     "start": 318,
+     "method": "evidence",
+     "quote": "&gt;&gt; But yeah, the best three AD carries I would say with mastery uh Draven, Jin,"
     }
    ],
    "trading_points": [
@@ -8106,6 +8393,20 @@
      "path": "assets/clips/smolder-thresh-bot.mp4",
      "video_id": "a4dQ64rKKcs",
      "start": 17
+    },
+    {
+     "path": "assets/clips/smolder-thresh-bot-2.mp4",
+     "video_id": "a4dQ64rKKcs",
+     "start": 131,
+     "method": "trade",
+     "quote": "respect, guys. See if I can look for that small trade"
+    },
+    {
+     "path": "assets/clips/smolder-thresh-bot-3.mp4",
+     "video_id": "a4dQ64rKKcs",
+     "start": 270,
+     "method": "trade",
+     "quote": "going to let me small trade the Smolder as well. We're probably going to try to"
     }
    ],
    "trading_points": [
@@ -8160,6 +8461,20 @@
      "path": "assets/clips/smolder-top.mp4",
      "video_id": "rQbKJggcFxI",
      "start": 49
+    },
+    {
+     "path": "assets/clips/smolder-top-2.mp4",
+     "video_id": "AvZJezTt8Q0",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Smolder in the top lane, which"
+    },
+    {
+     "path": "assets/clips/smolder-top-3.mp4",
+     "video_id": "JFj-nLKsmzw",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Smolder in the top. One of the"
     }
    ],
    "trading_points": [
@@ -8217,6 +8532,20 @@
      "path": "assets/clips/soraka-top.mp4",
      "video_id": "uVj5p1LCjHk",
      "start": 183
+    },
+    {
+     "path": "assets/clips/soraka-top-2.mp4",
+     "video_id": "uVj5p1LCjHk",
+     "start": 88,
+     "method": "evidence",
+     "quote": "&gt;&gt; bro. There is no way. Okay, guys. I'm going to go for my unique build. I'll go"
+    },
+    {
+     "path": "assets/clips/soraka-top-3.mp4",
+     "video_id": "uVj5p1LCjHk",
+     "start": 274,
+     "method": "dive",
+     "quote": "dive. She has her barrier, so she's quite annoying. Dive. I got you guys. I"
     }
    ],
    "trading_points": [
@@ -8269,6 +8598,20 @@
      "path": "assets/clips/swain-mid.mp4",
      "video_id": "PI0sn0eaqjU",
      "start": 85
+    },
+    {
+     "path": "assets/clips/swain-mid-2.mp4",
+     "video_id": "PI0sn0eaqjU",
+     "start": 252,
+     "method": "solokill",
+     "quote": "up. Take basically all of his face. Maybe the next thread I can kill him"
+    },
+    {
+     "path": "assets/clips/swain-mid-3.mp4",
+     "video_id": "PI0sn0eaqjU",
+     "start": 358,
+     "method": "dive",
+     "quote": "of uh HP now, I think I can dive him from that HP. He just straight up comes"
     }
    ],
    "trading_points": [
@@ -8320,6 +8663,20 @@
      "path": "assets/clips/swain-top.mp4",
      "video_id": "ITcuI2MCSf4",
      "start": 12
+    },
+    {
+     "path": "assets/clips/swain-top-2.mp4",
+     "video_id": "ITcuI2MCSf4",
+     "start": 172,
+     "method": "trade",
+     "quote": "Okay, we're going to go for the trade and back off. Man, she is he's really"
+    },
+    {
+     "path": "assets/clips/swain-top-3.mp4",
+     "video_id": "ITcuI2MCSf4",
+     "start": 293,
+     "method": "solokill",
+     "quote": "Going to take the plant here. I'm actually going to go mid lane. Can kill"
     }
    ],
    "trading_points": [
@@ -8378,6 +8735,20 @@
      "path": "assets/clips/sylas-mid.mp4",
      "video_id": "oS7pXgnaG8M",
      "start": 113
+    },
+    {
+     "path": "assets/clips/sylas-mid-2.mp4",
+     "video_id": "zbMXi-IfjXI",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up? Today we're playing against Silus in the mid lane. One of"
+    },
+    {
+     "path": "assets/clips/sylas-mid-3.mp4",
+     "video_id": "uze5OQYEy1M",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Salis in the mid lane. One of"
     }
    ],
    "trading_points": [
@@ -8431,6 +8802,20 @@
      "path": "assets/clips/sylas-top.mp4",
      "video_id": "uF4hGvc522w",
      "start": 68
+    },
+    {
+     "path": "assets/clips/sylas-top-2.mp4",
+     "video_id": "uF4hGvc522w",
+     "start": 183,
+     "method": "trade",
+     "quote": "Hello. He doesn't have bomb plating. I kind of want to look for a small trade."
+    },
+    {
+     "path": "assets/clips/sylas-top-3.mp4",
+     "video_id": "uF4hGvc522w",
+     "start": 301,
+     "method": "trade",
+     "quote": "going to go for a small trade with the Silas guys. Q."
     }
    ],
    "trading_points": [
@@ -8479,6 +8864,20 @@
      "path": "assets/clips/syndra-mid.mp4",
      "video_id": "3hj4qg5uXgY",
      "start": 196
+    },
+    {
+     "path": "assets/clips/syndra-mid-2.mp4",
+     "video_id": "3hj4qg5uXgY",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Cindra in the mid lane. One of"
+    },
+    {
+     "path": "assets/clips/syndra-mid-3.mp4",
+     "video_id": "3hj4qg5uXgY",
+     "start": 325,
+     "method": "kite",
+     "quote": "reset out of him. Q. Kite away from the center stun if we can. Okay, she hits us"
     }
    ],
    "trading_points": [
@@ -8526,6 +8925,20 @@
      "path": "assets/clips/syndra-top.mp4",
      "video_id": "n_fyZg7eqgM",
      "start": 380
+    },
+    {
+     "path": "assets/clips/syndra-top-2.mp4",
+     "video_id": "n_fyZg7eqgM",
+     "start": 48,
+     "method": "kite",
+     "quote": "thread. Try to kite away and get the experience still here. Nice. So, we got"
+    },
+    {
+     "path": "assets/clips/syndra-top-3.mp4",
+     "video_id": "n_fyZg7eqgM",
+     "start": 153,
+     "method": "kite",
+     "quote": "here. Kite away from her Q. She does have an"
     }
    ],
    "trading_points": [
@@ -8628,6 +9041,20 @@
      "path": "assets/clips/tahm-kench-top.mp4",
      "video_id": "0pwYHy8wqls",
      "start": 7
+    },
+    {
+     "path": "assets/clips/tahm-kench-top-2.mp4",
+     "video_id": "KVDiI4vIDtE",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Guys, what is up today we're playing against Tahm Kench in the top lane. One"
+    },
+    {
+     "path": "assets/clips/tahm-kench-top-3.mp4",
+     "video_id": "Xx97FzZwLqs",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up today with playing against Tahm Kench in the top lane, one"
     }
    ],
    "trading_points": [
@@ -8696,6 +9123,20 @@
      "path": "assets/clips/teemo-top.mp4",
      "video_id": "xfcCmrfg4kM",
      "start": 13
+    },
+    {
+     "path": "assets/clips/teemo-top-2.mp4",
+     "video_id": "97kpx1F9KVA",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Teemo in the top lane, one of"
+    },
+    {
+     "path": "assets/clips/teemo-top-3.mp4",
+     "video_id": "K71UyDLRZ0E",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hey guys, what is up? Today we're playing against Teemo in the top lane."
     }
    ],
    "trading_points": [
@@ -8955,6 +9396,13 @@
      "path": "assets/clips/trundle-top.mp4",
      "video_id": "9dTQVdat3fk",
      "start": 8
+    },
+    {
+     "path": "assets/clips/trundle-top-2.mp4",
+     "video_id": "24n0hJv8dZA",
+     "start": 0,
+     "method": "evidence",
+     "quote": "Hi guys, what is up? Today we're playing against Trundle in the top lane, one of"
     }
    ],
    "trading_points": [

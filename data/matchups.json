@@ -9527,6 +9527,16 @@
      "path": "assets/clips/twisted-fate-top.mp4",
      "video_id": "izmjlQNBLkQ",
      "start": 13
+    },
+    {
+     "path": "assets/clips/twisted-fate-top-2.mp4",
+     "video_id": "izmjlQNBLkQ",
+     "start": 124
+    },
+    {
+     "path": "assets/clips/twisted-fate-top-3.mp4",
+     "video_id": "izmjlQNBLkQ",
+     "start": 215
     }
    ],
    "trading_points": [
@@ -9579,6 +9589,16 @@
      "path": "assets/clips/twitch-alistar-bot.mp4",
      "video_id": "FLjWSV3RiCc",
      "start": 101
+    },
+    {
+     "path": "assets/clips/twitch-alistar-bot-2.mp4",
+     "video_id": "FLjWSV3RiCc",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/twitch-alistar-bot-3.mp4",
+     "video_id": "FLjWSV3RiCc",
+     "start": 203
     }
    ],
    "trading_points": [
@@ -9631,6 +9651,16 @@
      "path": "assets/clips/twitch-nami-bot.mp4",
      "video_id": "uME7mXE3ruQ",
      "start": 494
+    },
+    {
+     "path": "assets/clips/twitch-nami-bot-2.mp4",
+     "video_id": "uME7mXE3ruQ",
+     "start": 45
+    },
+    {
+     "path": "assets/clips/twitch-nami-bot-3.mp4",
+     "video_id": "uME7mXE3ruQ",
+     "start": 350
     }
    ],
    "trading_points": [
@@ -9681,6 +9711,16 @@
      "path": "assets/clips/twitch-soraka-sup.mp4",
      "video_id": "jGDAKB56Axc",
      "start": 44
+    },
+    {
+     "path": "assets/clips/twitch-soraka-sup-2.mp4",
+     "video_id": "jGDAKB56Axc",
+     "start": 170
+    },
+    {
+     "path": "assets/clips/twitch-soraka-sup-3.mp4",
+     "video_id": "jGDAKB56Axc",
+     "start": 402
     }
    ],
    "trading_points": [
@@ -9750,6 +9790,23 @@
    "win_points": [
     "After Kraken Slayer, you have 1v3 to 1v4 level damage.",
     "Assists give you the same damage output as kills, so you can hand kills to your carry freely."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/twitch-swain-sup-1.mp4",
+     "video_id": "5dgQIUN8ai8",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/twitch-swain-sup-2.mp4",
+     "video_id": "5dgQIUN8ai8",
+     "start": 196
+    },
+    {
+     "path": "assets/clips/twitch-swain-sup-3.mp4",
+     "video_id": "5dgQIUN8ai8",
+     "start": 370
+    }
    ]
   },
   "Twitch|BOT": {
@@ -9790,6 +9847,18 @@
    "win_points": [
     "Yi ADC shines in open-ground fights — 1v2s that other ADCs cannot do are easy for him.",
     "Reach three to four items first through the quest gold acceleration and force towers and teamfights on that lead."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/twitch-bot-1.mp4",
+     "video_id": "ImavTpEHbac",
+     "start": 457
+    },
+    {
+     "path": "assets/clips/twitch-bot-2.mp4",
+     "video_id": "ImavTpEHbac",
+     "start": 1103
+    }
    ]
   },
   "Udyr|TOP": {
@@ -9811,6 +9880,16 @@
      "path": "assets/clips/udyr-top.mp4",
      "video_id": "jkjkNIl5vM4",
      "start": 35
+    },
+    {
+     "path": "assets/clips/udyr-top-2.mp4",
+     "video_id": "jkjkNIl5vM4",
+     "start": 135
+    },
+    {
+     "path": "assets/clips/udyr-top-3.mp4",
+     "video_id": "jkjkNIl5vM4",
+     "start": 280
     }
    ],
    "trading_points": [
@@ -9878,6 +9957,16 @@
      "path": "assets/clips/urgot-top.mp4",
      "video_id": "hUEnELfU5UU",
      "start": 381
+    },
+    {
+     "path": "assets/clips/urgot-top-2.mp4",
+     "video_id": "ZFIFWBrVlwU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/urgot-top-3.mp4",
+     "video_id": "iqF_81d5bsA",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -9933,6 +10022,16 @@
      "path": "assets/clips/varus-leona-bot.mp4",
      "video_id": "hluChUhEFUg",
      "start": 62
+    },
+    {
+     "path": "assets/clips/varus-leona-bot-2.mp4",
+     "video_id": "hluChUhEFUg",
+     "start": 234
+    },
+    {
+     "path": "assets/clips/varus-leona-bot-3.mp4",
+     "video_id": "hluChUhEFUg",
+     "start": 347
     }
    ],
    "trading_points": [
@@ -10030,6 +10129,16 @@
      "path": "assets/clips/vayne-thresh-bot.mp4",
      "video_id": "-zh6L3wahKU",
      "start": 683
+    },
+    {
+     "path": "assets/clips/vayne-thresh-bot-2.mp4",
+     "video_id": "-zh6L3wahKU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/vayne-thresh-bot-3.mp4",
+     "video_id": "-zh6L3wahKU",
+     "start": 90
     }
    ],
    "trading_points": [
@@ -10094,6 +10203,16 @@
      "path": "assets/clips/vayne-top.mp4",
      "video_id": "8MeJEWd2CdY",
      "start": 19
+    },
+    {
+     "path": "assets/clips/vayne-top-2.mp4",
+     "video_id": "6PMbbqWWxNU",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/vayne-top-3.mp4",
+     "video_id": "CXxyl7A6Gc8",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -10150,6 +10269,16 @@
      "path": "assets/clips/veigar-mid.mp4",
      "video_id": "tQ8cY-bJ_Qg",
      "start": 1032
+    },
+    {
+     "path": "assets/clips/veigar-mid-2.mp4",
+     "video_id": "tQ8cY-bJ_Qg",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/veigar-mid-3.mp4",
+     "video_id": "tQ8cY-bJ_Qg",
+     "start": 155
     }
    ],
    "trading_points": [
@@ -10199,6 +10328,16 @@
      "path": "assets/clips/vex-karma-bot.mp4",
      "video_id": "F76GQrCr4bU",
      "start": 1204
+    },
+    {
+     "path": "assets/clips/vex-karma-bot-2.mp4",
+     "video_id": "F76GQrCr4bU",
+     "start": 123
+    },
+    {
+     "path": "assets/clips/vex-karma-bot-3.mp4",
+     "video_id": "F76GQrCr4bU",
+     "start": 241
     }
    ],
    "trading_points": [
@@ -10250,6 +10389,16 @@
      "path": "assets/clips/viego-jg.mp4",
      "video_id": "8KToqvRYl_E",
      "start": 87
+    },
+    {
+     "path": "assets/clips/viego-jg-2.mp4",
+     "video_id": "MGOSc7SAdS0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/viego-jg-3.mp4",
+     "video_id": "ff4X5HI7lpE",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -10306,6 +10455,16 @@
      "path": "assets/clips/viego-top.mp4",
      "video_id": "dmFLMLjUNO0",
      "start": 61
+    },
+    {
+     "path": "assets/clips/viego-top-2.mp4",
+     "video_id": "dmFLMLjUNO0",
+     "start": 153
+    },
+    {
+     "path": "assets/clips/viego-top-3.mp4",
+     "video_id": "dmFLMLjUNO0",
+     "start": 252
     }
    ],
    "trading_points": [
@@ -10356,6 +10515,16 @@
      "path": "assets/clips/viktor-mid.mp4",
      "video_id": "KapdQJZO0bY",
      "start": 9
+    },
+    {
+     "path": "assets/clips/viktor-mid-2.mp4",
+     "video_id": "_MmQ_YCppZM",
+     "start": 12
+    },
+    {
+     "path": "assets/clips/viktor-mid-3.mp4",
+     "video_id": "_MmQ_YCppZM",
+     "start": 303
     }
    ],
    "trading_points": [
@@ -10414,6 +10583,16 @@
      "path": "assets/clips/vladimir-top.mp4",
      "video_id": "3DmNnSNB5-I",
      "start": 16
+    },
+    {
+     "path": "assets/clips/vladimir-top-2.mp4",
+     "video_id": "_asRJzQ4yGw",
+     "start": 10
+    },
+    {
+     "path": "assets/clips/vladimir-top-3.mp4",
+     "video_id": "_asRJzQ4yGw",
+     "start": 103
     }
    ],
    "trading_points": [
@@ -10468,6 +10647,16 @@
      "path": "assets/clips/volibear-jg.mp4",
      "video_id": "lDuWOESyUKE",
      "start": 167
+    },
+    {
+     "path": "assets/clips/volibear-jg-2.mp4",
+     "video_id": "lDuWOESyUKE",
+     "start": 17
+    },
+    {
+     "path": "assets/clips/volibear-jg-3.mp4",
+     "video_id": "lDuWOESyUKE",
+     "start": 261
     }
    ],
    "trading_points": [
@@ -10524,6 +10713,16 @@
      "path": "assets/clips/volibear-top.mp4",
      "video_id": "C0NnhhYqkDw",
      "start": 259
+    },
+    {
+     "path": "assets/clips/volibear-top-2.mp4",
+     "video_id": "_vAMn-fp2Q4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/volibear-top-3.mp4",
+     "video_id": "ph6CP1GJFu4",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -10582,6 +10781,16 @@
      "path": "assets/clips/warwick-jg.mp4",
      "video_id": "4B5FJPIeRCA",
      "start": 689
+    },
+    {
+     "path": "assets/clips/warwick-jg-2.mp4",
+     "video_id": "XPkq5BsAfa8",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/warwick-jg-3.mp4",
+     "video_id": "XPkq5BsAfa8",
+     "start": 158
     }
    ],
    "trading_points": [
@@ -10642,6 +10851,16 @@
      "path": "assets/clips/warwick-top.mp4",
      "video_id": "GA60Fo5Etko",
      "start": 47
+    },
+    {
+     "path": "assets/clips/warwick-top-2.mp4",
+     "video_id": "MXnsL151q_0",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/warwick-top-3.mp4",
+     "video_id": "1e7vq_Af-Ho",
+     "start": 11
     }
    ],
    "trading_points": [
@@ -10720,6 +10939,18 @@
    "win_points": [
     "Rush Profane Hydra, then Axiom Arc keeps Highlander nearly always up for repeated ganks.",
     "After Death's Dance, close the game before you hit full build and run out of growth."
+   ],
+   "trade_clips": [
+    {
+     "path": "assets/clips/wukong-jg-1.mp4",
+     "video_id": "fIxNYEuBkrw",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/wukong-jg-2.mp4",
+     "video_id": "fIxNYEuBkrw",
+     "start": 266
+    }
    ]
   },
   "Wukong|TOP": {
@@ -10740,6 +10971,16 @@
      "path": "assets/clips/wukong-top.mp4",
      "video_id": "859FWNG8N38",
      "start": 748
+    },
+    {
+     "path": "assets/clips/wukong-top-2.mp4",
+     "video_id": "859FWNG8N38",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/wukong-top-3.mp4",
+     "video_id": "859FWNG8N38",
+     "start": 115
     }
    ],
    "trading_points": [
@@ -10790,6 +11031,16 @@
      "path": "assets/clips/xayah-nautilus-bot.mp4",
      "video_id": "ROBFgPSoLlk",
      "start": 11
+    },
+    {
+     "path": "assets/clips/xayah-nautilus-bot-2.mp4",
+     "video_id": "ROBFgPSoLlk",
+     "start": 111
+    },
+    {
+     "path": "assets/clips/xayah-nautilus-bot-3.mp4",
+     "video_id": "ROBFgPSoLlk",
+     "start": 238
     }
    ],
    "trading_points": [
@@ -10839,6 +11090,16 @@
      "path": "assets/clips/xayah-pyke-bot.mp4",
      "video_id": "yQfopGoJ3cA",
      "start": 103
+    },
+    {
+     "path": "assets/clips/xayah-pyke-bot-2.mp4",
+     "video_id": "QrpPqdD2SJI",
+     "start": 148
+    },
+    {
+     "path": "assets/clips/xayah-pyke-bot-3.mp4",
+     "video_id": "QrpPqdD2SJI",
+     "start": 258
     }
    ],
    "trading_points": [
@@ -10895,6 +11156,16 @@
      "path": "assets/clips/xayah-pyke-sup.mp4",
      "video_id": "gRI-Dsc284s",
      "start": 42
+    },
+    {
+     "path": "assets/clips/xayah-pyke-sup-2.mp4",
+     "video_id": "gRI-Dsc284s",
+     "start": 261
+    },
+    {
+     "path": "assets/clips/xayah-pyke-sup-3.mp4",
+     "video_id": "gRI-Dsc284s",
+     "start": 415
     }
    ],
    "trading_points": [
@@ -10944,6 +11215,16 @@
      "path": "assets/clips/xerath-mid.mp4",
      "video_id": "ACjiQ0UiBio",
      "start": 103
+    },
+    {
+     "path": "assets/clips/xerath-mid-2.mp4",
+     "video_id": "ACjiQ0UiBio",
+     "start": 249
+    },
+    {
+     "path": "assets/clips/xerath-mid-3.mp4",
+     "video_id": "ACjiQ0UiBio",
+     "start": 347
     }
    ],
    "trading_points": [
@@ -10993,6 +11274,16 @@
      "path": "assets/clips/xin-zhao-top.mp4",
      "video_id": "bgc3-0yfBYQ",
      "start": 10
+    },
+    {
+     "path": "assets/clips/xin-zhao-top-2.mp4",
+     "video_id": "XpyxTweHWi0",
+     "start": 7
+    },
+    {
+     "path": "assets/clips/xin-zhao-top-3.mp4",
+     "video_id": "j88kgbcpBUk",
+     "start": 11
     }
    ],
    "trading_points": [
@@ -11049,6 +11340,16 @@
      "path": "assets/clips/yasuo-mid.mp4",
      "video_id": "LbpEKhaBefI",
      "start": 8
+    },
+    {
+     "path": "assets/clips/yasuo-mid-2.mp4",
+     "video_id": "2qPTeK0295w",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/yasuo-mid-3.mp4",
+     "video_id": "q_oPnkaD2gs",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -11119,6 +11420,16 @@
      "path": "assets/clips/yasuo-top.mp4",
      "video_id": "JWW7vbo_DgI",
      "start": 12
+    },
+    {
+     "path": "assets/clips/yasuo-top-2.mp4",
+     "video_id": "-jf2VEeaR4g",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/yasuo-top-3.mp4",
+     "video_id": "9mfIt5zYb0U",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -11188,6 +11499,16 @@
      "path": "assets/clips/yone-top.mp4",
      "video_id": "ci9eRgXUWCQ",
      "start": 4
+    },
+    {
+     "path": "assets/clips/yone-top-2.mp4",
+     "video_id": "jE7Gh6aR9xs",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/yone-top-3.mp4",
+     "video_id": "xlRru1QjS6U",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -11254,6 +11575,16 @@
      "path": "assets/clips/yorick-top.mp4",
      "video_id": "GAm5fOoGItA",
      "start": 14
+    },
+    {
+     "path": "assets/clips/yorick-top-2.mp4",
+     "video_id": "lkEh2QDkEG4",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/yorick-top-3.mp4",
+     "video_id": "8cPnEK0VVeE",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -11311,6 +11642,16 @@
      "path": "assets/clips/yunara-nautilus-sup.mp4",
      "video_id": "O0Se6fH7n3M",
      "start": 126
+    },
+    {
+     "path": "assets/clips/yunara-nautilus-sup-2.mp4",
+     "video_id": "O0Se6fH7n3M",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/yunara-nautilus-sup-3.mp4",
+     "video_id": "O0Se6fH7n3M",
+     "start": 220
     }
    ],
    "trading_points": [
@@ -11361,6 +11702,16 @@
      "path": "assets/clips/yunara-neeko-sup.mp4",
      "video_id": "TVC5QYmvvPI",
      "start": 1412
+    },
+    {
+     "path": "assets/clips/yunara-neeko-sup-2.mp4",
+     "video_id": "TVC5QYmvvPI",
+     "start": 30
+    },
+    {
+     "path": "assets/clips/yunara-neeko-sup-3.mp4",
+     "video_id": "TVC5QYmvvPI",
+     "start": 125
     }
    ],
    "trading_points": [
@@ -11437,6 +11788,16 @@
      "path": "assets/clips/zaahen-top.mp4",
      "video_id": "i0cYaofq3eE",
      "start": 0
+    },
+    {
+     "path": "assets/clips/zaahen-top-2.mp4",
+     "video_id": "V2YHZH25SpM",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/zaahen-top-3.mp4",
+     "video_id": "_txxKtnNUPY",
+     "start": 0
     }
    ],
    "trading_points": [
@@ -11490,6 +11851,16 @@
      "path": "assets/clips/zac-jg.mp4",
      "video_id": "C0cm7WAFA8A",
      "start": 1931
+    },
+    {
+     "path": "assets/clips/zac-jg-2.mp4",
+     "video_id": "C0cm7WAFA8A",
+     "start": 22
+    },
+    {
+     "path": "assets/clips/zac-jg-3.mp4",
+     "video_id": "C0cm7WAFA8A",
+     "start": 122
     }
    ],
    "trading_points": [
@@ -11536,6 +11907,16 @@
      "path": "assets/clips/zac-top.mp4",
      "video_id": "JAvMdmneOsA",
      "start": 0
+    },
+    {
+     "path": "assets/clips/zac-top-2.mp4",
+     "video_id": "JAvMdmneOsA",
+     "start": 100
+    },
+    {
+     "path": "assets/clips/zac-top-3.mp4",
+     "video_id": "JAvMdmneOsA",
+     "start": 193
     }
    ],
    "trading_points": [
@@ -11590,6 +11971,16 @@
      "path": "assets/clips/zed-top.mp4",
      "video_id": "uSQY9s07-ew",
      "start": 195
+    },
+    {
+     "path": "assets/clips/zed-top-2.mp4",
+     "video_id": "YIjYDKxsm0o",
+     "start": 47
+    },
+    {
+     "path": "assets/clips/zed-top-3.mp4",
+     "video_id": "uSQY9s07-ew",
+     "start": 54
     }
    ],
    "trading_points": [
@@ -11646,6 +12037,16 @@
      "path": "assets/clips/zeri-nunu-bot.mp4",
      "video_id": "HnO4GGJbe5Y",
      "start": 291
+    },
+    {
+     "path": "assets/clips/zeri-nunu-bot-2.mp4",
+     "video_id": "HnO4GGJbe5Y",
+     "start": 0
+    },
+    {
+     "path": "assets/clips/zeri-nunu-bot-3.mp4",
+     "video_id": "HnO4GGJbe5Y",
+     "start": 111
     }
    ],
    "trading_points": [
@@ -11697,6 +12098,16 @@
      "path": "assets/clips/zilean-top.mp4",
      "video_id": "Va0NafRUYEE",
      "start": 120
+    },
+    {
+     "path": "assets/clips/zilean-top-2.mp4",
+     "video_id": "Va0NafRUYEE",
+     "start": 2
+    },
+    {
+     "path": "assets/clips/zilean-top-3.mp4",
+     "video_id": "Va0NafRUYEE",
+     "start": 213
     }
    ],
    "trading_points": [
